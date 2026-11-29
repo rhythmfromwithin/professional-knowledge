@@ -1,11 +1,13 @@
 ---
-title: "The Symmetry Budget: How Much Group Structure Should a Network Architecture Assume?"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2611.33169
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.33169
 next_step: skim
+priority: medium
+slack_ts: '1795935401.778949'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'The Symmetry Budget: How Much Group Structure Should a Network Architecture
+  Assume?'
 ---
 # The Symmetry Budget: How Much Group Structure Should a Network Architecture Assume?
 > 原文: [https://arxiv.org/abs/2611.33169](https://arxiv.org/abs/2611.33169)

@@ -1,11 +1,12 @@
 ---
-title: "PhoneWatchUI: A Dataset of Smartphone and Smartwatch Images from App Stores"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2611.33196
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.33196
 next_step: skim
+priority: low
+slack_ts: '1795935401.419079'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'PhoneWatchUI: A Dataset of Smartphone and Smartwatch Images from App Stores'
 ---
 # PhoneWatchUI: A Dataset of Smartphone and Smartwatch Images from App Stores
 > 原文: [https://arxiv.org/abs/2611.33196](https://arxiv.org/abs/2611.33196)

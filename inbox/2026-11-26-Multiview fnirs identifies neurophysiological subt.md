@@ -1,11 +1,12 @@
 ---
-title: "Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2611.34169
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.34169
 next_step: skim
+priority: low
+slack_ts: '1795935401.235979'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia
 ---
 # Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia
 > 原文: [https://arxiv.org/abs/2611.34169](https://arxiv.org/abs/2611.34169)

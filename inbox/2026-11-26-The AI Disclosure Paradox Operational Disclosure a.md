@@ -1,11 +1,13 @@
 ---
-title: "The AI Disclosure Paradox: Operational Disclosure and the Rise of Corporate AI Narratives"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2611.33201
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.33201
 next_step: skim
+priority: medium
+slack_ts: '1795935401.672199'
+source: cs.CY - Computers and Society
+status: unread
+title: 'The AI Disclosure Paradox: Operational Disclosure and the Rise of Corporate
+  AI Narratives'
 ---
 # The AI Disclosure Paradox: Operational Disclosure and the Rise of Corporate AI Narratives
 > 原文: [https://arxiv.org/abs/2611.33201](https://arxiv.org/abs/2611.33201)

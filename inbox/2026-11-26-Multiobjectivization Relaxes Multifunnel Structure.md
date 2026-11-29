@@ -1,11 +1,12 @@
 ---
-title: "Multi-objectivization Relaxes Multi-funnel Structures in Single-objective NK-landscapes"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2611.33674
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.33674
 next_step: skim
+priority: low
+slack_ts: '1795935401.173199'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: Multi-objectivization Relaxes Multi-funnel Structures in Single-objective NK-landscapes
 ---
 # Multi-objectivization Relaxes Multi-funnel Structures in Single-objective NK-landscapes
 > 原文: [https://arxiv.org/abs/2611.33674](https://arxiv.org/abs/2611.33674)

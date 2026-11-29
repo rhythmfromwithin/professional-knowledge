@@ -1,11 +1,13 @@
 ---
-title: "MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2611.33174
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.33174
 next_step: skim
+priority: high
+slack_ts: '1795935403.469149'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for
+  Long-Horizon Agent Memory'
 ---
 # MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory
 > 原文: [https://arxiv.org/abs/2611.33174](https://arxiv.org/abs/2611.33174)

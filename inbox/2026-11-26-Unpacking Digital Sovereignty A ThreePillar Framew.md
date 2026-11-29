@@ -1,11 +1,12 @@
 ---
-title: "Unpacking Digital Sovereignty: A Three-Pillar Framework and a Research Agenda"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2611.33397
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.33397
 next_step: skim
+priority: medium
+slack_ts: '1795935401.880449'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Unpacking Digital Sovereignty: A Three-Pillar Framework and a Research Agenda'
 ---
 # Unpacking Digital Sovereignty: A Three-Pillar Framework and a Research Agenda
 > 原文: [https://arxiv.org/abs/2611.33397](https://arxiv.org/abs/2611.33397)

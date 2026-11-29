@@ -1,11 +1,13 @@
 ---
-title: "The Bundesrat corpus: A dataset of political discourse in the German Federal Council"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2611.33173
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.33173
 next_step: skim
+priority: high
+slack_ts: '1795935401.728019'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'The Bundesrat corpus: A dataset of political discourse in the German Federal
+  Council'
 ---
 # The Bundesrat corpus: A dataset of political discourse in the German Federal Council
 > 原文: [https://arxiv.org/abs/2611.33173](https://arxiv.org/abs/2611.33173)

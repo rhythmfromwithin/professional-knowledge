@@ -1,11 +1,12 @@
 ---
-title: "RankCast: Phase-Aware Rank Balancing in MoE Serving"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2611.33542
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.33542
 next_step: skim
+priority: medium
+slack_ts: '1795935401.520449'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'RankCast: Phase-Aware Rank Balancing in MoE Serving'
 ---
 # RankCast: Phase-Aware Rank Balancing in MoE Serving
 > 原文: [https://arxiv.org/abs/2611.33542](https://arxiv.org/abs/2611.33542)
