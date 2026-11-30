@@ -1,11 +1,12 @@
 ---
-title: "How Intentful uses dots to make more time for growth"
-source: "OpenAI Blog"
-link: https://openai.com/business/customer-stories/intentful-dots
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/business/customer-stories/intentful-dots
 next_step: skim
+priority: high
+slack_ts: '1796024641.330949'
+source: OpenAI Blog
+status: unread
+title: How Intentful uses dots to make more time for growth
 ---
 # How Intentful uses dots to make more time for growth
 > 原文: [https://openai.com/business/customer-stories/intentful-dots](https://openai.com/business/customer-stories/intentful-dots)

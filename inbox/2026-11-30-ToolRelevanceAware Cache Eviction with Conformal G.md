@@ -1,0 +1,14 @@
+---
+title: "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference"
+source: "cs.LG - Machine Learning"
+link: https://arxiv.org/abs/2611.34954
+priority: high
+status: unread
+interest: medium
+next_step: skim
+---
+# Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference
+> 原文: [https://arxiv.org/abs/2611.34954](https://arxiv.org/abs/2611.34954)
+
+arXiv:2611.34954v1 Announce Type: new
+Abstract: Agentic large language models equipped with many tools spend most of their KV cache on tool schemas, and this schema-dominated portion sets the practical compression ceiling. Existing compression methods are commonly tuned against cheap proxies such as perplexity, and how much of the schema cache a turn actually needs to preserve task success remains unknown. On the Berkeley Function Calling benchmark, a turn exposes about 28 tools while its reference calls invoke an average of 1.7. The schema cache of the uninvoked tools occupies 77\% to 86\% of the prefix, and removing it at prefill leaves task success essentially unchanged, whereas same-count random removal is catastrophic. We turn this finding into TRACE: a lightweight predictor ranks the tools of the current turn, a keep rule prefills the turn's cache with only their schemas, and a conformal layer calibrates the keep size against a risk budget. To our knowledge, this calibration gives the first distribution-free guarantee on the task success an agent loses to cache compression. The best-effort point retains 17\% of the base prefix and 25\% of the long-context prefix at a 3 to 5 point cost, and at risk budget $\alpha=0.10$ the certificate selects a compressed member of the deployed keep-size family in all four model--context settings, a 3.9--6.2$\times$ eviction-only reduction. Per-turn tool relevance, not removed volume, is what makes aggressive schema compression safe, and calibration is what makes it certifiable.
