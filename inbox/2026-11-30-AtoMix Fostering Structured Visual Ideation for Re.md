@@ -1,11 +1,13 @@
 ---
-title: "AtoMix: Fostering Structured Visual Ideation for Remote Groups through Atomic Composition and Cross-Pollination"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2611.35588
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35588
 next_step: skim
+priority: low
+slack_ts: '1796139400.424129'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'AtoMix: Fostering Structured Visual Ideation for Remote Groups through Atomic
+  Composition and Cross-Pollination'
 ---
 # AtoMix: Fostering Structured Visual Ideation for Remote Groups through Atomic Composition and Cross-Pollination
 > 原文: [https://arxiv.org/abs/2611.35588](https://arxiv.org/abs/2611.35588)

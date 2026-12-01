@@ -1,11 +1,13 @@
 ---
-title: "Forecasting Behavioral Events from Dopamine-Circuit Activity: Temporal Hyperparameter Search"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2611.35941
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35941
 next_step: skim
+priority: low
+slack_ts: '1796139404.037459'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'Forecasting Behavioral Events from Dopamine-Circuit Activity: Temporal Hyperparameter
+  Search'
 ---
 # Forecasting Behavioral Events from Dopamine-Circuit Activity: Temporal Hyperparameter Search
 > 原文: [https://arxiv.org/abs/2611.35941](https://arxiv.org/abs/2611.35941)

@@ -1,11 +1,13 @@
 ---
-title: "Keeping the Agent Out of the Hot Loop: Self-Healing DFT Workflows Across HPC Centers"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2611.34958
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.34958
 next_step: skim
+priority: high
+slack_ts: '1796139406.967159'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'Keeping the Agent Out of the Hot Loop: Self-Healing DFT Workflows Across HPC
+  Centers'
 ---
 # Keeping the Agent Out of the Hot Loop: Self-Healing DFT Workflows Across HPC Centers
 > 原文: [https://arxiv.org/abs/2611.34958](https://arxiv.org/abs/2611.34958)

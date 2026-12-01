@@ -1,11 +1,13 @@
 ---
-title: "Data Center Constructions in the United States: When and How does Local Resistance Succeed?"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2611.35260
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35260
 next_step: skim
+priority: medium
+slack_ts: '1796139402.044219'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Data Center Constructions in the United States: When and How does Local Resistance
+  Succeed?'
 ---
 # Data Center Constructions in the United States: When and How does Local Resistance Succeed?
 > 原文: [https://arxiv.org/abs/2611.35260](https://arxiv.org/abs/2611.35260)

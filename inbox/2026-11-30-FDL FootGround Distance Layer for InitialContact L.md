@@ -1,11 +1,13 @@
 ---
-title: "FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2611.35073
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35073
 next_step: skim
+priority: medium
+slack_ts: '1796139403.668349'
+source: cs.RO - Robotics
+status: unread
+title: 'FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb
+  Exoskeleton'
 ---
 # FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton
 > 原文: [https://arxiv.org/abs/2611.35073](https://arxiv.org/abs/2611.35073)

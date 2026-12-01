@@ -1,11 +1,12 @@
 ---
-title: "Higher-order plasticity: from information to function"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2611.36098
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.36098
 next_step: skim
+priority: low
+slack_ts: '1796139405.370729'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'Higher-order plasticity: from information to function'
 ---
 # Higher-order plasticity: from information to function
 > 原文: [https://arxiv.org/abs/2611.36098](https://arxiv.org/abs/2611.36098)

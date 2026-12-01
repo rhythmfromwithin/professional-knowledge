@@ -1,11 +1,13 @@
 ---
-title: "Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2611.35124
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35124
 next_step: skim
+priority: medium
+slack_ts: '1796139400.226659'
+source: cs.RO - Robotics
+status: unread
+title: 'Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry
+  Modules'
 ---
 # Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules
 > 原文: [https://arxiv.org/abs/2611.35124](https://arxiv.org/abs/2611.35124)

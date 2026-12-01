@@ -1,11 +1,13 @@
 ---
-title: "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2611.34956
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.34956
 next_step: skim
+priority: high
+slack_ts: '1796139403.209319'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains
+  in Metacognitive Abilities for Intermediate Language Learners'
 ---
 # Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners
 > 原文: [https://arxiv.org/abs/2611.34956](https://arxiv.org/abs/2611.34956)

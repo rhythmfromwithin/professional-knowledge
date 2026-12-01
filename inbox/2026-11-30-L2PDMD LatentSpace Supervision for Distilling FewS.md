@@ -1,11 +1,12 @@
 ---
-title: "L2P-DMD: Latent-Space Supervision for Distilling Few-Step Pixel Diffusion"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2611.35112
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35112
 next_step: skim
+priority: medium
+slack_ts: '1796139407.125889'
+source: cs.CV - Computer Vision
+status: unread
+title: 'L2P-DMD: Latent-Space Supervision for Distilling Few-Step Pixel Diffusion'
 ---
 # L2P-DMD: Latent-Space Supervision for Distilling Few-Step Pixel Diffusion
 > 原文: [https://arxiv.org/abs/2611.35112](https://arxiv.org/abs/2611.35112)

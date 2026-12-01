@@ -1,11 +1,12 @@
 ---
-title: "Acoustic Sensitive Language Model Perplexity for Automatic Speech Recognition"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2611.35000
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35000
 next_step: skim
+priority: high
+slack_ts: '1796139399.726779'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: Acoustic Sensitive Language Model Perplexity for Automatic Speech Recognition
 ---
 # Acoustic Sensitive Language Model Perplexity for Automatic Speech Recognition
 > 原文: [https://arxiv.org/abs/2611.35000](https://arxiv.org/abs/2611.35000)

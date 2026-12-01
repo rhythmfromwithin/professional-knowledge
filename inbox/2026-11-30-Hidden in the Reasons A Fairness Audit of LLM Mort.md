@@ -1,11 +1,13 @@
 ---
-title: "Hidden in the Reasons: A Fairness Audit of LLM Mortgage Underwriting with Real HMDA Applications"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2611.35677
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35677
 next_step: skim
+priority: medium
+slack_ts: '1796139405.194399'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Hidden in the Reasons: A Fairness Audit of LLM Mortgage Underwriting with
+  Real HMDA Applications'
 ---
 # Hidden in the Reasons: A Fairness Audit of LLM Mortgage Underwriting with Real HMDA Applications
 > 原文: [https://arxiv.org/abs/2611.35677](https://arxiv.org/abs/2611.35677)

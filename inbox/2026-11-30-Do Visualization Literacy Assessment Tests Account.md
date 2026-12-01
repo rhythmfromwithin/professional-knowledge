@@ -1,11 +1,13 @@
 ---
-title: "Do Visualization Literacy Assessment Tests Account for High-Level Visualization Comprehension?"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2611.35624
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35624
 next_step: skim
+priority: low
+slack_ts: '1796139402.547319'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: Do Visualization Literacy Assessment Tests Account for High-Level Visualization
+  Comprehension?
 ---
 # Do Visualization Literacy Assessment Tests Account for High-Level Visualization Comprehension?
 > 原文: [https://arxiv.org/abs/2611.35624](https://arxiv.org/abs/2611.35624)

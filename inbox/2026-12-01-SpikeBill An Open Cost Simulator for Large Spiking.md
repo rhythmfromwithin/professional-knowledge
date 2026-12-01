@@ -1,0 +1,14 @@
+---
+title: "SpikeBill: An Open Cost Simulator for Large Spiking Neural Networks on Multi-Chip Neuromorphic Systems"
+source: "cs.NE - Neural and Evolutionary Computing"
+link: https://arxiv.org/abs/2611.39354
+priority: low
+status: unread
+interest: medium
+next_step: skim
+---
+# SpikeBill: An Open Cost Simulator for Large Spiking Neural Networks on Multi-Chip Neuromorphic Systems
+> 原文: [https://arxiv.org/abs/2611.39354](https://arxiv.org/abs/2611.39354)
+
+arXiv:2611.39354v1 Announce Type: new
+Abstract: Spiking neural network (SNN) papers report energy as operation counts times 45 nm per-operation energies, which leaves out weight-memory reads, spike routing, step synchronisation and static power. We present SpikeBill, an open simulator of SNN energy and latency on multi-chip neuromorphic systems; its inputs are the model, its firing rates and a chip file whose values carry sources and, where uncertain, ranges. Summing expected event counts over a core-and-chip mapping instead of simulating spikes, it handles $3.35\times10^{8}$ neurons on 1406 chips in three minutes. On held-out Loihi 1 workloads it matches the event-level simulator SANA-FE within 0.25% in energy; we have no silicon measurements, and our Loihi 2 energies rest on one calibration workload. An estimate from event counts on the fewest chips is 2$\times$ low in energy for a spiking vision transformer whose weight copies spread it over 16$\times$ more chips. Three published spiking transformers would cost at least 10-26$\times$ their reported 45 nm estimates on Loihi 2 under the most favourable assumptions (30-78$\times$ at nominal values), mostly because each synaptic event reads its weight from on-chip memory. Firing rates from a training framework raise a convolutional SNN's estimated energy by up to 80% over chip semantics. We release the simulator, chip files, reference models and a minimal reporting practice for SNN energy.

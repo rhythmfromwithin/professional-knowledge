@@ -1,11 +1,13 @@
 ---
-title: "A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2611.35031
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35031
 next_step: skim
+priority: low
+slack_ts: '1796139399.025989'
+source: cs.CR - Cryptography and Security
+status: unread
+title: A Layered Input-Output Defense for Open-Weight Language Models under Adaptive
+  Jailbreak Attack
 ---
 # A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack
 > 原文: [https://arxiv.org/abs/2611.35031](https://arxiv.org/abs/2611.35031)

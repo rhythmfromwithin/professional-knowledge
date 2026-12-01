@@ -1,11 +1,13 @@
 ---
-title: "EponaX: Recipes for Training and Deploying World-Action Models in the Real World"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2611.35081
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35081
 next_step: skim
+priority: medium
+slack_ts: '1796139403.068289'
+source: cs.CV - Computer Vision
+status: unread
+title: 'EponaX: Recipes for Training and Deploying World-Action Models in the Real
+  World'
 ---
 # EponaX: Recipes for Training and Deploying World-Action Models in the Real World
 > 原文: [https://arxiv.org/abs/2611.35081](https://arxiv.org/abs/2611.35081)

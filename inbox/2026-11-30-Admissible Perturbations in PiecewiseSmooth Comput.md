@@ -1,11 +1,12 @@
 ---
-title: "Admissible Perturbations in Piecewise-Smooth Computation"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2611.35034
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35034
 next_step: skim
+priority: low
+slack_ts: '1796139400.043379'
+source: cs.CR - Cryptography and Security
+status: unread
+title: Admissible Perturbations in Piecewise-Smooth Computation
 ---
 # Admissible Perturbations in Piecewise-Smooth Computation
 > 原文: [https://arxiv.org/abs/2611.35034](https://arxiv.org/abs/2611.35034)

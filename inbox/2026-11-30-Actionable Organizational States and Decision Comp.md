@@ -1,11 +1,12 @@
 ---
-title: "Actionable Organizational States and Decision Complexity"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2611.35130
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35130
 next_step: skim
+priority: low
+slack_ts: '1796139399.881299'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Actionable Organizational States and Decision Complexity
 ---
 # Actionable Organizational States and Decision Complexity
 > 原文: [https://arxiv.org/abs/2611.35130](https://arxiv.org/abs/2611.35130)

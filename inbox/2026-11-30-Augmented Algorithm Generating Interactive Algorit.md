@@ -1,11 +1,13 @@
 ---
-title: "Augmented Algorithm: Generating Interactive Algorithm Visualizations from Static Textbook Pseudocode"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2611.35634
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35634
 next_step: skim
+priority: low
+slack_ts: '1796139400.612299'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Augmented Algorithm: Generating Interactive Algorithm Visualizations from
+  Static Textbook Pseudocode'
 ---
 # Augmented Algorithm: Generating Interactive Algorithm Visualizations from Static Textbook Pseudocode
 > 原文: [https://arxiv.org/abs/2611.35634](https://arxiv.org/abs/2611.35634)

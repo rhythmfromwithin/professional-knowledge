@@ -1,11 +1,12 @@
 ---
-title: "Toward Relational-Vector Databases with Schema-Structured Embeddings"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2611.35438
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35438
 next_step: skim
+priority: low
+slack_ts: '1796139409.980279'
+source: cs.DB - Databases
+status: unread
+title: Toward Relational-Vector Databases with Schema-Structured Embeddings
 ---
 # Toward Relational-Vector Databases with Schema-Structured Embeddings
 > 原文: [https://arxiv.org/abs/2611.35438](https://arxiv.org/abs/2611.35438)

@@ -1,11 +1,13 @@
 ---
-title: "CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2611.34961
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.34961
 next_step: skim
+priority: high
+slack_ts: '1796139401.404229'
+source: cs.LG - Machine Learning
+status: unread
+title: 'CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive
+  Multimodal Alignment with ECG-Preservation'
 ---
 # CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation
 > 原文: [https://arxiv.org/abs/2611.34961](https://arxiv.org/abs/2611.34961)

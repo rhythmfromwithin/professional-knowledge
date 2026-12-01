@@ -1,11 +1,12 @@
 ---
-title: "Capturing Design Intent Before The Code"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2611.35056
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35056
 next_step: skim
+priority: low
+slack_ts: '1796139401.252659'
+source: cs.SE - Software Engineering
+status: unread
+title: Capturing Design Intent Before The Code
 ---
 # Capturing Design Intent Before The Code
 > 原文: [https://arxiv.org/abs/2611.35056](https://arxiv.org/abs/2611.35056)

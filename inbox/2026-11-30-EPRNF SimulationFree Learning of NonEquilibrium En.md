@@ -1,11 +1,13 @@
 ---
-title: "EPR-NF: Simulation-Free Learning of Non-Equilibrium Energy Landscapes with Self-Bootstrapping Normalizing Flows"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2611.35996
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35996
 next_step: skim
+priority: medium
+slack_ts: '1796139402.729089'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'EPR-NF: Simulation-Free Learning of Non-Equilibrium Energy Landscapes with
+  Self-Bootstrapping Normalizing Flows'
 ---
 # EPR-NF: Simulation-Free Learning of Non-Equilibrium Energy Landscapes with Self-Bootstrapping Normalizing Flows
 > 原文: [https://arxiv.org/abs/2611.35996](https://arxiv.org/abs/2611.35996)

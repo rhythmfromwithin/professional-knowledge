@@ -1,11 +1,13 @@
 ---
-title: "Do Language Models Still Need the Compiler? Direct Editing of Executables and the Decoding Bottleneck"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2611.35246
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35246
 next_step: skim
+priority: low
+slack_ts: '1796139402.374789'
+source: cs.SE - Software Engineering
+status: unread
+title: Do Language Models Still Need the Compiler? Direct Editing of Executables and
+  the Decoding Bottleneck
 ---
 # Do Language Models Still Need the Compiler? Direct Editing of Executables and the Decoding Bottleneck
 > 原文: [https://arxiv.org/abs/2611.35246](https://arxiv.org/abs/2611.35246)

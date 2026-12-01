@@ -1,11 +1,13 @@
 ---
-title: "Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2611.35539
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35539
 next_step: skim
+priority: low
+slack_ts: '1796139404.695379'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'Functional Selves and AI Welfare: Multiple Realization, Content Similarity,
+  and Moral Considerability'
 ---
 # Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability
 > 原文: [https://arxiv.org/abs/2611.35539](https://arxiv.org/abs/2611.35539)
