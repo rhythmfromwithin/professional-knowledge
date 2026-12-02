@@ -1,11 +1,12 @@
 ---
-title: "Netomi unlocks the agentic web for the enterprise"
-source: "OpenAI Blog"
-link: https://openai.com/business/customer-stories/netomi-2026
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/business/customer-stories/netomi-2026
 next_step: skim
+priority: high
+slack_ts: '1796245934.784169'
+source: OpenAI Blog
+status: unread
+title: Netomi unlocks the agentic web for the enterprise
 ---
 # Netomi unlocks the agentic web for the enterprise
 > 原文: [https://openai.com/business/customer-stories/netomi-2026](https://openai.com/business/customer-stories/netomi-2026)

@@ -1,11 +1,13 @@
 ---
-title: "The LLM Proposes, the Benchmark Disposes: Centre Bias in LLM-Driven Automated Algorithm Design"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2611.35819
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35819
 next_step: skim
+priority: low
+slack_ts: '1796245923.570719'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'The LLM Proposes, the Benchmark Disposes: Centre Bias in LLM-Driven Automated
+  Algorithm Design'
 ---
 # The LLM Proposes, the Benchmark Disposes: Centre Bias in LLM-Driven Automated Algorithm Design
 > 原文: [https://arxiv.org/abs/2611.35819](https://arxiv.org/abs/2611.35819)

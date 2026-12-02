@@ -1,11 +1,12 @@
 ---
-title: "Collaboration Contracts for Cross-Organizational Industrial Agents"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2611.38111
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38111
 next_step: skim
+priority: low
+slack_ts: '1796245926.804179'
+source: cs.SE - Software Engineering
+status: unread
+title: Collaboration Contracts for Cross-Organizational Industrial Agents
 ---
 # Collaboration Contracts for Cross-Organizational Industrial Agents
 > 原文: [https://arxiv.org/abs/2611.38111](https://arxiv.org/abs/2611.38111)

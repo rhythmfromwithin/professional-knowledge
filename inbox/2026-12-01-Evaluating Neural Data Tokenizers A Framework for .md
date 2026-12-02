@@ -1,11 +1,13 @@
 ---
-title: "Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2611.38540
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38540
 next_step: skim
+priority: low
+slack_ts: '1796245929.583219'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations
+  of Spiking Activity'
 ---
 # Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity
 > 原文: [https://arxiv.org/abs/2611.38540](https://arxiv.org/abs/2611.38540)

@@ -1,11 +1,12 @@
 ---
-title: "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2611.35062
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35062
 next_step: skim
+priority: high
+slack_ts: '1796245924.222859'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Toward Social World Models: Emergent Stories and Playable Cinematic Worlds'
 ---
 # Toward Social World Models: Emergent Stories and Playable Cinematic Worlds
 > 原文: [https://arxiv.org/abs/2611.35062](https://arxiv.org/abs/2611.35062)

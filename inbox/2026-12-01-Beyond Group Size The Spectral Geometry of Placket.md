@@ -1,11 +1,12 @@
 ---
-title: "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2611.38105
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38105
 next_step: skim
+priority: high
+slack_ts: '1796245926.169559'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision'
 ---
 # Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision
 > 原文: [https://arxiv.org/abs/2611.38105](https://arxiv.org/abs/2611.38105)

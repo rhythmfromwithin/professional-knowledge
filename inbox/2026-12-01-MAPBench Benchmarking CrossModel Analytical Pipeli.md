@@ -1,11 +1,13 @@
 ---
-title: "MAP-Bench: Benchmarking Cross-Model Analytical Pipelines in Multi-Model Database Systems"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2611.38913
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38913
 next_step: skim
+priority: low
+slack_ts: '1796245933.468119'
+source: cs.DB - Databases
+status: unread
+title: 'MAP-Bench: Benchmarking Cross-Model Analytical Pipelines in Multi-Model Database
+  Systems'
 ---
 # MAP-Bench: Benchmarking Cross-Model Analytical Pipelines in Multi-Model Database Systems
 > 原文: [https://arxiv.org/abs/2611.38913](https://arxiv.org/abs/2611.38913)

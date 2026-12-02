@@ -1,11 +1,13 @@
 ---
-title: "The Referee Was Right, and So Was Lean: Proof, Peer Review, and the Machine, 1665--2026"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2611.38553
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38553
 next_step: skim
+priority: medium
+slack_ts: '1796245939.687139'
+source: cs.CY - Computers and Society
+status: unread
+title: 'The Referee Was Right, and So Was Lean: Proof, Peer Review, and the Machine,
+  1665--2026'
 ---
 # The Referee Was Right, and So Was Lean: Proof, Peer Review, and the Machine, 1665--2026
 > 原文: [https://arxiv.org/abs/2611.38553](https://arxiv.org/abs/2611.38553)

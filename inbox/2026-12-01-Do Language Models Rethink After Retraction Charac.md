@@ -1,11 +1,13 @@
 ---
-title: "Do Language Models Rethink After Retraction? Characterizing Belief Revision Under Support Withdrawal"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2611.37980
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.37980
 next_step: skim
+priority: high
+slack_ts: '1796245928.749369'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: Do Language Models Rethink After Retraction? Characterizing Belief Revision
+  Under Support Withdrawal
 ---
 # Do Language Models Rethink After Retraction? Characterizing Belief Revision Under Support Withdrawal
 > 原文: [https://arxiv.org/abs/2611.37980](https://arxiv.org/abs/2611.37980)

@@ -1,11 +1,12 @@
 ---
-title: "Curved geometry of collective neural activity across the mouse brain"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2611.38947
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38947
 next_step: skim
+priority: low
+slack_ts: '1796245927.863669'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Curved geometry of collective neural activity across the mouse brain
 ---
 # Curved geometry of collective neural activity across the mouse brain
 > 原文: [https://arxiv.org/abs/2611.38947](https://arxiv.org/abs/2611.38947)

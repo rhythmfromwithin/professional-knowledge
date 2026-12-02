@@ -1,11 +1,13 @@
 ---
-title: "Watch, Learn, Assist: Unlocking Autonomous Prosthetic Manipulation via Imitation Learning"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2611.37972
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.37972
 next_step: skim
+priority: medium
+slack_ts: '1796245940.665929'
+source: cs.RO - Robotics
+status: unread
+title: 'Watch, Learn, Assist: Unlocking Autonomous Prosthetic Manipulation via Imitation
+  Learning'
 ---
 # Watch, Learn, Assist: Unlocking Autonomous Prosthetic Manipulation via Imitation Learning
 > 原文: [https://arxiv.org/abs/2611.37972](https://arxiv.org/abs/2611.37972)

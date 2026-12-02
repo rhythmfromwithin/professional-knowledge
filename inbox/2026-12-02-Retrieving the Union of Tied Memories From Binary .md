@@ -1,0 +1,16 @@
+---
+title: "Retrieving the Union of Tied Memories: From Binary Rules to Bistable Networks and Analog Circuits"
+source: "cs.NE - Neural and Evolutionary Computing"
+link: https://arxiv.org/abs/2612.00248
+priority: low
+status: unread
+interest: medium
+next_step: skim
+---
+# Retrieving the Union of Tied Memories: From Binary Rules to Bistable Networks and Analog Circuits
+> 原文: [https://arxiv.org/abs/2612.00248](https://arxiv.org/abs/2612.00248)
+
+arXiv:2612.00248v1 Announce Type: new
+Abstract: When a cue matches several stored memories equally well, a content-addressable memory must either choose among them or keep them all. We use these ties as a probe of retrieval dynamics, comparing how (i) binary, (ii) continuous, and (iii) analog memories preserve or break the symmetry between tied winners. A tie-preserving binary rule produces the union of the tied memories, which is the set of completions consistent with the cue; and for partial cues supports an exact feature-wise search over all memories.
+In contrast, continuous modern Hopfield type memories exhibit a stationary point at the mean of tied memories, which we find are {\it unstable} for large $\beta$. We show that a gate-like feature activation (with threshold $y$) stabilizes the union, and we determine its stability condition from the curvature of the energy. Additionally, we find that a second boundary, where non-winning memories turn on, is a fold ({\small{a.k.a}} saddle-node) bifurcation with bistability, hysteresis, and a cusp. We provide the phase diagram in ($\beta,y$).
+Finally, we model a single-pass analog implementation, a subthreshold winner-take-all feeding a threshold gate. We find it shares the Hopfield networks failure modes---but lacks both the feedback driven instability \& hysteresis. Device mismatch, measured against the voltage step per count, sets a precision floor that no choice of threshold removes.

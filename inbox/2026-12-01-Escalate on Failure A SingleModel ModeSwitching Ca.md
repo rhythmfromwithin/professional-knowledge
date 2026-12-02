@@ -1,11 +1,13 @@
 ---
-title: "Escalate on Failure: A Single-Model Mode-Switching Cascade for Local Code Generation"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2611.38055
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38055
 next_step: skim
+priority: low
+slack_ts: '1796245929.378089'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Escalate on Failure: A Single-Model Mode-Switching Cascade for Local Code
+  Generation'
 ---
 # Escalate on Failure: A Single-Model Mode-Switching Cascade for Local Code Generation
 > 原文: [https://arxiv.org/abs/2611.38055](https://arxiv.org/abs/2611.38055)

@@ -1,11 +1,13 @@
 ---
-title: "Audio-Augmented Sensory Technology for Everyday Mindfulness: An In-the-Wild Diary Study"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2611.38532
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38532
 next_step: skim
+priority: low
+slack_ts: '1796245925.740199'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Audio-Augmented Sensory Technology for Everyday Mindfulness: An In-the-Wild
+  Diary Study'
 ---
 # Audio-Augmented Sensory Technology for Everyday Mindfulness: An In-the-Wild Diary Study
 > 原文: [https://arxiv.org/abs/2611.38532](https://arxiv.org/abs/2611.38532)

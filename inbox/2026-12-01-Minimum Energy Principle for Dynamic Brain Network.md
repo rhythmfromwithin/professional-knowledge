@@ -1,11 +1,12 @@
 ---
-title: "Minimum Energy Principle for Dynamic Brain Network Interactions"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2611.39115
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.39115
 next_step: skim
+priority: low
+slack_ts: '1796245933.884969'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Minimum Energy Principle for Dynamic Brain Network Interactions
 ---
 # Minimum Energy Principle for Dynamic Brain Network Interactions
 > 原文: [https://arxiv.org/abs/2611.39115](https://arxiv.org/abs/2611.39115)

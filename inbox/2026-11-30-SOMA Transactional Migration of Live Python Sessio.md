@@ -1,11 +1,13 @@
 ---
-title: "SOMA: Transactional Migration of Live Python Sessions Across Heterogeneous Runtimes"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2611.35142
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35142
 next_step: skim
+priority: medium
+slack_ts: '1796245922.720929'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'SOMA: Transactional Migration of Live Python Sessions Across Heterogeneous
+  Runtimes'
 ---
 # SOMA: Transactional Migration of Live Python Sessions Across Heterogeneous Runtimes
 > 原文: [https://arxiv.org/abs/2611.35142](https://arxiv.org/abs/2611.35142)

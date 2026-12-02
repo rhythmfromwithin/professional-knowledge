@@ -1,11 +1,13 @@
 ---
-title: "Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2611.38056
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38056
 next_step: skim
+priority: low
+slack_ts: '1796245932.197329'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and
+  Quantum Key Distribution: A Case Study of ETSI Specifications'
 ---
 # Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and Quantum Key Distribution: A Case Study of ETSI Specifications
 > 原文: [https://arxiv.org/abs/2611.38056](https://arxiv.org/abs/2611.38056)

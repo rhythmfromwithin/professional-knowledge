@@ -1,11 +1,12 @@
 ---
-title: "Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2611.34954
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.34954
 next_step: skim
+priority: high
+slack_ts: '1796245924.016909'
+source: cs.LG - Machine Learning
+status: unread
+title: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference
 ---
 # Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference
 > 原文: [https://arxiv.org/abs/2611.34954](https://arxiv.org/abs/2611.34954)

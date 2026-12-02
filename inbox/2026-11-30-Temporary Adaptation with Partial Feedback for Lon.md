@@ -1,11 +1,13 @@
 ---
-title: "Temporary Adaptation with Partial Feedback for Long-Term Value Prediction in Live Streaming"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2611.34981
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.34981
 next_step: skim
+priority: high
+slack_ts: '1796245923.139379'
+source: cs.LG - Machine Learning
+status: unread
+title: Temporary Adaptation with Partial Feedback for Long-Term Value Prediction in
+  Live Streaming
 ---
 # Temporary Adaptation with Partial Feedback for Long-Term Value Prediction in Live Streaming
 > 原文: [https://arxiv.org/abs/2611.34981](https://arxiv.org/abs/2611.34981)

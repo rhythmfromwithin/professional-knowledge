@@ -1,11 +1,13 @@
 ---
-title: "SpikeBill: An Open Cost Simulator for Large Spiking Neural Networks on Multi-Chip Neuromorphic Systems"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2611.39354
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.39354
 next_step: skim
+priority: low
+slack_ts: '1796245938.731319'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'SpikeBill: An Open Cost Simulator for Large Spiking Neural Networks on Multi-Chip
+  Neuromorphic Systems'
 ---
 # SpikeBill: An Open Cost Simulator for Large Spiking Neural Networks on Multi-Chip Neuromorphic Systems
 > 原文: [https://arxiv.org/abs/2611.39354](https://arxiv.org/abs/2611.39354)

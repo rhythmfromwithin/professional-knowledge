@@ -1,11 +1,13 @@
 ---
-title: "The Geometry of Multiclass Classification: From Primal-Dual Probability Coordinates to Euclidean Realization"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2611.35070
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35070
 next_step: skim
+priority: medium
+slack_ts: '1796245923.348099'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'The Geometry of Multiclass Classification: From Primal-Dual Probability Coordinates
+  to Euclidean Realization'
 ---
 # The Geometry of Multiclass Classification: From Primal-Dual Probability Coordinates to Euclidean Realization
 > 原文: [https://arxiv.org/abs/2611.35070](https://arxiv.org/abs/2611.35070)

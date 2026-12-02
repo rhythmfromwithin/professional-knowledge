@@ -1,11 +1,13 @@
 ---
-title: "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2611.38092
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38092
 next_step: skim
+priority: high
+slack_ts: '1796245934.320539'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability
+  Reproduction Tasks'
 ---
 # Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks
 > 原文: [https://arxiv.org/abs/2611.38092](https://arxiv.org/abs/2611.38092)

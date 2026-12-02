@@ -1,11 +1,12 @@
 ---
-title: "The question of AI authorship: Literary-theoretical perspectives"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2611.35708
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35708
 next_step: skim
+priority: medium
+slack_ts: '1796245923.786439'
+source: cs.CY - Computers and Society
+status: unread
+title: 'The question of AI authorship: Literary-theoretical perspectives'
 ---
 # The question of AI authorship: Literary-theoretical perspectives
 > 原文: [https://arxiv.org/abs/2611.35708](https://arxiv.org/abs/2611.35708)

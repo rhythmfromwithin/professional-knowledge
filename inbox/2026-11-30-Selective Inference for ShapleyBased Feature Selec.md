@@ -1,11 +1,13 @@
 ---
-title: "Selective Inference for Shapley-Based Feature Selection in Nonlinear Regression Models: A Loss-Reduction Approach"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2611.35326
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35326
 next_step: skim
+priority: medium
+slack_ts: '1796245922.929229'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'Selective Inference for Shapley-Based Feature Selection in Nonlinear Regression
+  Models: A Loss-Reduction Approach'
 ---
 # Selective Inference for Shapley-Based Feature Selection in Nonlinear Regression Models: A Loss-Reduction Approach
 > 原文: [https://arxiv.org/abs/2611.35326](https://arxiv.org/abs/2611.35326)

@@ -1,11 +1,13 @@
 ---
-title: "GATE-DT: Trust-Gated Operational Digital Twins for Secure Distributed Retail and E-Commerce"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2611.38067
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38067
 next_step: skim
+priority: low
+slack_ts: '1796245930.474879'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'GATE-DT: Trust-Gated Operational Digital Twins for Secure Distributed Retail
+  and E-Commerce'
 ---
 # GATE-DT: Trust-Gated Operational Digital Twins for Secure Distributed Retail and E-Commerce
 > 原文: [https://arxiv.org/abs/2611.38067](https://arxiv.org/abs/2611.38067)

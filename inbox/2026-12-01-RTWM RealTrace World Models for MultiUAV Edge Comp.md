@@ -1,11 +1,12 @@
 ---
-title: "RTWM: Real-Trace World Models for Multi-UAV Edge Computing Networks"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2611.39025
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.39025
 next_step: skim
+priority: medium
+slack_ts: '1796245936.588619'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'RTWM: Real-Trace World Models for Multi-UAV Edge Computing Networks'
 ---
 # RTWM: Real-Trace World Models for Multi-UAV Edge Computing Networks
 > 原文: [https://arxiv.org/abs/2611.39025](https://arxiv.org/abs/2611.39025)

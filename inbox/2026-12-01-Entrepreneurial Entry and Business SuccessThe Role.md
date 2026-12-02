@@ -1,11 +1,13 @@
 ---
-title: "Entrepreneurial Entry and Business Success:The Roles of Gender, Nativity, Education, and Family Background"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2611.38835
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38835
 next_step: skim
+priority: low
+slack_ts: '1796245929.171419'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Entrepreneurial Entry and Business Success:The Roles of Gender, Nativity, Education,
+  and Family Background
 ---
 # Entrepreneurial Entry and Business Success:The Roles of Gender, Nativity, Education, and Family Background
 > 原文: [https://arxiv.org/abs/2611.38835](https://arxiv.org/abs/2611.38835)

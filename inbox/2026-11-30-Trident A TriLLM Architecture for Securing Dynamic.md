@@ -1,11 +1,12 @@
 ---
-title: "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2611.35150
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35150
 next_step: skim
+priority: high
+slack_ts: '1796245924.428359'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems'
 ---
 # Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems
 > 原文: [https://arxiv.org/abs/2611.35150](https://arxiv.org/abs/2611.35150)

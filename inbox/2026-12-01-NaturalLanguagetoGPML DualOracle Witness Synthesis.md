@@ -1,11 +1,13 @@
 ---
-title: "Natural-Language-to-GPML: Dual-Oracle Witness Synthesis, Orthogonal Subspace Merging, and Live Schema-Constrained Decoding for ISO/IEC 39075 Graph Queries"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2611.39540
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.39540
 next_step: skim
+priority: low
+slack_ts: '1796245934.570099'
+source: cs.DB - Databases
+status: unread
+title: 'Natural-Language-to-GPML: Dual-Oracle Witness Synthesis, Orthogonal Subspace
+  Merging, and Live Schema-Constrained Decoding for ISO/IEC 39075 Graph Queries'
 ---
 # Natural-Language-to-GPML: Dual-Oracle Witness Synthesis, Orthogonal Subspace Merging, and Live Schema-Constrained Decoding for ISO/IEC 39075 Graph Queries
 > 原文: [https://arxiv.org/abs/2611.39540](https://arxiv.org/abs/2611.39540)

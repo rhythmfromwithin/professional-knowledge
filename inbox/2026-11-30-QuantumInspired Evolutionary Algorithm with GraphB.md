@@ -1,11 +1,13 @@
 ---
-title: "Quantum-Inspired Evolutionary Algorithm with Graph-Based Qudit Representation and Heuristic Initialization"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2611.37360
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.37360
 next_step: skim
+priority: low
+slack_ts: '1796245922.092779'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: Quantum-Inspired Evolutionary Algorithm with Graph-Based Qudit Representation
+  and Heuristic Initialization
 ---
 # Quantum-Inspired Evolutionary Algorithm with Graph-Based Qudit Representation and Heuristic Initialization
 > 原文: [https://arxiv.org/abs/2611.37360](https://arxiv.org/abs/2611.37360)

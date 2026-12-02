@@ -1,0 +1,16 @@
+---
+interest: medium
+link: https://arxiv.org/abs/2612.00395
+next_step: skim
+priority: low
+slack_ts: '1796245957.602669'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'The Long, Winding and Dark Road to Symbolic Recovery: Are We Selecting in
+  the Right Direction?'
+---
+# The Long, Winding and Dark Road to Symbolic Recovery: Are We Selecting in the Right Direction?
+> 原文: [https://arxiv.org/abs/2612.00395](https://arxiv.org/abs/2612.00395)
+
+arXiv:2612.00395v1 Announce Type: new
+Abstract: Symbolic Regression (SR) is one of the most widely used applications of Genetic Programming (GP), able to find human-interpretable, closed-form equation models starting from training data. Modern SR algorithms typically deliver several equations instead of just one, with each candidate being a different compromise between error (fitting the training data) and complexity (equation size), following the idea that more complex equations might show a better fit but generalise less, or be more difficult to understand for human experts. In this paper, we argue that metrics used to evaluate both error and complexity in SR are not well-aligned with the quality measures that are later used to assess success. This means that the search for solutions could be misguided, and therefore inefficient. We support our reasoning showing how (i) evaluating difference in error between expressions can be performed at different abstraction levels, each one with advantages and drawbacks; (ii) complexity is usually arbitrarily defined, and difficulty of interpretation can be heavily domain-dependant; and (iii) managing multiple conflicting objectives is not straightforward and different approach to aggregating objectives leads to different evolvability of solutions. For each item, we also present recent developments in SR research which, in our opinion, are progressing in the right direction to eventually solve the inconsistencies we describe.

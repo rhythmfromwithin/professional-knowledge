@@ -1,11 +1,12 @@
 ---
-title: "Paying for Progress: Innovation Diffusion Under Regulation"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2611.35123
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.35123
 next_step: skim
+priority: low
+slack_ts: '1796245921.880109'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'Paying for Progress: Innovation Diffusion Under Regulation'
 ---
 # Paying for Progress: Innovation Diffusion Under Regulation
 > 原文: [https://arxiv.org/abs/2611.35123](https://arxiv.org/abs/2611.35123)

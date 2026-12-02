@@ -1,11 +1,13 @@
 ---
-title: "Safety Benchmarks as Measurement Instruments: A Crossed Evaluation of LLM Harm Benchmarks"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2611.39000
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.39000
 next_step: skim
+priority: medium
+slack_ts: '1796245937.752519'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Safety Benchmarks as Measurement Instruments: A Crossed Evaluation of LLM
+  Harm Benchmarks'
 ---
 # Safety Benchmarks as Measurement Instruments: A Crossed Evaluation of LLM Harm Benchmarks
 > 原文: [https://arxiv.org/abs/2611.39000](https://arxiv.org/abs/2611.39000)
