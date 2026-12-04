@@ -1,11 +1,12 @@
 ---
-title: "AWS is making a higher standard of security possible"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
 next_step: skim
+priority: high
+slack_ts: '1796345273.614069'
+source: AWS Blog
+status: unread
+title: AWS is making a higher standard of security possible
 ---
 # AWS is making a higher standard of security possible
 > 原文: [https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/](https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/)

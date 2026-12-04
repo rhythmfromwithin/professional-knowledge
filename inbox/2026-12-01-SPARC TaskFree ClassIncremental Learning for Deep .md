@@ -1,11 +1,13 @@
 ---
-title: "SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2611.38823
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38823
 next_step: skim
+priority: low
+slack_ts: '1796345271.137669'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks
+  under a Local Rule'
 ---
 # SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule
 > 原文: [https://arxiv.org/abs/2611.38823](https://arxiv.org/abs/2611.38823)

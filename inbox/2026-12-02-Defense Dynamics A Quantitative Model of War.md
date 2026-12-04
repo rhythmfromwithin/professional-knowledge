@@ -1,11 +1,12 @@
 ---
-title: "Defense Dynamics: A Quantitative Model of War"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.00224
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00224
 next_step: skim
+priority: low
+slack_ts: '1796345275.070179'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'Defense Dynamics: A Quantitative Model of War'
 ---
 # Defense Dynamics: A Quantitative Model of War
 > 原文: [https://arxiv.org/abs/2612.00224](https://arxiv.org/abs/2612.00224)

@@ -1,11 +1,13 @@
 ---
-title: "SocialWeave: Supporting Comment-supplemented Navigation of Video Content with Structured Engagement with Community Comments"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2611.38232
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38232
 next_step: skim
+priority: low
+slack_ts: '1796345271.654479'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'SocialWeave: Supporting Comment-supplemented Navigation of Video Content with
+  Structured Engagement with Community Comments'
 ---
 # SocialWeave: Supporting Comment-supplemented Navigation of Video Content with Structured Engagement with Community Comments
 > 原文: [https://arxiv.org/abs/2611.38232](https://arxiv.org/abs/2611.38232)

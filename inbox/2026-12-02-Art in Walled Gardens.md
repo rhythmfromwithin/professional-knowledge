@@ -1,11 +1,12 @@
 ---
-title: "Art in Walled Gardens"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.00013
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00013
 next_step: skim
+priority: medium
+slack_ts: '1796345273.956059'
+source: cs.CY - Computers and Society
+status: unread
+title: Art in Walled Gardens
 ---
 # Art in Walled Gardens
 > 原文: [https://arxiv.org/abs/2612.00013](https://arxiv.org/abs/2612.00013)

@@ -1,11 +1,13 @@
 ---
-title: "Beyond Standalone Indexes: A Pairing Paradigm for Approximate Nearest Neighbor Search"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.00247
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00247
 next_step: skim
+priority: low
+slack_ts: '1796345274.315089'
+source: cs.DB - Databases
+status: unread
+title: 'Beyond Standalone Indexes: A Pairing Paradigm for Approximate Nearest Neighbor
+  Search'
 ---
 # Beyond Standalone Indexes: A Pairing Paradigm for Approximate Nearest Neighbor Search
 > 原文: [https://arxiv.org/abs/2612.00247](https://arxiv.org/abs/2612.00247)

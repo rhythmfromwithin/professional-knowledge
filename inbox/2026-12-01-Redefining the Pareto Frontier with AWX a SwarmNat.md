@@ -1,11 +1,13 @@
 ---
-title: "Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2611.37962
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.37962
 next_step: skim
+priority: high
+slack_ts: '1796345270.323189'
+source: cs.LG - Machine Learning
+status: unread
+title: Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration
+  with Cost-Aware Multi-Tier Intelligence
 ---
 # Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence
 > 原文: [https://arxiv.org/abs/2611.37962](https://arxiv.org/abs/2611.37962)

@@ -1,11 +1,13 @@
 ---
-title: "SpikeToken: Learning Subword Vocabularies and Tokenizing Bytes with Spiking Networks"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2611.39140
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.39140
 next_step: skim
+priority: low
+slack_ts: '1796345271.786629'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'SpikeToken: Learning Subword Vocabularies and Tokenizing Bytes with Spiking
+  Networks'
 ---
 # SpikeToken: Learning Subword Vocabularies and Tokenizing Bytes with Spiking Networks
 > 原文: [https://arxiv.org/abs/2611.39140](https://arxiv.org/abs/2611.39140)

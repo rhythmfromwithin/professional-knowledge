@@ -1,11 +1,12 @@
 ---
-title: "Too fast to adjust: AI adoption speed and finite adjustment capacity"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2611.38254
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38254
 next_step: skim
+priority: low
+slack_ts: '1796345272.473559'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'Too fast to adjust: AI adoption speed and finite adjustment capacity'
 ---
 # Too fast to adjust: AI adoption speed and finite adjustment capacity
 > 原文: [https://arxiv.org/abs/2611.38254](https://arxiv.org/abs/2611.38254)

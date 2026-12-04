@@ -1,11 +1,13 @@
 ---
-title: "Designing for Sonic Beauty: Event-Conserving Sonification through Harmonic Optimization"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.00852
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00852
 next_step: skim
+priority: low
+slack_ts: '1796345275.424229'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'Designing for Sonic Beauty: Event-Conserving Sonification through Harmonic
+  Optimization'
 ---
 # Designing for Sonic Beauty: Event-Conserving Sonification through Harmonic Optimization
 > 原文: [https://arxiv.org/abs/2612.00852](https://arxiv.org/abs/2612.00852)

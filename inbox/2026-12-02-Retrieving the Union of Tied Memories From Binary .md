@@ -1,11 +1,13 @@
 ---
-title: "Retrieving the Union of Tied Memories: From Binary Rules to Bistable Networks and Analog Circuits"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.00248
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00248
 next_step: skim
+priority: low
+slack_ts: '1796345279.409479'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'Retrieving the Union of Tied Memories: From Binary Rules to Bistable Networks
+  and Analog Circuits'
 ---
 # Retrieving the Union of Tied Memories: From Binary Rules to Bistable Networks and Analog Circuits
 > 原文: [https://arxiv.org/abs/2612.00248](https://arxiv.org/abs/2612.00248)

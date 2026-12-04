@@ -1,11 +1,12 @@
 ---
-title: "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.00018
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00018
 next_step: skim
+priority: high
+slack_ts: '1796345276.027399'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: From Internal Evidence to Behavioral Commitment in Embodied Skill Selection
 ---
 # From Internal Evidence to Behavioral Commitment in Embodied Skill Selection
 > 原文: [https://arxiv.org/abs/2612.00018](https://arxiv.org/abs/2612.00018)

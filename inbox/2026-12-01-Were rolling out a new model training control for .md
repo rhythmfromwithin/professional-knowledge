@@ -1,11 +1,12 @@
 ---
-title: "We're rolling out a new model training control for Search Services History."
-source: "Google AI Blog"
-link: https://blog.google/products-and-platforms/products/search/search-services-history-controls/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/products-and-platforms/products/search/search-services-history-controls/
 next_step: skim
+priority: high
+slack_ts: '1796345272.720929'
+source: Google AI Blog
+status: unread
+title: We're rolling out a new model training control for Search Services History.
 ---
 # We're rolling out a new model training control for Search Services History.
 > 原文: [https://blog.google/products-and-platforms/products/search/search-services-history-controls/](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)

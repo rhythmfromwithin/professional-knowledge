@@ -1,11 +1,13 @@
 ---
-title: "SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for Building Automation"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2611.38743
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38743
 next_step: skim
+priority: medium
+slack_ts: '1796345271.518179'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for
+  Building Automation'
 ---
 # SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for Building Automation
 > 原文: [https://arxiv.org/abs/2611.38743](https://arxiv.org/abs/2611.38743)

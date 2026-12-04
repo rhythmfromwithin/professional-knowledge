@@ -1,11 +1,13 @@
 ---
-title: "Option Order and Labels in Jev-Style Visual Decisions: What Training-Free Debiasing Transfers from Text to Vision"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2611.37999
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.37999
 next_step: skim
+priority: medium
+slack_ts: '1796345269.681699'
+source: cs.CV - Computer Vision
+status: unread
+title: 'Option Order and Labels in Jev-Style Visual Decisions: What Training-Free
+  Debiasing Transfers from Text to Vision'
 ---
 # Option Order and Labels in Jev-Style Visual Decisions: What Training-Free Debiasing Transfers from Text to Vision
 > 原文: [https://arxiv.org/abs/2611.37999](https://arxiv.org/abs/2611.37999)

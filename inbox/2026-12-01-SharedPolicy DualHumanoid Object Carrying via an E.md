@@ -1,11 +1,13 @@
 ---
-title: "Shared-Policy Dual-Humanoid Object Carrying via an End-to-End Whole-Body Control Pipeline"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2611.37971
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.37971
 next_step: skim
+priority: medium
+slack_ts: '1796345271.250819'
+source: cs.RO - Robotics
+status: unread
+title: Shared-Policy Dual-Humanoid Object Carrying via an End-to-End Whole-Body Control
+  Pipeline
 ---
 # Shared-Policy Dual-Humanoid Object Carrying via an End-to-End Whole-Body Control Pipeline
 > 原文: [https://arxiv.org/abs/2611.37971](https://arxiv.org/abs/2611.37971)

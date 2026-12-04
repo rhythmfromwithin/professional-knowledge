@@ -1,11 +1,13 @@
 ---
-title: "An Equilibrium Analysis on China's Higher Education Market under Admission Uncertainty"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.01013
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.01013
 next_step: skim
+priority: low
+slack_ts: '1796345273.845529'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: An Equilibrium Analysis on China's Higher Education Market under Admission
+  Uncertainty
 ---
 # An Equilibrium Analysis on China's Higher Education Market under Admission Uncertainty
 > 原文: [https://arxiv.org/abs/2612.01013](https://arxiv.org/abs/2612.01013)

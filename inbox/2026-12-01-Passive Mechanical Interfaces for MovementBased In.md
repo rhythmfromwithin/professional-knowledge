@@ -1,11 +1,12 @@
 ---
-title: "Passive Mechanical Interfaces for Movement-Based Interaction"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2611.38380
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38380
 next_step: skim
+priority: low
+slack_ts: '1796345269.948159'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: Passive Mechanical Interfaces for Movement-Based Interaction
 ---
 # Passive Mechanical Interfaces for Movement-Based Interaction
 > 原文: [https://arxiv.org/abs/2611.38380](https://arxiv.org/abs/2611.38380)

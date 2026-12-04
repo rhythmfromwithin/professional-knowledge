@@ -1,11 +1,13 @@
 ---
-title: "Robot Operator: Social Robot Based on Large Language Model and Machine Learning for Real-time Phone Fraud Prevention"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2611.37973
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.37973
 next_step: skim
+priority: medium
+slack_ts: '1796345270.700869'
+source: cs.RO - Robotics
+status: unread
+title: 'Robot Operator: Social Robot Based on Large Language Model and Machine Learning
+  for Real-time Phone Fraud Prevention'
 ---
 # Robot Operator: Social Robot Based on Large Language Model and Machine Learning for Real-time Phone Fraud Prevention
 > 原文: [https://arxiv.org/abs/2611.37973](https://arxiv.org/abs/2611.37973)

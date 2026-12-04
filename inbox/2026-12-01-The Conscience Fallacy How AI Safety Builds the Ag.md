@@ -1,11 +1,12 @@
 ---
-title: "The Conscience Fallacy: How AI Safety Builds the Agent It Fears"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2611.38407
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38407
 next_step: skim
+priority: medium
+slack_ts: '1796345272.112809'
+source: cs.CY - Computers and Society
+status: unread
+title: 'The Conscience Fallacy: How AI Safety Builds the Agent It Fears'
 ---
 # The Conscience Fallacy: How AI Safety Builds the Agent It Fears
 > 原文: [https://arxiv.org/abs/2611.38407](https://arxiv.org/abs/2611.38407)

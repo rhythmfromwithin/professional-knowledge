@@ -1,11 +1,13 @@
 ---
-title: "SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic Digital Twins"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2611.38064
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38064
 next_step: skim
+priority: low
+slack_ts: '1796345271.026429'
+source: cs.SE - Software Engineering
+status: unread
+title: 'SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic
+  Digital Twins'
 ---
 # SCOPE-DT: Dependency-Aware Authority Containment and Recovery for Agentic Digital Twins
 > 原文: [https://arxiv.org/abs/2611.38064](https://arxiv.org/abs/2611.38064)

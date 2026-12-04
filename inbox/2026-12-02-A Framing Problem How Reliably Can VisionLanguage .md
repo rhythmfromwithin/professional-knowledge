@@ -1,11 +1,13 @@
 ---
-title: "A Framing Problem: How Reliably Can Vision-Language Models Describe Cinematic Shot Size?"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.00116
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00116
 next_step: skim
+priority: low
+slack_ts: '1796345273.145809'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'A Framing Problem: How Reliably Can Vision-Language Models Describe Cinematic
+  Shot Size?'
 ---
 # A Framing Problem: How Reliably Can Vision-Language Models Describe Cinematic Shot Size?
 > 原文: [https://arxiv.org/abs/2612.00116](https://arxiv.org/abs/2612.00116)

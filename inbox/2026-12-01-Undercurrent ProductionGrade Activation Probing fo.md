@@ -1,11 +1,12 @@
 ---
-title: "Undercurrent: Production-Grade Activation Probing for Live LLM Inference"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2611.37983
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.37983
 next_step: skim
+priority: high
+slack_ts: '1796345272.596819'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'Undercurrent: Production-Grade Activation Probing for Live LLM Inference'
 ---
 # Undercurrent: Production-Grade Activation Probing for Live LLM Inference
 > 原文: [https://arxiv.org/abs/2611.37983](https://arxiv.org/abs/2611.37983)

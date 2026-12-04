@@ -1,11 +1,12 @@
 ---
-title: "Structural Imagination Spaces: A Formal Theory of Layered Internal Structure"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2611.37961
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.37961
 next_step: skim
+priority: high
+slack_ts: '1796345271.894349'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Structural Imagination Spaces: A Formal Theory of Layered Internal Structure'
 ---
 # Structural Imagination Spaces: A Formal Theory of Layered Internal Structure
 > 原文: [https://arxiv.org/abs/2611.37961](https://arxiv.org/abs/2611.37961)

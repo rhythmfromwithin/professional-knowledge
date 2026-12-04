@@ -1,11 +1,12 @@
 ---
-title: "Online Conformal Prediction Methods for Sequential Loss Minimization"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2611.38217
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38217
 next_step: skim
+priority: medium
+slack_ts: '1796345269.552809'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Online Conformal Prediction Methods for Sequential Loss Minimization
 ---
 # Online Conformal Prediction Methods for Sequential Loss Minimization
 > 原文: [https://arxiv.org/abs/2611.38217](https://arxiv.org/abs/2611.38217)

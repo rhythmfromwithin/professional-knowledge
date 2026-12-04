@@ -1,11 +1,12 @@
 ---
-title: "Time in the Residual Stream: How Language Models Encode Temporal Horizon"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2611.37970
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.37970
 next_step: skim
+priority: high
+slack_ts: '1796345272.239999'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'Time in the Residual Stream: How Language Models Encode Temporal Horizon'
 ---
 # Time in the Residual Stream: How Language Models Encode Temporal Horizon
 > 原文: [https://arxiv.org/abs/2611.37970](https://arxiv.org/abs/2611.37970)

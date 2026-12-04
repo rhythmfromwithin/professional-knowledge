@@ -1,11 +1,13 @@
 ---
-title: "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2611.38066
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38066
 next_step: skim
+priority: high
+slack_ts: '1796345272.004779'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image
+  Generation'
 ---
 # TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation
 > 原文: [https://arxiv.org/abs/2611.38066](https://arxiv.org/abs/2611.38066)

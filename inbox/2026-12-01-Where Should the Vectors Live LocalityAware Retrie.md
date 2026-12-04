@@ -1,11 +1,13 @@
 ---
-title: "Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2611.38297
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38297
 next_step: skim
+priority: low
+slack_ts: '1796345272.851529'
+source: cs.DB - Databases
+status: unread
+title: Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed
+  SQL
 ---
 # Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL
 > 原文: [https://arxiv.org/abs/2611.38297](https://arxiv.org/abs/2611.38297)

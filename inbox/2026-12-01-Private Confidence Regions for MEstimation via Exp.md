@@ -1,11 +1,12 @@
 ---
-title: "Private Confidence Regions for M-Estimation via Exponential Mechanism Asymptotics"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2611.38389
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38389
 next_step: skim
+priority: medium
+slack_ts: '1796345270.205449'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Private Confidence Regions for M-Estimation via Exponential Mechanism Asymptotics
 ---
 # Private Confidence Regions for M-Estimation via Exponential Mechanism Asymptotics
 > 原文: [https://arxiv.org/abs/2611.38389](https://arxiv.org/abs/2611.38389)

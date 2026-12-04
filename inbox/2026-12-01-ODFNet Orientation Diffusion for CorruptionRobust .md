@@ -1,11 +1,13 @@
 ---
-title: "ODF-Net: Orientation Diffusion for Corruption-Robust Recognition on Degraded Media"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2611.37998
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.37998
 next_step: skim
+priority: medium
+slack_ts: '1796345269.416719'
+source: cs.CV - Computer Vision
+status: unread
+title: 'ODF-Net: Orientation Diffusion for Corruption-Robust Recognition on Degraded
+  Media'
 ---
 # ODF-Net: Orientation Diffusion for Corruption-Robust Recognition on Degraded Media
 > 原文: [https://arxiv.org/abs/2611.37998](https://arxiv.org/abs/2611.37998)

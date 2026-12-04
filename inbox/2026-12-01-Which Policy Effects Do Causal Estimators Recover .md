@@ -1,11 +1,13 @@
 ---
-title: "Which Policy Effects Do Causal Estimators Recover? Evidence from an Agent-Based Cournot Market with Learning Firms"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2611.38133
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2611.38133
 next_step: skim
+priority: low
+slack_ts: '1796345273.007989'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Which Policy Effects Do Causal Estimators Recover? Evidence from an Agent-Based
+  Cournot Market with Learning Firms
 ---
 # Which Policy Effects Do Causal Estimators Recover? Evidence from an Agent-Based Cournot Market with Learning Firms
 > 原文: [https://arxiv.org/abs/2611.38133](https://arxiv.org/abs/2611.38133)

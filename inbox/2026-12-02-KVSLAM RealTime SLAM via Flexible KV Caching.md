@@ -1,11 +1,12 @@
 ---
-title: "KV-SLAM: Real-Time SLAM via Flexible KV Caching"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.00050
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00050
 next_step: skim
+priority: medium
+slack_ts: '1796345277.459409'
+source: cs.CV - Computer Vision
+status: unread
+title: 'KV-SLAM: Real-Time SLAM via Flexible KV Caching'
 ---
 # KV-SLAM: Real-Time SLAM via Flexible KV Caching
 > 原文: [https://arxiv.org/abs/2612.00050](https://arxiv.org/abs/2612.00050)

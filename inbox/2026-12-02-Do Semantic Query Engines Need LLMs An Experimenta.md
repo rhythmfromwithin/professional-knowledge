@@ -1,11 +1,12 @@
 ---
-title: "Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.00949
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00949
 next_step: skim
+priority: low
+slack_ts: '1796345275.538669'
+source: cs.DB - Databases
+status: unread
+title: Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models
 ---
 # Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models
 > 原文: [https://arxiv.org/abs/2612.00949](https://arxiv.org/abs/2612.00949)

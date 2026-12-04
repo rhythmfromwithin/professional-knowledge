@@ -1,11 +1,13 @@
 ---
-title: "ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.00146
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00146
 next_step: skim
+priority: medium
+slack_ts: '1796345273.257409'
+source: cs.RO - Robotics
+status: unread
+title: 'ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing
+  for Robot Policy Adaptation'
 ---
 # ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation
 > 原文: [https://arxiv.org/abs/2612.00146](https://arxiv.org/abs/2612.00146)

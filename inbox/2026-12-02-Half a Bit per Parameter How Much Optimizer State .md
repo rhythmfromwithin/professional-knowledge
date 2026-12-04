@@ -1,11 +1,13 @@
 ---
-title: "Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive a Failed GPU?"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.00416
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00416
 next_step: skim
+priority: medium
+slack_ts: '1796345276.262319'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive
+  a Failed GPU?'
 ---
 # Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive a Failed GPU?
 > 原文: [https://arxiv.org/abs/2612.00416](https://arxiv.org/abs/2612.00416)
