@@ -1,11 +1,13 @@
 ---
-title: "CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.02761
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02761
 next_step: skim
+priority: low
+slack_ts: '1796454873.152539'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate
+  Mathematics'
 ---
 # CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics
 > 原文: [https://arxiv.org/abs/2612.02761](https://arxiv.org/abs/2612.02761)

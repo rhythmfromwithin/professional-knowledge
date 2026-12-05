@@ -1,11 +1,13 @@
 ---
-title: "Uncertainty Quantification of Least Squares Estimator for Generalized Orthogonal Procrustes Problems"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.00054
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00054
 next_step: skim
+priority: medium
+slack_ts: '1796454869.485789'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Uncertainty Quantification of Least Squares Estimator for Generalized Orthogonal
+  Procrustes Problems
 ---
 # Uncertainty Quantification of Least Squares Estimator for Generalized Orthogonal Procrustes Problems
 > 原文: [https://arxiv.org/abs/2612.00054](https://arxiv.org/abs/2612.00054)

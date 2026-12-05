@@ -1,11 +1,12 @@
 ---
-title: "Think Again: Self-challenging Interventions for Autonomous ML Research"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.01040
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.01040
 next_step: skim
+priority: low
+slack_ts: '1796454869.323839'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'Think Again: Self-challenging Interventions for Autonomous ML Research'
 ---
 # Think Again: Self-challenging Interventions for Autonomous ML Research
 > 原文: [https://arxiv.org/abs/2612.01040](https://arxiv.org/abs/2612.01040)

@@ -1,11 +1,12 @@
 ---
-title: "Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.00592
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00592
 next_step: skim
+priority: low
+slack_ts: '1796454866.286519'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation
 ---
 # Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation
 > 原文: [https://arxiv.org/abs/2612.00592](https://arxiv.org/abs/2612.00592)

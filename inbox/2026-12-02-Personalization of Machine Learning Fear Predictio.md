@@ -1,11 +1,12 @@
 ---
-title: "Personalization of Machine Learning Fear Predictions for Exposure Therapy"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.00115
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00115
 next_step: skim
+priority: low
+slack_ts: '1796454867.100649'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: Personalization of Machine Learning Fear Predictions for Exposure Therapy
 ---
 # Personalization of Machine Learning Fear Predictions for Exposure Therapy
 > 原文: [https://arxiv.org/abs/2612.00115](https://arxiv.org/abs/2612.00115)

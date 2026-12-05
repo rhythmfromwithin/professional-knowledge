@@ -1,11 +1,13 @@
 ---
-title: "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.00012
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00012
 next_step: skim
+priority: high
+slack_ts: '1796454870.452919'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across
+  Cities'
 ---
 # When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities
 > 原文: [https://arxiv.org/abs/2612.00012](https://arxiv.org/abs/2612.00012)

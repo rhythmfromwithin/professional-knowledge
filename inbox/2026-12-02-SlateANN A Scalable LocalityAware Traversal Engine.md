@@ -1,11 +1,13 @@
 ---
-title: "Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.00002
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00002
 next_step: skim
+priority: high
+slack_ts: '1796454868.500349'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate
+  Nearest Neighbor Search'
 ---
 # Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search
 > 原文: [https://arxiv.org/abs/2612.00002](https://arxiv.org/abs/2612.00002)

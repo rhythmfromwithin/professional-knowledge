@@ -1,11 +1,13 @@
 ---
-title: "What Is a Capability Lead Worth? Leadership, Demand, and Releases at the AI Frontier"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.00902
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00902
 next_step: skim
+priority: low
+slack_ts: '1796454870.113009'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: What Is a Capability Lead Worth? Leadership, Demand, and Releases at the AI
+  Frontier
 ---
 # What Is a Capability Lead Worth? Leadership, Demand, and Releases at the AI Frontier
 > 原文: [https://arxiv.org/abs/2612.00902](https://arxiv.org/abs/2612.00902)

@@ -1,11 +1,13 @@
 ---
-title: "SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.00125
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00125
 next_step: skim
+priority: medium
+slack_ts: '1796454868.833589'
+source: cs.RO - Robotics
+status: unread
+title: 'SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric
+  End-Effectors'
 ---
 # SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors
 > 原文: [https://arxiv.org/abs/2612.00125](https://arxiv.org/abs/2612.00125)

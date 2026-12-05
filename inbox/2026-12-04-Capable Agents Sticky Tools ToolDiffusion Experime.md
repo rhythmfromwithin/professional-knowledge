@@ -1,11 +1,13 @@
 ---
-title: "Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.02884
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02884
 next_step: skim
+priority: medium
+slack_ts: '1796454873.314579'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired
+  by a South Korean Public-Sector AI Champion Program'
 ---
 # Capable Agents, Sticky Tools: Tool-Diffusion Experiments with LLM Agents Inspired by a South Korean Public-Sector AI Champion Program
 > 原文: [https://arxiv.org/abs/2612.02884](https://arxiv.org/abs/2612.02884)

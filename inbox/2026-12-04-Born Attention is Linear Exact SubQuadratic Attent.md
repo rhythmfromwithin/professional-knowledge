@@ -1,11 +1,13 @@
 ---
-title: "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.02459
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02459
 next_step: skim
+priority: high
+slack_ts: '1796454872.681199'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State
+  Inference from Quantum Measurement'
 ---
 # Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement
 > 原文: [https://arxiv.org/abs/2612.02459](https://arxiv.org/abs/2612.02459)

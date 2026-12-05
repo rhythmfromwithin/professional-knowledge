@@ -1,11 +1,12 @@
 ---
-title: "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.02599
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02599
 next_step: skim
+priority: medium
+slack_ts: '1796454871.530529'
+source: cs.CV - Computer Vision
+status: unread
+title: 'ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments'
 ---
 # ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments
 > 原文: [https://arxiv.org/abs/2612.02599](https://arxiv.org/abs/2612.02599)

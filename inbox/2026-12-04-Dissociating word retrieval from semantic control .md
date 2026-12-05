@@ -1,11 +1,12 @@
 ---
-title: "Dissociating word retrieval from semantic control in lesioned language models"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.02466
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02466
 next_step: skim
+priority: high
+slack_ts: '1796454874.288739'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: Dissociating word retrieval from semantic control in lesioned language models
 ---
 # Dissociating word retrieval from semantic control in lesioned language models
 > 原文: [https://arxiv.org/abs/2612.02466](https://arxiv.org/abs/2612.02466)

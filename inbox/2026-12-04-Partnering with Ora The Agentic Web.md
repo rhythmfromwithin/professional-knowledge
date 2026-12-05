@@ -1,11 +1,12 @@
 ---
-title: "Partnering with Ora: The Agentic Web"
-source: "Sequoia Capital"
-link: https://www.sequoiacap.com/article/partnering-with-ora-the-agentic-web
-priority: high
-status: unread
 interest: medium
+link: https://www.sequoiacap.com/article/partnering-with-ora-the-agentic-web
 next_step: skim
+priority: high
+slack_ts: '1796454879.566489'
+source: Sequoia Capital
+status: unread
+title: 'Partnering with Ora: The Agentic Web'
 ---
 # Partnering with Ora: The Agentic Web
 > 原文: [https://www.sequoiacap.com/article/partnering-with-ora-the-agentic-web](https://www.sequoiacap.com/article/partnering-with-ora-the-agentic-web)

@@ -1,11 +1,13 @@
 ---
-title: "What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.00086
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00086
 next_step: skim
+priority: low
+slack_ts: '1796454870.280299'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence
+  True Alerts in LLM-Based Static-Analysis Triage'
 ---
 # What the Model Cannot See: Name-Based Trust Lets Unverifiable Sanitizers Silence True Alerts in LLM-Based Static-Analysis Triage
 > 原文: [https://arxiv.org/abs/2612.00086](https://arxiv.org/abs/2612.00086)

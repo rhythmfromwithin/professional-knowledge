@@ -1,11 +1,13 @@
 ---
-title: "Separating Configuration from Adaptation: Verifiable Semantic-to-Executable Search for Financial Web Agents"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.02480
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02480
 next_step: skim
+priority: low
+slack_ts: '1796454881.477269'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Separating Configuration from Adaptation: Verifiable Semantic-to-Executable
+  Search for Financial Web Agents'
 ---
 # Separating Configuration from Adaptation: Verifiable Semantic-to-Executable Search for Financial Web Agents
 > 原文: [https://arxiv.org/abs/2612.02480](https://arxiv.org/abs/2612.02480)

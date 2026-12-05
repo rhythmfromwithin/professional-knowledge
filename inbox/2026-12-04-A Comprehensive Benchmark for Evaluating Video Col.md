@@ -1,11 +1,13 @@
 ---
-title: "A Comprehensive Benchmark for Evaluating Video Colorization and Color Propagation Methods"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.02608
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02608
 next_step: skim
+priority: medium
+slack_ts: '1796454870.786739'
+source: cs.CV - Computer Vision
+status: unread
+title: A Comprehensive Benchmark for Evaluating Video Colorization and Color Propagation
+  Methods
 ---
 # A Comprehensive Benchmark for Evaluating Video Colorization and Color Propagation Methods
 > 原文: [https://arxiv.org/abs/2612.02608](https://arxiv.org/abs/2612.02608)

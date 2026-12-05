@@ -1,11 +1,13 @@
 ---
-title: "Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science Teachers in a Debugging Simulation"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.02721
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02721
 next_step: skim
+priority: medium
+slack_ts: '1796454874.607989'
+source: cs.CY - Computers and Society
+status: unread
+title: Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science
+  Teachers in a Debugging Simulation
 ---
 # Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science Teachers in a Debugging Simulation
 > 原文: [https://arxiv.org/abs/2612.02721](https://arxiv.org/abs/2612.02721)

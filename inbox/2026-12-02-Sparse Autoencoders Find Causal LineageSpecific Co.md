@@ -1,11 +1,13 @@
 ---
-title: "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.00003
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00003
 next_step: skim
+priority: high
+slack_ts: '1796454868.679479'
+source: cs.LG - Machine Learning
+status: unread
+title: Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin
+  Foundation Models
 ---
 # Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models
 > 原文: [https://arxiv.org/abs/2612.00003](https://arxiv.org/abs/2612.00003)

@@ -1,11 +1,12 @@
 ---
-title: "Provenance Laundering in AI-to-AI Information Circulation"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.00061
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00061
 next_step: skim
+priority: low
+slack_ts: '1796454867.261659'
+source: cs.CR - Cryptography and Security
+status: unread
+title: Provenance Laundering in AI-to-AI Information Circulation
 ---
 # Provenance Laundering in AI-to-AI Information Circulation
 > 原文: [https://arxiv.org/abs/2612.00061](https://arxiv.org/abs/2612.00061)

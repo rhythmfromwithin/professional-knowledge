@@ -1,11 +1,12 @@
 ---
-title: "Where Should the Supervisor of an LLM Agent Sit?"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.00080
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00080
 next_step: skim
+priority: low
+slack_ts: '1796454870.615969'
+source: cs.CR - Cryptography and Security
+status: unread
+title: Where Should the Supervisor of an LLM Agent Sit?
 ---
 # Where Should the Supervisor of an LLM Agent Sit?
 > 原文: [https://arxiv.org/abs/2612.00080](https://arxiv.org/abs/2612.00080)

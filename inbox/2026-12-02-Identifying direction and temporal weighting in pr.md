@@ -1,11 +1,12 @@
 ---
-title: "Identifying direction and temporal weighting in predictive cognitive maps"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.00566
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00566
 next_step: skim
+priority: low
+slack_ts: '1796454864.799199'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Identifying direction and temporal weighting in predictive cognitive maps
 ---
 # Identifying direction and temporal weighting in predictive cognitive maps
 > 原文: [https://arxiv.org/abs/2612.00566](https://arxiv.org/abs/2612.00566)

@@ -1,11 +1,13 @@
 ---
-title: "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.02673
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02673
 next_step: skim
+priority: high
+slack_ts: '1796454874.445109'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled
+  Bayesian Optimization for Prompt Search'
 ---
 # DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search
 > 原文: [https://arxiv.org/abs/2612.02673](https://arxiv.org/abs/2612.02673)

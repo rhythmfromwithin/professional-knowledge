@@ -1,11 +1,13 @@
 ---
-title: "A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.02967
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02967
 next_step: skim
+priority: low
+slack_ts: '1796454870.949109'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher
+  and Rule-based Analytics Support
 ---
 # A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support
 > 原文: [https://arxiv.org/abs/2612.02967](https://arxiv.org/abs/2612.02967)

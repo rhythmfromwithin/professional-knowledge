@@ -1,11 +1,12 @@
 ---
-title: "The Paradigm Mismatch in AI Programming"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.00410
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00410
 next_step: skim
+priority: low
+slack_ts: '1796454868.998029'
+source: cs.SE - Software Engineering
+status: unread
+title: The Paradigm Mismatch in AI Programming
 ---
 # The Paradigm Mismatch in AI Programming
 > 原文: [https://arxiv.org/abs/2612.00410](https://arxiv.org/abs/2612.00410)

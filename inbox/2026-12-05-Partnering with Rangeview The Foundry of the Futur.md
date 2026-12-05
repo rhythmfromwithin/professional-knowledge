@@ -1,0 +1,13 @@
+---
+title: "Partnering with Rangeview: The Foundry of the Future"
+source: "Sequoia Capital"
+link: https://www.sequoiacap.com/article/partnering-with-rangeview-the-foundry-of-the-future
+priority: high
+status: unread
+interest: medium
+next_step: skim
+---
+# Partnering with Rangeview: The Foundry of the Future
+> 原文: [https://www.sequoiacap.com/article/partnering-with-rangeview-the-foundry-of-the-future](https://www.sequoiacap.com/article/partnering-with-rangeview-the-foundry-of-the-future)
+
+Cameron and his team are modernizing one of the world’s oldest and most valuable manufacturing processes.

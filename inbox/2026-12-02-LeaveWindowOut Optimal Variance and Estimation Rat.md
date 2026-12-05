@@ -1,11 +1,13 @@
 ---
-title: "Leave-Window-Out: Optimal Variance and Estimation Rates for Markovian Missing Mass"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.00443
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00443
 next_step: skim
+priority: medium
+slack_ts: '1796454865.795289'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'Leave-Window-Out: Optimal Variance and Estimation Rates for Markovian Missing
+  Mass'
 ---
 # Leave-Window-Out: Optimal Variance and Estimation Rates for Markovian Missing Mass
 > 原文: [https://arxiv.org/abs/2612.00443](https://arxiv.org/abs/2612.00443)

@@ -1,11 +1,12 @@
 ---
-title: "Algorithmic entrenchment: the embedding of AI in cultural production"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.02724
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02724
 next_step: skim
+priority: medium
+slack_ts: '1796454872.361219'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Algorithmic entrenchment: the embedding of AI in cultural production'
 ---
 # Algorithmic entrenchment: the embedding of AI in cultural production
 > 原文: [https://arxiv.org/abs/2612.02724](https://arxiv.org/abs/2612.02724)

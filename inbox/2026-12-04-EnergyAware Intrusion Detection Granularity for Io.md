@@ -1,11 +1,12 @@
 ---
-title: "Energy-Aware Intrusion Detection Granularity for IoT Gateways"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.02529
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02529
 next_step: skim
+priority: low
+slack_ts: '1796454874.773549'
+source: cs.CR - Cryptography and Security
+status: unread
+title: Energy-Aware Intrusion Detection Granularity for IoT Gateways
 ---
 # Energy-Aware Intrusion Detection Granularity for IoT Gateways
 > 原文: [https://arxiv.org/abs/2612.02529](https://arxiv.org/abs/2612.02529)

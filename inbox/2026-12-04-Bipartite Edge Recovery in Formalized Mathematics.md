@@ -1,11 +1,12 @@
 ---
-title: "Bipartite Edge Recovery in Formalized Mathematics"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.02458
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02458
 next_step: skim
+priority: high
+slack_ts: '1796454872.520309'
+source: cs.LG - Machine Learning
+status: unread
+title: Bipartite Edge Recovery in Formalized Mathematics
 ---
 # Bipartite Edge Recovery in Formalized Mathematics
 > 原文: [https://arxiv.org/abs/2612.02458](https://arxiv.org/abs/2612.02458)

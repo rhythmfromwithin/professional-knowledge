@@ -1,11 +1,12 @@
 ---
-title: "Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.02476
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02476
 next_step: skim
+priority: low
+slack_ts: '1796454882.503439'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs'
 ---
 # Visualizing Probabilistic Model Checking: An Interactive Framework for CTMCs
 > 原文: [https://arxiv.org/abs/2612.02476](https://arxiv.org/abs/2612.02476)

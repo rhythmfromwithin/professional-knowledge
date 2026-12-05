@@ -1,11 +1,13 @@
 ---
-title: "Modernizing a Legacy University Course Platform: A Policy-Driven Self-Hosted Architecture"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.00231
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00231
 next_step: skim
+priority: low
+slack_ts: '1796454866.442469'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Modernizing a Legacy University Course Platform: A Policy-Driven Self-Hosted
+  Architecture'
 ---
 # Modernizing a Legacy University Course Platform: A Policy-Driven Self-Hosted Architecture
 > 原文: [https://arxiv.org/abs/2612.00231](https://arxiv.org/abs/2612.00231)

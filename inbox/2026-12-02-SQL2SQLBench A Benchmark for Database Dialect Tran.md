@@ -1,11 +1,12 @@
 ---
-title: "SQL2SQLBench: A Benchmark for Database Dialect Translation"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.00785
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00785
 next_step: skim
+priority: low
+slack_ts: '1796454867.742179'
+source: cs.DB - Databases
+status: unread
+title: 'SQL2SQLBench: A Benchmark for Database Dialect Translation'
 ---
 # SQL2SQLBench: A Benchmark for Database Dialect Translation
 > 原文: [https://arxiv.org/abs/2612.00785](https://arxiv.org/abs/2612.00785)

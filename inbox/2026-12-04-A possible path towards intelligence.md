@@ -1,11 +1,12 @@
 ---
-title: "A possible path towards intelligence"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.02533
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02533
 next_step: skim
+priority: high
+slack_ts: '1796454871.104379'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: A possible path towards intelligence
 ---
 # A possible path towards intelligence
 > 原文: [https://arxiv.org/abs/2612.02533](https://arxiv.org/abs/2612.02533)

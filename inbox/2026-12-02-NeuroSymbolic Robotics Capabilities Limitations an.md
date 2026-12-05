@@ -1,11 +1,12 @@
 ---
-title: "Neuro-Symbolic Robotics: Capabilities, Limitations, and Challenges"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.00082
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.00082
 next_step: skim
+priority: medium
+slack_ts: '1796454866.605219'
+source: cs.RO - Robotics
+status: unread
+title: 'Neuro-Symbolic Robotics: Capabilities, Limitations, and Challenges'
 ---
 # Neuro-Symbolic Robotics: Capabilities, Limitations, and Challenges
 > 原文: [https://arxiv.org/abs/2612.00082](https://arxiv.org/abs/2612.00082)

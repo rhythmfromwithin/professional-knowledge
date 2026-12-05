@@ -1,11 +1,13 @@
 ---
-title: "Designing Information and Downstream Allocation: The Case of Amazon's Buy Box"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.03200
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.03200
 next_step: skim
+priority: low
+slack_ts: '1796454874.125779'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'Designing Information and Downstream Allocation: The Case of Amazon''s Buy
+  Box'
 ---
 # Designing Information and Downstream Allocation: The Case of Amazon's Buy Box
 > 原文: [https://arxiv.org/abs/2612.03200](https://arxiv.org/abs/2612.03200)
