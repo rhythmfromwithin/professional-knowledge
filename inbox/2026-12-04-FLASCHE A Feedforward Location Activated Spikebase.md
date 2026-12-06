@@ -1,11 +1,14 @@
 ---
-title: "FLASCHE: A Feedforward Location Activated Spike-based Computational-CAM Hardening Edge-processor Using Hierarchical Feature Extraction for Rapid On-Chip Learning and Inference"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.02491
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02491
 next_step: skim
+priority: low
+slack_ts: '1796540432.649439'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'FLASCHE: A Feedforward Location Activated Spike-based Computational-CAM Hardening
+  Edge-processor Using Hierarchical Feature Extraction for Rapid On-Chip Learning
+  and Inference'
 ---
 # FLASCHE: A Feedforward Location Activated Spike-based Computational-CAM Hardening Edge-processor Using Hierarchical Feature Extraction for Rapid On-Chip Learning and Inference
 > 原文: [https://arxiv.org/abs/2612.02491](https://arxiv.org/abs/2612.02491)

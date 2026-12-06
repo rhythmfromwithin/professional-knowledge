@@ -1,11 +1,13 @@
 ---
-title: "Exact Evaluation and Optimization of the G-Criterion for Categorical Experimental Design: An Integer Programming Approach"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.02634
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02634
 next_step: skim
+priority: medium
+slack_ts: '1796540432.189859'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'Exact Evaluation and Optimization of the G-Criterion for Categorical Experimental
+  Design: An Integer Programming Approach'
 ---
 # Exact Evaluation and Optimization of the G-Criterion for Categorical Experimental Design: An Integer Programming Approach
 > 原文: [https://arxiv.org/abs/2612.02634](https://arxiv.org/abs/2612.02634)

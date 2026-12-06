@@ -1,11 +1,12 @@
 ---
-title: "Language models as blind estimators of real-world health data"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.02538
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02538
 next_step: skim
+priority: high
+slack_ts: '1796540434.018199'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: Language models as blind estimators of real-world health data
 ---
 # Language models as blind estimators of real-world health data
 > 原文: [https://arxiv.org/abs/2612.02538](https://arxiv.org/abs/2612.02538)

@@ -1,11 +1,12 @@
 ---
-title: "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.02471
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02471
 next_step: skim
+priority: high
+slack_ts: '1796540433.919339'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs'
 ---
 # Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs
 > 原文: [https://arxiv.org/abs/2612.02471](https://arxiv.org/abs/2612.02471)

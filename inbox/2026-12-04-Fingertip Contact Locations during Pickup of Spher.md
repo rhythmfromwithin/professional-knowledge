@@ -1,11 +1,12 @@
 ---
-title: "Fingertip Contact Locations during Pickup of Spheres with Different Diameters"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.02982
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02982
 next_step: skim
+priority: low
+slack_ts: '1796540432.828219'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: Fingertip Contact Locations during Pickup of Spheres with Different Diameters
 ---
 # Fingertip Contact Locations during Pickup of Spheres with Different Diameters
 > 原文: [https://arxiv.org/abs/2612.02982](https://arxiv.org/abs/2612.02982)

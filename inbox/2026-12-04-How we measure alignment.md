@@ -1,11 +1,12 @@
 ---
-title: "How we measure alignment"
-source: "OpenAI Blog"
-link: https://openai.com/index/how-we-measure-alignment
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/how-we-measure-alignment
 next_step: skim
+priority: high
+slack_ts: '1796540433.430129'
+source: OpenAI Blog
+status: unread
+title: How we measure alignment
 ---
 # How we measure alignment
 > 原文: [https://openai.com/index/how-we-measure-alignment](https://openai.com/index/how-we-measure-alignment)

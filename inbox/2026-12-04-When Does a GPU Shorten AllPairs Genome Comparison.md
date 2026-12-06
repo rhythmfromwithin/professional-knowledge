@@ -1,11 +1,13 @@
 ---
-title: "When Does a GPU Shorten All-Pairs Genome Comparison? End-to-End Modelling and Scaling with cuDDL"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.02693
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02693
 next_step: skim
+priority: medium
+slack_ts: '1796540435.572729'
+source: cs.DC - Distributed Computing
+status: unread
+title: When Does a GPU Shorten All-Pairs Genome Comparison? End-to-End Modelling and
+  Scaling with cuDDL
 ---
 # When Does a GPU Shorten All-Pairs Genome Comparison? End-to-End Modelling and Scaling with cuDDL
 > 原文: [https://arxiv.org/abs/2612.02693](https://arxiv.org/abs/2612.02693)

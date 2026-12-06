@@ -1,11 +1,12 @@
 ---
-title: "Pattern Recognition of Battery Material Dynamics in Global Trade Data"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.02530
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02530
 next_step: skim
+priority: low
+slack_ts: '1796540434.550869'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Pattern Recognition of Battery Material Dynamics in Global Trade Data
 ---
 # Pattern Recognition of Battery Material Dynamics in Global Trade Data
 > 原文: [https://arxiv.org/abs/2612.02530](https://arxiv.org/abs/2612.02530)

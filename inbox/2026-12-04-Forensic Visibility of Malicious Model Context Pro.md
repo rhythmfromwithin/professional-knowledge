@@ -1,11 +1,13 @@
 ---
-title: "Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.02513
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02513
 next_step: skim
+priority: low
+slack_ts: '1796540432.892969'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An
+  Empirical Study Across Agent and Kernel Trust Boundaries'
 ---
 # Forensic Visibility of Malicious Model Context Protocol (MCP) Servers: An Empirical Study Across Agent and Kernel Trust Boundaries
 > 原文: [https://arxiv.org/abs/2612.02513](https://arxiv.org/abs/2612.02513)

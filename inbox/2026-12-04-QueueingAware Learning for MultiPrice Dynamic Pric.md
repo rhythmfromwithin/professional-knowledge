@@ -1,11 +1,12 @@
 ---
-title: "Queueing-Aware Learning for Multi-Price Dynamic Pricing"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.02534
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02534
 next_step: skim
+priority: medium
+slack_ts: '1796540434.758469'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Queueing-Aware Learning for Multi-Price Dynamic Pricing
 ---
 # Queueing-Aware Learning for Multi-Price Dynamic Pricing
 > 原文: [https://arxiv.org/abs/2612.02534](https://arxiv.org/abs/2612.02534)

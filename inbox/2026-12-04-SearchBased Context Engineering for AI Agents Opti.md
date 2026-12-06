@@ -1,11 +1,13 @@
 ---
-title: "Search-Based Context Engineering for AI Agents: Optimizing Token Usage and Task Performance"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.02484
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02484
 next_step: skim
+priority: low
+slack_ts: '1796540435.145199'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'Search-Based Context Engineering for AI Agents: Optimizing Token Usage and
+  Task Performance'
 ---
 # Search-Based Context Engineering for AI Agents: Optimizing Token Usage and Task Performance
 > 原文: [https://arxiv.org/abs/2612.02484](https://arxiv.org/abs/2612.02484)

@@ -1,11 +1,12 @@
 ---
-title: "Rights a la Carte"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.02510
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02510
 next_step: skim
+priority: low
+slack_ts: '1796540434.947679'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Rights a la Carte
 ---
 # Rights a la Carte
 > 原文: [https://arxiv.org/abs/2612.02510](https://arxiv.org/abs/2612.02510)

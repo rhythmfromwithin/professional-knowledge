@@ -1,11 +1,12 @@
 ---
-title: "Ultra-fast GPU Graph ANNS via Accuracy-Efficiency Co-design"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.03007
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.03007
 next_step: skim
+priority: low
+slack_ts: '1796540435.447219'
+source: cs.DB - Databases
+status: unread
+title: Ultra-fast GPU Graph ANNS via Accuracy-Efficiency Co-design
 ---
 # Ultra-fast GPU Graph ANNS via Accuracy-Efficiency Co-design
 > 原文: [https://arxiv.org/abs/2612.03007](https://arxiv.org/abs/2612.03007)

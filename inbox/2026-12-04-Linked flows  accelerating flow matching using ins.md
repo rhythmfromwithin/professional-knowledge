@@ -1,11 +1,12 @@
 ---
-title: "Linked flows - accelerating flow matching using instantaneous transformations"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.02460
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02460
 next_step: skim
+priority: high
+slack_ts: '1796540434.142629'
+source: cs.LG - Machine Learning
+status: unread
+title: Linked flows - accelerating flow matching using instantaneous transformations
 ---
 # Linked flows - accelerating flow matching using instantaneous transformations
 > 原文: [https://arxiv.org/abs/2612.02460](https://arxiv.org/abs/2612.02460)

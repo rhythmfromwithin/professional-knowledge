@@ -1,11 +1,12 @@
 ---
-title: "Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.02918
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02918
 next_step: skim
+priority: low
+slack_ts: '1796540434.686859'
+source: cs.DB - Databases
+status: unread
+title: 'Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays'
 ---
 # Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays
 > 原文: [https://arxiv.org/abs/2612.02918](https://arxiv.org/abs/2612.02918)

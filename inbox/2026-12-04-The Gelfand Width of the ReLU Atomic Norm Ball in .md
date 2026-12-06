@@ -1,11 +1,12 @@
 ---
-title: "The Gelfand Width of the ReLU Atomic Norm Ball in $L^2$"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.02485
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02485
 next_step: skim
+priority: medium
+slack_ts: '1796540435.262819'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: The Gelfand Width of the ReLU Atomic Norm Ball in $L^2$
 ---
 # The Gelfand Width of the ReLU Atomic Norm Ball in $L^2$
 > 原文: [https://arxiv.org/abs/2612.02485](https://arxiv.org/abs/2612.02485)

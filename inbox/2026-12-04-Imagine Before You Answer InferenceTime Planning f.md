@@ -1,11 +1,12 @@
 ---
-title: "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.02814
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02814
 next_step: skim
+priority: high
+slack_ts: '1796540433.613169'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue'
 ---
 # Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue
 > 原文: [https://arxiv.org/abs/2612.02814](https://arxiv.org/abs/2612.02814)

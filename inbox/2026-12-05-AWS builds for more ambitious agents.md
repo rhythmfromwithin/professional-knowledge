@@ -1,11 +1,12 @@
 ---
-title: "AWS builds for more ambitious agents"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
 next_step: skim
+priority: high
+slack_ts: '1796540436.206149'
+source: AWS Blog
+status: unread
+title: AWS builds for more ambitious agents
 ---
 # AWS builds for more ambitious agents
 > 原文: [https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/)

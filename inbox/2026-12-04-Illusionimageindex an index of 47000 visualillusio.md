@@ -1,11 +1,13 @@
 ---
-title: "Illusion-image-index: an index of 47,000 visual-illusion images from the web, with model labels checked by a blind human rater"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.02924
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02924
 next_step: skim
+priority: low
+slack_ts: '1796540433.492409'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'Illusion-image-index: an index of 47,000 visual-illusion images from the web,
+  with model labels checked by a blind human rater'
 ---
 # Illusion-image-index: an index of 47,000 visual-illusion images from the web, with model labels checked by a blind human rater
 > 原文: [https://arxiv.org/abs/2612.02924](https://arxiv.org/abs/2612.02924)

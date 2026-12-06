@@ -1,11 +1,12 @@
 ---
-title: "AWS helps agents do more with your data"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/
 next_step: skim
+priority: high
+slack_ts: '1796540436.305499'
+source: AWS Blog
+status: unread
+title: AWS helps agents do more with your data
 ---
 # AWS helps agents do more with your data
 > 原文: [https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/](https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/)

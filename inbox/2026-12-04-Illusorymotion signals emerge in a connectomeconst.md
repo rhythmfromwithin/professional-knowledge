@@ -1,11 +1,13 @@
 ---
-title: "Illusory-motion signals emerge in a connectome-constrained model of the fly visual system trained on optic flow"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.02908
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02908
 next_step: skim
+priority: low
+slack_ts: '1796540433.555549'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Illusory-motion signals emerge in a connectome-constrained model of the fly
+  visual system trained on optic flow
 ---
 # Illusory-motion signals emerge in a connectome-constrained model of the fly visual system trained on optic flow
 > 原文: [https://arxiv.org/abs/2612.02908](https://arxiv.org/abs/2612.02908)

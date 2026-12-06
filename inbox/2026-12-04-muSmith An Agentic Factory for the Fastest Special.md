@@ -1,11 +1,5 @@
 ---
-title: "$\mu$Smith: An Agentic Factory for the Fastest Specialized LLM Serving Engines"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.02898
-priority: medium
-status: unread
-interest: medium
-next_step: skim
+slack_ts: '1796540435.637009'
 ---
 # $\mu$Smith: An Agentic Factory for the Fastest Specialized LLM Serving Engines
 > 原文: [https://arxiv.org/abs/2612.02898](https://arxiv.org/abs/2612.02898)

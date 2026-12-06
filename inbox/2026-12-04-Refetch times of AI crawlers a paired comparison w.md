@@ -1,11 +1,12 @@
 ---
-title: "Refetch times of AI crawlers: a paired comparison with Googlebot"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.02670
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.02670
 next_step: skim
+priority: low
+slack_ts: '1796540434.883489'
+source: cs.DB - Databases
+status: unread
+title: 'Refetch times of AI crawlers: a paired comparison with Googlebot'
 ---
 # Refetch times of AI crawlers: a paired comparison with Googlebot
 > 原文: [https://arxiv.org/abs/2612.02670](https://arxiv.org/abs/2612.02670)
