@@ -1,11 +1,12 @@
 ---
-title: "Expanding AI access for California’s public servants"
-source: "OpenAI Blog"
-link: https://openai.com/index/expanding-ai-access-california-government
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/expanding-ai-access-california-government
 next_step: skim
+priority: high
+slack_ts: '1796629100.279569'
+source: OpenAI Blog
+status: unread
+title: Expanding AI access for California’s public servants
 ---
 # Expanding AI access for California’s public servants
 > 原文: [https://openai.com/index/expanding-ai-access-california-government](https://openai.com/index/expanding-ai-access-california-government)

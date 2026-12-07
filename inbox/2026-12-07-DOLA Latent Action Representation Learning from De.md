@@ -1,0 +1,14 @@
+---
+title: "DOLA: Latent Action Representation Learning from Delta Observations"
+source: "cs.RO - Robotics"
+link: https://arxiv.org/abs/2612.06391
+priority: medium
+status: unread
+interest: medium
+next_step: skim
+---
+# DOLA: Latent Action Representation Learning from Delta Observations
+> 原文: [https://arxiv.org/abs/2612.06391](https://arxiv.org/abs/2612.06391)
+
+arXiv:2612.06391v1 Announce Type: new
+Abstract: Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models as action representation learners using two standard measures: linear probing of frozen representations, and downstream task performance of policies trained in latent action space. On simulated benchmarks, DOLA achieves the lowest linear probe error on three manipulation benchmarks, and strong downstream policy performance across all four environments, using less than 7% of the parameters of the strongest baseline. Trained on unpaired demonstrations from two robot embodiments, DOLA learns shared action structure that supports cross-embodiment transfer. On a real Franka arm, a single model trained on random task-agnostic calibration data enables zero-shot execution of generated video plans across diverse manipulation tasks, including language-conditioned object pickup in clutter. Videos are available at https://dola-ssl.github.io

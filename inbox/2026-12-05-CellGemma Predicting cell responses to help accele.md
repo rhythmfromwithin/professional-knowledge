@@ -1,11 +1,12 @@
 ---
-title: "CellGemma: Predicting cell responses to help accelerate cancer research"
-source: "DeepMind Blog"
-link: https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
-priority: high
-status: unread
 interest: medium
+link: https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
 next_step: skim
+priority: high
+slack_ts: '1796629099.820379'
+source: DeepMind Blog
+status: unread
+title: 'CellGemma: Predicting cell responses to help accelerate cancer research'
 ---
 # CellGemma: Predicting cell responses to help accelerate cancer research
 > 原文: [https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/)

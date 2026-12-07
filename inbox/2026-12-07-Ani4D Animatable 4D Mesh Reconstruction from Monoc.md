@@ -1,0 +1,14 @@
+---
+title: "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video"
+source: "cs.CV - Computer Vision"
+link: https://arxiv.org/abs/2612.06393
+priority: medium
+status: unread
+interest: medium
+next_step: skim
+---
+# Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video
+> 原文: [https://arxiv.org/abs/2612.06393](https://arxiv.org/abs/2612.06393)
+
+arXiv:2612.06393v1 Announce Type: new
+Abstract: Reconstructing animatable 3D assets from video is fundamental to 3D content creation. Recent feed-forward video-to-4D methods efficiently reconstruct motion through vertex-based deformation, but often distort rigid parts, stretch geometry, and fuse nearby parts. Skeletal animation offers a structured alternative, yet diverse skeleton topologies and scarce animated 3D data make learning across objects challenging. Our key insight is that rigged image-to-3D models pretrained on large-scale static data provide generalisable geometric and articulation priors useful for video-conditioned skeletal animation. Building on these priors, we introduce Ani4D, which predicts posed geometry and skeletons across frames, then recovers joint transformations on the asset's kinematic tree and applies linear blend skinning to produce structurally consistent animations. When no asset is given, an off-the-shelf generator and rigger produce one from the first frame, enabling video-only reconstruction of a rigged asset and its motion. To overcome 4D data scarcity, we develop an agentic pipeline that curates existing animations and generates and validates new motions, yielding 15,100 clips (4,400 agent-generated). On both our AniBench benchmark of 50 clips with unseen skeletons and four viewpoints each, and the existing MeshBench in the video-only setting, our method outperforms prior video-to-4D approaches across multiple metrics while better preserving part rigidity. Project page: https://7angel4.github.io/ani-4d/ .

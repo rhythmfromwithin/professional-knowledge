@@ -1,11 +1,12 @@
 ---
-title: "Monitor AWS Quick and Kiro usage and adoption across your organization"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/
 next_step: skim
+priority: high
+slack_ts: '1796629102.749909'
+source: AWS Blog
+status: unread
+title: Monitor AWS Quick and Kiro usage and adoption across your organization
 ---
 # Monitor AWS Quick and Kiro usage and adoption across your organization
 > 原文: [https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/](https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/)

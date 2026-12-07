@@ -1,7 +1,9 @@
 ---
-title: "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet"
-source: "Netflix Tech Blog"
-link: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4
+link: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss
+slack_ts: '1796629107.235049'
+source: Netflix Tech Blog
+title: How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet
+----2615bd06b42e---4
 priority: high
 status: unread
 interest: medium

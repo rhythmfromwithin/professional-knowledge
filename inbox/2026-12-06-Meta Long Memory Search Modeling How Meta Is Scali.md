@@ -1,11 +1,13 @@
 ---
-title: "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling"
-source: "Meta Engineering"
-link: https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
-priority: medium
-status: unread
 interest: medium
+link: https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
 next_step: skim
+priority: medium
+slack_ts: '1796629108.864129'
+source: Meta Engineering
+status: unread
+title: 'Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context
+  for Ads Recommendation Modeling'
 ---
 # Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling
 > 原文: [https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/](https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/)

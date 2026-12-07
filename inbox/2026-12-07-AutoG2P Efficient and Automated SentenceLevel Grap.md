@@ -1,0 +1,14 @@
+---
+title: "AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study"
+source: "cs.CL - Computation and Language (NLP)"
+link: https://arxiv.org/abs/2612.06464
+priority: high
+status: unread
+interest: medium
+next_step: skim
+---
+# AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study
+> 原文: [https://arxiv.org/abs/2612.06464](https://arxiv.org/abs/2612.06464)
+
+arXiv:2612.06464v1 Announce Type: new
+Abstract: The Grapheme-to-Phoneme (G2P) conversion task, which entails transforming a written text into its corresponding phonemic representation, is integral to enhancing the performance of Text-to-Speech (TTS) and Automatic Speech Recognition (ASR) systems. Despite significant progress in G2P methodologies for high-resource languages, this task remains a considerable challenge for low-resource languages, such as Persian, which possess distinct linguistic characteristics. Persian presents several complexities, including disparities between formal and informal language registers, the prevalence of homographs, the positioning of the Kasre Ezafe, and inconsistent use of the half-space character. These features undermine the effectiveness of traditional lexicon-based and rule-based G2P methods, underscoring the necessity for more robust, context-aware approaches. This study introduces a novel framework for automatically generating sentence-level G2P data by leveraging paired speech and grapheme inputs. The proposed methodology involves converting speech into phonemic sequences, applying quality-based filtering to refine the output, and constructing a high-quality phonemic corpus. The resulting dataset is employed to train an end-to-end G2P model designed to address Persian's specific linguistic challenges without reliance on supplementary modules. Experimental evaluations demonstrate the efficacy of the proposed approach in resolving the intricacies of Persian G2P conversion, delivering accurate and efficient phonemic representations. This research offers a scalable G2P solution for low-resource languages with significant implications for advancing TTS and ASR technologies.
