@@ -1,11 +1,12 @@
 ---
-title: "EvoFoundry: Turning Experience into Enterprise Agent Capability"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.06629
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06629
 next_step: skim
+priority: low
+slack_ts: '1796726423.736249'
+source: cs.SE - Software Engineering
+status: unread
+title: 'EvoFoundry: Turning Experience into Enterprise Agent Capability'
 ---
 # EvoFoundry: Turning Experience into Enterprise Agent Capability
 > 原文: [https://arxiv.org/abs/2612.06629](https://arxiv.org/abs/2612.06629)

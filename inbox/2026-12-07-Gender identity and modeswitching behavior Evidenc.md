@@ -1,11 +1,12 @@
 ---
-title: "Gender identity and mode-switching behavior: Evidence from the human voice"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.06350
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06350
 next_step: skim
+priority: low
+slack_ts: '1796726424.857549'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'Gender identity and mode-switching behavior: Evidence from the human voice'
 ---
 # Gender identity and mode-switching behavior: Evidence from the human voice
 > 原文: [https://arxiv.org/abs/2612.06350](https://arxiv.org/abs/2612.06350)

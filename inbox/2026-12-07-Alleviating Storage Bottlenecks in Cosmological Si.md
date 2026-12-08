@@ -1,11 +1,13 @@
 ---
-title: "Alleviating Storage Bottlenecks in Cosmological Simulations via Science-Preserving Lossy Compression"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.06704
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06704
 next_step: skim
+priority: medium
+slack_ts: '1796726421.681609'
+source: cs.DC - Distributed Computing
+status: unread
+title: Alleviating Storage Bottlenecks in Cosmological Simulations via Science-Preserving
+  Lossy Compression
 ---
 # Alleviating Storage Bottlenecks in Cosmological Simulations via Science-Preserving Lossy Compression
 > 原文: [https://arxiv.org/abs/2612.06704](https://arxiv.org/abs/2612.06704)

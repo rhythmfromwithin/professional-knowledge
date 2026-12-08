@@ -1,11 +1,12 @@
 ---
-title: "Level of Detail Attention: Allocating Resolution Instead of Sparsity"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.06330
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06330
 next_step: skim
+priority: high
+slack_ts: '1796726426.754649'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Level of Detail Attention: Allocating Resolution Instead of Sparsity'
 ---
 # Level of Detail Attention: Allocating Resolution Instead of Sparsity
 > 原文: [https://arxiv.org/abs/2612.06330](https://arxiv.org/abs/2612.06330)

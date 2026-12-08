@@ -1,11 +1,13 @@
 ---
-title: "DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.06469
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06469
 next_step: skim
+priority: medium
+slack_ts: '1796726423.215179'
+source: cs.RO - Robotics
+status: unread
+title: 'DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing
+  Environments'
 ---
 # DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments
 > 原文: [https://arxiv.org/abs/2612.06469](https://arxiv.org/abs/2612.06469)

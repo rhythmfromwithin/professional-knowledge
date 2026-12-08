@@ -1,11 +1,12 @@
 ---
-title: "Persons or institutions? Novelty in the ECB's monetary policy statements"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.07188
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.07188
 next_step: skim
+priority: low
+slack_ts: '1796726428.204159'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Persons or institutions? Novelty in the ECB's monetary policy statements
 ---
 # Persons or institutions? Novelty in the ECB's monetary policy statements
 > 原文: [https://arxiv.org/abs/2612.07188](https://arxiv.org/abs/2612.07188)

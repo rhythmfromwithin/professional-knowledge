@@ -1,11 +1,12 @@
 ---
-title: "Forgotten, or just hidden? Stress testing how AI models unlearn"
-source: "Microsoft Research"
-link: https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/
-priority: high
-status: unread
 interest: medium
+link: https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/
 next_step: skim
+priority: high
+slack_ts: '1796726424.133269'
+source: Microsoft Research
+status: unread
+title: Forgotten, or just hidden? Stress testing how AI models unlearn
 ---
 # Forgotten, or just hidden? Stress testing how AI models unlearn
 > 原文: [https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/](https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/)

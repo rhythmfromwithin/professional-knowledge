@@ -1,11 +1,13 @@
 ---
-title: "From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.06582
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06582
 next_step: skim
+priority: medium
+slack_ts: '1796726424.292289'
+source: cs.CY - Computers and Society
+status: unread
+title: 'From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness
+  -- Experimental Evidence from HR Professionals'
 ---
 # From Trust to Understanding: How AI Literacy Mediates Explainable AI effectiveness -- Experimental Evidence from HR Professionals
 > 原文: [https://arxiv.org/abs/2612.06582](https://arxiv.org/abs/2612.06582)

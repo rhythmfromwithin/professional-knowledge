@@ -1,11 +1,12 @@
 ---
-title: "A Large Scale Study to Understand Unreal Engine Blueprint Visual Scripting"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.06767
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06767
 next_step: skim
+priority: low
+slack_ts: '1796726420.944319'
+source: cs.SE - Software Engineering
+status: unread
+title: A Large Scale Study to Understand Unreal Engine Blueprint Visual Scripting
 ---
 # A Large Scale Study to Understand Unreal Engine Blueprint Visual Scripting
 > 原文: [https://arxiv.org/abs/2612.06767](https://arxiv.org/abs/2612.06767)

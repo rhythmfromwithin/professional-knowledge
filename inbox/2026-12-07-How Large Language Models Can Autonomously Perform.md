@@ -1,11 +1,13 @@
 ---
-title: "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.06327
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06327
 next_step: skim
+priority: high
+slack_ts: '1796726425.623759'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'How Large Language Models Can Autonomously Perform Decision Analysis: Where
+  the Boundary Lies, on a Classical Influence Diagram'
 ---
 # How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram
 > 原文: [https://arxiv.org/abs/2612.06327](https://arxiv.org/abs/2612.06327)

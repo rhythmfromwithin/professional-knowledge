@@ -1,11 +1,13 @@
 ---
-title: "Stochastic threshold sampling of exponential family activations and their gradients for efficient in-memory computing and learning"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.06739
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06739
 next_step: skim
+priority: low
+slack_ts: '1796726429.221899'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: Stochastic threshold sampling of exponential family activations and their gradients
+  for efficient in-memory computing and learning
 ---
 # Stochastic threshold sampling of exponential family activations and their gradients for efficient in-memory computing and learning
 > 原文: [https://arxiv.org/abs/2612.06739](https://arxiv.org/abs/2612.06739)

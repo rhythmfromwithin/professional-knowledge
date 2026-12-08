@@ -1,11 +1,12 @@
 ---
-title: "3 Gemini holiday trends — and prompts to try"
-source: "Google AI Blog"
-link: https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/
 next_step: skim
+priority: high
+slack_ts: '1796726420.818049'
+source: Google AI Blog
+status: unread
+title: 3 Gemini holiday trends — and prompts to try
 ---
 # 3 Gemini holiday trends — and prompts to try
 > 原文: [https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/)

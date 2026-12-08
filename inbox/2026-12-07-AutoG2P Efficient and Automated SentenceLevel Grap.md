@@ -1,11 +1,13 @@
 ---
-title: "AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.06464
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06464
 next_step: skim
+priority: high
+slack_ts: '1796726421.968569'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation
+  for Low-Resource Languages with Persian as a Case Study'
 ---
 # AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study
 > 原文: [https://arxiv.org/abs/2612.06464](https://arxiv.org/abs/2612.06464)

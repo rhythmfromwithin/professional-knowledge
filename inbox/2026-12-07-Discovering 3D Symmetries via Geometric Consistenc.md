@@ -1,11 +1,12 @@
 ---
-title: "Discovering 3D Symmetries via Geometric Consistency"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.06421
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06421
 next_step: skim
+priority: medium
+slack_ts: '1796726423.365679'
+source: cs.CV - Computer Vision
+status: unread
+title: Discovering 3D Symmetries via Geometric Consistency
 ---
 # Discovering 3D Symmetries via Geometric Consistency
 > 原文: [https://arxiv.org/abs/2612.06421](https://arxiv.org/abs/2612.06421)

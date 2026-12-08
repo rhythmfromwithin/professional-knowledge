@@ -1,11 +1,13 @@
 ---
-title: "Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.07061
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.07061
 next_step: skim
+priority: low
+slack_ts: '1796726422.762739'
+source: cs.DB - Databases
+status: unread
+title: Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision
+  Models for Property-Graph Databases
 ---
 # Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases
 > 原文: [https://arxiv.org/abs/2612.07061](https://arxiv.org/abs/2612.07061)

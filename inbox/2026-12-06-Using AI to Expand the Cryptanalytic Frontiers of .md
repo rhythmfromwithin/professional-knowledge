@@ -1,11 +1,12 @@
 ---
-title: "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L"
-source: "Meta Engineering"
-link: https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/
-priority: medium
-status: unread
 interest: medium
+link: https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/
 next_step: skim
+priority: medium
+slack_ts: '1796726420.558949'
+source: Meta Engineering
+status: unread
+title: Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L
 ---
 # Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L
 > 原文: [https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/](https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/)

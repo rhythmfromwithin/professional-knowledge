@@ -1,11 +1,12 @@
 ---
-title: "How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.06859
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06859
 next_step: skim
+priority: low
+slack_ts: '1796726425.351449'
+source: cs.SE - Software Engineering
+status: unread
+title: How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?
 ---
 # How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?
 > 原文: [https://arxiv.org/abs/2612.06859](https://arxiv.org/abs/2612.06859)

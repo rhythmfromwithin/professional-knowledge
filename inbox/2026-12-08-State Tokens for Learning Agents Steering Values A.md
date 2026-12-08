@@ -1,0 +1,15 @@
+---
+interest: medium
+link: https://arxiv.org/abs/2612.08012
+next_step: skim
+priority: high
+slack_ts: '1796726439.276709'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'State Tokens for Learning Agents: Steering Values After Training'
+---
+# State Tokens for Learning Agents: Steering Values After Training
+> 原文: [https://arxiv.org/abs/2612.08012](https://arxiv.org/abs/2612.08012)
+
+arXiv:2612.08012v1 Announce Type: new
+Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: another party's welfare is at stake), or parametric (a value dial k) - fixed by constructed supervision: the truth condition is experimenter-controlled, not estimated from text. In a toy environment where every hidden quantity is known, we show sparse preference tuning (pairs on the ~20% of games where experts disagree) is unanchored: badly off in level (k\*=4.7 where 0.5 was specified; r=0.50) and improved by label corruption. In nonlinear worlds it is safe but broken: most harm-avoidant, matching the intended expert on only 36% of decisions (explicit: 97%). The same objective with dense supervision calibrates like cloning (r=0.96): in this controlled setting, supervision coverage, rather than the objective's form, separates calibrated values from unanchored ones - and sparse tuning silently destroys an audit readout on the same pipeline (97% to 50%, reporting stakes everywhere). What coverage cannot buy is control after training: one state-conditioned model tracks its dial at inference (r=0.96), steering harm from 77% to 2-9% without retraining, retaining a partial steering lever under optimization pressure, and reporting a stake readout verifiable against ground truth (99.7% in distribution; 31% on out-of-distribution stakes). A DistilBERT bridge on the same text-rendered games replicates the core mechanisms: a learned dial token steers at inference (r=0.92), more precisely than a matched text instruction (r=0.71); the coverage law replicates; and a naive audit reads its own conditioning token until the report channel is separated from the control channel. We claim nothing about phenomenal experience, transfer beyond this bridge, or solved safety problems. Code and results: https://github.com/bariskanber/state\_tokens

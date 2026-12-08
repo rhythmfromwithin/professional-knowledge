@@ -1,11 +1,12 @@
 ---
-title: "CohesER: Cohesive Aggregation for Efficient Entity Resolution"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.06806
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06806
 next_step: skim
+priority: low
+slack_ts: '1796726422.534929'
+source: cs.DB - Databases
+status: unread
+title: 'CohesER: Cohesive Aggregation for Efficient Entity Resolution'
 ---
 # CohesER: Cohesive Aggregation for Efficient Entity Resolution
 > 原文: [https://arxiv.org/abs/2612.06806](https://arxiv.org/abs/2612.06806)

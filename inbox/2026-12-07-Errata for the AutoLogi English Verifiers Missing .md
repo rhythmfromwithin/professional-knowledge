@@ -1,11 +1,13 @@
 ---
-title: "Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.06329
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06329
 next_step: skim
+priority: high
+slack_ts: '1796726423.588729'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded
+  Constraints, and Unsatisfiable Variants'
 ---
 # Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants
 > 原文: [https://arxiv.org/abs/2612.06329](https://arxiv.org/abs/2612.06329)

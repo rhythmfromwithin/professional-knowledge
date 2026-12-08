@@ -1,11 +1,12 @@
 ---
-title: "DOLA: Latent Action Representation Learning from Delta Observations"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.06391
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06391
 next_step: skim
+priority: medium
+slack_ts: '1796726422.921019'
+source: cs.RO - Robotics
+status: unread
+title: 'DOLA: Latent Action Representation Learning from Delta Observations'
 ---
 # DOLA: Latent Action Representation Learning from Delta Observations
 > 原文: [https://arxiv.org/abs/2612.06391](https://arxiv.org/abs/2612.06391)

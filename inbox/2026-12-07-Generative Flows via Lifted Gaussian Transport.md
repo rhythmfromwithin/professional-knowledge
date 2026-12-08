@@ -1,11 +1,12 @@
 ---
-title: "Generative Flows via Lifted Gaussian Transport"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.06580
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06580
 next_step: skim
+priority: medium
+slack_ts: '1796726425.105699'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Generative Flows via Lifted Gaussian Transport
 ---
 # Generative Flows via Lifted Gaussian Transport
 > 原文: [https://arxiv.org/abs/2612.06580](https://arxiv.org/abs/2612.06580)

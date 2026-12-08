@@ -1,11 +1,12 @@
 ---
-title: "Meditation Induced Modulation of Functional Connectivity"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.06460
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06460
 next_step: skim
+priority: low
+slack_ts: '1796726427.194969'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Meditation Induced Modulation of Functional Connectivity
 ---
 # Meditation Induced Modulation of Functional Connectivity
 > 原文: [https://arxiv.org/abs/2612.06460](https://arxiv.org/abs/2612.06460)

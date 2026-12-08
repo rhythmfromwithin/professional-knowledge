@@ -1,11 +1,12 @@
 ---
-title: "Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.06393
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06393
 next_step: skim
+priority: medium
+slack_ts: '1796726421.836589'
+source: cs.CV - Computer Vision
+status: unread
+title: 'Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video'
 ---
 # Ani4D: Animatable 4D Mesh Reconstruction from Monocular Video
 > 原文: [https://arxiv.org/abs/2612.06393](https://arxiv.org/abs/2612.06393)
