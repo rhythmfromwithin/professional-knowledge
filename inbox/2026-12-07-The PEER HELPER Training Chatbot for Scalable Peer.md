@@ -1,11 +1,13 @@
 ---
-title: "The PEER HELPER Training Chatbot for Scalable Peer Advisor Training in Engineering Programs"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.06646
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06646
 next_step: skim
+priority: medium
+slack_ts: '1796813605.025629'
+source: cs.CY - Computers and Society
+status: unread
+title: The PEER HELPER Training Chatbot for Scalable Peer Advisor Training in Engineering
+  Programs
 ---
 # The PEER HELPER Training Chatbot for Scalable Peer Advisor Training in Engineering Programs
 > 原文: [https://arxiv.org/abs/2612.06646](https://arxiv.org/abs/2612.06646)

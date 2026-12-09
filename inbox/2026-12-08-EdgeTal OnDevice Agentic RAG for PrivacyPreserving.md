@@ -1,11 +1,12 @@
 ---
-title: "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.08013
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08013
 next_step: skim
+priority: high
+slack_ts: '1796813610.041279'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery'
 ---
 # EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery
 > 原文: [https://arxiv.org/abs/2612.08013](https://arxiv.org/abs/2612.08013)

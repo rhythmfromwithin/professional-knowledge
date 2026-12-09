@@ -1,11 +1,13 @@
 ---
-title: "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.06449
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06449
 next_step: skim
+priority: low
+slack_ts: '1796813604.557419'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer
+  interfaces
 ---
 # Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces
 > 原文: [https://arxiv.org/abs/2612.06449](https://arxiv.org/abs/2612.06449)

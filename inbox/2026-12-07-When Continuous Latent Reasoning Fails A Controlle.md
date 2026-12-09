@@ -1,11 +1,13 @@
 ---
-title: "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.06444
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06444
 next_step: skim
+priority: high
+slack_ts: '1796813606.120729'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'When Continuous Latent Reasoning Fails: A Controlled Study of Representation
+  Collapse'
 ---
 # When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse
 > 原文: [https://arxiv.org/abs/2612.06444](https://arxiv.org/abs/2612.06444)

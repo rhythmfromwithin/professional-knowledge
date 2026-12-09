@@ -1,11 +1,13 @@
 ---
-title: "The Rank-Provenance Gap: Silent Remapping and Its Cost in Distributed LLM Training"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.06664
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06664
 next_step: skim
+priority: medium
+slack_ts: '1796813605.224209'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'The Rank-Provenance Gap: Silent Remapping and Its Cost in Distributed LLM
+  Training'
 ---
 # The Rank-Provenance Gap: Silent Remapping and Its Cost in Distributed LLM Training
 > 原文: [https://arxiv.org/abs/2612.06664](https://arxiv.org/abs/2612.06664)

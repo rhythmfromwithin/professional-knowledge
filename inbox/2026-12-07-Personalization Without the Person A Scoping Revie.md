@@ -1,11 +1,13 @@
 ---
-title: "Personalization Without the Person: A Scoping Review of Physical AI in Assistive and Rehabilitative Systems"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.06472
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06472
 next_step: skim
+priority: low
+slack_ts: '1796813603.309499'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Personalization Without the Person: A Scoping Review of Physical AI in Assistive
+  and Rehabilitative Systems'
 ---
 # Personalization Without the Person: A Scoping Review of Physical AI in Assistive and Rehabilitative Systems
 > 原文: [https://arxiv.org/abs/2612.06472](https://arxiv.org/abs/2612.06472)

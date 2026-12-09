@@ -1,11 +1,12 @@
 ---
-title: "SWO: Structured Workflow Optimization for Self-Improving AI Agents"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.06334
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06334
 next_step: skim
+priority: high
+slack_ts: '1796813604.081369'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'SWO: Structured Workflow Optimization for Self-Improving AI Agents'
 ---
 # SWO: Structured Workflow Optimization for Self-Improving AI Agents
 > 原文: [https://arxiv.org/abs/2612.06334](https://arxiv.org/abs/2612.06334)

@@ -1,11 +1,12 @@
 ---
-title: "EgoRecall: 3D Visual Grounding from Streaming Egocentric Observations"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.08017
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08017
 next_step: skim
+priority: medium
+slack_ts: '1796813610.195609'
+source: cs.CV - Computer Vision
+status: unread
+title: 'EgoRecall: 3D Visual Grounding from Streaming Egocentric Observations'
 ---
 # EgoRecall: 3D Visual Grounding from Streaming Egocentric Observations
 > 原文: [https://arxiv.org/abs/2612.08017](https://arxiv.org/abs/2612.08017)

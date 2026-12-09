@@ -1,11 +1,13 @@
 ---
-title: "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.06368
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06368
 next_step: skim
+priority: low
+slack_ts: '1796813604.703839'
+source: cs.CR - Cryptography and Security
+status: unread
+title: Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model
+  Inference
 ---
 # Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference
 > 原文: [https://arxiv.org/abs/2612.06368](https://arxiv.org/abs/2612.06368)

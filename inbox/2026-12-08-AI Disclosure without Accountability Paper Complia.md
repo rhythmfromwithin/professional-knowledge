@@ -1,11 +1,13 @@
 ---
-title: "AI Disclosure without Accountability: Paper Compliance and the Governance Limits of Transparency in Scientific Research"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.07998
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.07998
 next_step: skim
+priority: low
+slack_ts: '1796813607.121759'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'AI Disclosure without Accountability: Paper Compliance and the Governance
+  Limits of Transparency in Scientific Research'
 ---
 # AI Disclosure without Accountability: Paper Compliance and the Governance Limits of Transparency in Scientific Research
 > 原文: [https://arxiv.org/abs/2612.07998](https://arxiv.org/abs/2612.07998)

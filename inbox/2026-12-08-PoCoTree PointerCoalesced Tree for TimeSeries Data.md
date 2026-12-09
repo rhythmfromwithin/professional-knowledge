@@ -1,11 +1,12 @@
 ---
-title: "PoCo-Tree: Pointer-Coalesced Tree for Time-Series Databases"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.08324
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08324
 next_step: skim
+priority: low
+slack_ts: '1796813615.265549'
+source: cs.DB - Databases
+status: unread
+title: 'PoCo-Tree: Pointer-Coalesced Tree for Time-Series Databases'
 ---
 # PoCo-Tree: Pointer-Coalesced Tree for Time-Series Databases
 > 原文: [https://arxiv.org/abs/2612.08324](https://arxiv.org/abs/2612.08324)

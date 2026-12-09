@@ -1,11 +1,12 @@
 ---
-title: "Why Personalized LLM Agents Fail at Implicit Preference Updates"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.06323
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06323
 next_step: skim
+priority: high
+slack_ts: '1796813606.269739'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: Why Personalized LLM Agents Fail at Implicit Preference Updates
 ---
 # Why Personalized LLM Agents Fail at Implicit Preference Updates
 > 原文: [https://arxiv.org/abs/2612.06323](https://arxiv.org/abs/2612.06323)

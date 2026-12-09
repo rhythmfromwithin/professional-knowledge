@@ -1,11 +1,13 @@
 ---
-title: "Model-Free Validation of Machine Learning Surrogate Models Using Regional Sensitivity Analysis"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.06612
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06612
 next_step: skim
+priority: medium
+slack_ts: '1796813601.431779'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Model-Free Validation of Machine Learning Surrogate Models Using Regional Sensitivity
+  Analysis
 ---
 # Model-Free Validation of Machine Learning Surrogate Models Using Regional Sensitivity Analysis
 > 原文: [https://arxiv.org/abs/2612.06612](https://arxiv.org/abs/2612.06612)

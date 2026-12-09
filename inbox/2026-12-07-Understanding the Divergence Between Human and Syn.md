@@ -1,11 +1,13 @@
 ---
-title: "Understanding the Divergence Between Human and Synthetic Participants in Privacy Research"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.06451
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06451
 next_step: skim
+priority: low
+slack_ts: '1796813605.689719'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: Understanding the Divergence Between Human and Synthetic Participants in Privacy
+  Research
 ---
 # Understanding the Divergence Between Human and Synthetic Participants in Privacy Research
 > 原文: [https://arxiv.org/abs/2612.06451](https://arxiv.org/abs/2612.06451)

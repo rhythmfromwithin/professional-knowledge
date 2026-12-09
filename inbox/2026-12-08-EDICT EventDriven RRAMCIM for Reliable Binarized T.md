@@ -1,11 +1,13 @@
 ---
-title: "EDICT: Event-Driven RRAM-CIM for Reliable Binarized Temporal Spiking Network Inference"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.08117
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08117
 next_step: skim
+priority: low
+slack_ts: '1796813609.743539'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'EDICT: Event-Driven RRAM-CIM for Reliable Binarized Temporal Spiking Network
+  Inference'
 ---
 # EDICT: Event-Driven RRAM-CIM for Reliable Binarized Temporal Spiking Network Inference
 > 原文: [https://arxiv.org/abs/2612.08117](https://arxiv.org/abs/2612.08117)

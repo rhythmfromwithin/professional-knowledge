@@ -1,11 +1,12 @@
 ---
-title: "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.06896
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06896
 next_step: skim
+priority: low
+slack_ts: '1796813602.801019'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks'
 ---
 # NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks
 > 原文: [https://arxiv.org/abs/2612.06896](https://arxiv.org/abs/2612.06896)

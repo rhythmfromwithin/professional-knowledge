@@ -1,11 +1,12 @@
 ---
-title: "Warped Wavelets Kolmogorov-Arnold Networks"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.08267
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08267
 next_step: skim
+priority: medium
+slack_ts: '1796813618.275349'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Warped Wavelets Kolmogorov-Arnold Networks
 ---
 # Warped Wavelets Kolmogorov-Arnold Networks
 > 原文: [https://arxiv.org/abs/2612.08267](https://arxiv.org/abs/2612.08267)

@@ -1,11 +1,13 @@
 ---
-title: "WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.06370
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06370
 next_step: skim
+priority: low
+slack_ts: '1796813606.637639'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'WiREBench: Evaluating AI Agents'' Capabilities in Reverse-Engineering Black-Box
+  Applications in the Real World'
 ---
 # WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World
 > 原文: [https://arxiv.org/abs/2612.06370](https://arxiv.org/abs/2612.06370)

@@ -1,11 +1,13 @@
 ---
-title: "Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.07986
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.07986
 next_step: skim
+priority: high
+slack_ts: '1796813609.141169'
+source: cs.LG - Machine Learning
+status: unread
+title: Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand
+  Forecasting
 ---
 # Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting
 > 原文: [https://arxiv.org/abs/2612.07986](https://arxiv.org/abs/2612.07986)

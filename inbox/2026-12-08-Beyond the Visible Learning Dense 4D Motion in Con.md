@@ -1,11 +1,12 @@
 ---
-title: "Beyond the Visible: Learning Dense 4D Motion in Contact-Rich Deformable Worlds"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.08018
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08018
 next_step: skim
+priority: medium
+slack_ts: '1796813608.329239'
+source: cs.CV - Computer Vision
+status: unread
+title: 'Beyond the Visible: Learning Dense 4D Motion in Contact-Rich Deformable Worlds'
 ---
 # Beyond the Visible: Learning Dense 4D Motion in Contact-Rich Deformable Worlds
 > 原文: [https://arxiv.org/abs/2612.08018](https://arxiv.org/abs/2612.08018)

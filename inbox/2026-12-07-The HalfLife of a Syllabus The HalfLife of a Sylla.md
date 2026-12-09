@@ -1,11 +1,13 @@
 ---
-title: "The Half-Life of a Syllabus: The Half-Life of a Syllabus: Software Change, Content Decay and Workload Allocation in Computing Education"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.06437
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06437
 next_step: skim
+priority: medium
+slack_ts: '1796813604.866839'
+source: cs.CY - Computers and Society
+status: unread
+title: 'The Half-Life of a Syllabus: The Half-Life of a Syllabus: Software Change,
+  Content Decay and Workload Allocation in Computing Education'
 ---
 # The Half-Life of a Syllabus: The Half-Life of a Syllabus: Software Change, Content Decay and Workload Allocation in Computing Education
 > 原文: [https://arxiv.org/abs/2612.06437](https://arxiv.org/abs/2612.06437)

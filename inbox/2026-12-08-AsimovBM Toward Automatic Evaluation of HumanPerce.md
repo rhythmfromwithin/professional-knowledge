@@ -1,11 +1,13 @@
 ---
-title: "AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.08036
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08036
 next_step: skim
+priority: medium
+slack_ts: '1796813607.871819'
+source: cs.RO - Robotics
+status: unread
+title: 'AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical
+  AI Robots'
 ---
 # AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots
 > 原文: [https://arxiv.org/abs/2612.08036](https://arxiv.org/abs/2612.08036)

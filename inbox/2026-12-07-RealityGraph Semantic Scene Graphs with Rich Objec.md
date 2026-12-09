@@ -1,11 +1,13 @@
 ---
-title: "RealityGraph: Semantic Scene Graphs with Rich Object Relationships in Augmented Reality"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.06614
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06614
 next_step: skim
+priority: low
+slack_ts: '1796813603.784799'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'RealityGraph: Semantic Scene Graphs with Rich Object Relationships in Augmented
+  Reality'
 ---
 # RealityGraph: Semantic Scene Graphs with Rich Object Relationships in Augmented Reality
 > 原文: [https://arxiv.org/abs/2612.06614](https://arxiv.org/abs/2612.06614)

@@ -1,11 +1,13 @@
 ---
-title: "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.08034
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08034
 next_step: skim
+priority: medium
+slack_ts: '1796813609.888549'
+source: cs.RO - Robotics
+status: unread
+title: 'ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in
+  Human-Robot Scenarios'
 ---
 # ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios
 > 原文: [https://arxiv.org/abs/2612.08034](https://arxiv.org/abs/2612.08034)

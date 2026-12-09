@@ -1,11 +1,12 @@
 ---
-title: "Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.08243
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08243
 next_step: skim
+priority: low
+slack_ts: '1796813608.173839'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes'
 ---
 # Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes
 > 原文: [https://arxiv.org/abs/2612.08243](https://arxiv.org/abs/2612.08243)

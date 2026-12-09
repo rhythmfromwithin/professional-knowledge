@@ -1,11 +1,13 @@
 ---
-title: "GazeSync: Reproducible Synchronization of Screen Interaction and Multi-Source Eye Tracking"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.08033
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08033
 next_step: skim
+priority: low
+slack_ts: '1796813611.093589'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'GazeSync: Reproducible Synchronization of Screen Interaction and Multi-Source
+  Eye Tracking'
 ---
 # GazeSync: Reproducible Synchronization of Screen Interaction and Multi-Source Eye Tracking
 > 原文: [https://arxiv.org/abs/2612.08033](https://arxiv.org/abs/2612.08033)

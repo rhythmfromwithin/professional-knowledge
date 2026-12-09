@@ -1,11 +1,12 @@
 ---
-title: "Meta Is Contributing Velox to the Linux Foundation"
-source: "Meta Engineering"
-link: https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/
-priority: medium
-status: unread
 interest: medium
+link: https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/
 next_step: skim
+priority: medium
+slack_ts: '1796813614.553039'
+source: Meta Engineering
+status: unread
+title: Meta Is Contributing Velox to the Linux Foundation
 ---
 # Meta Is Contributing Velox to the Linux Foundation
 > 原文: [https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/](https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/)

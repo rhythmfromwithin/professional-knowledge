@@ -1,11 +1,13 @@
 ---
-title: "Adaptive Randomized Smoothing with Certified Robustness for Mitigating Tabular Adversarial Attacks"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.07991
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.07991
 next_step: skim
+priority: high
+slack_ts: '1796813607.719939'
+source: cs.LG - Machine Learning
+status: unread
+title: Adaptive Randomized Smoothing with Certified Robustness for Mitigating Tabular
+  Adversarial Attacks
 ---
 # Adaptive Randomized Smoothing with Certified Robustness for Mitigating Tabular Adversarial Attacks
 > 原文: [https://arxiv.org/abs/2612.07991](https://arxiv.org/abs/2612.07991)

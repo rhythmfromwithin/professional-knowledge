@@ -1,11 +1,12 @@
 ---
-title: "Mixture-of-Chains: Learning Causal Graphs from Human Knowledge"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.06328
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06328
 next_step: skim
+priority: high
+slack_ts: '1796813601.265049'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Mixture-of-Chains: Learning Causal Graphs from Human Knowledge'
 ---
 # Mixture-of-Chains: Learning Causal Graphs from Human Knowledge
 > 原文: [https://arxiv.org/abs/2612.06328](https://arxiv.org/abs/2612.06328)

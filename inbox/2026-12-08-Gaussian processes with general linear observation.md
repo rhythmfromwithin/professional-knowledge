@@ -1,11 +1,13 @@
 ---
-title: "Gaussian processes with general linear observations at noisy inputs: analysis and physics-informed applications"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.08183
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08183
 next_step: skim
+priority: medium
+slack_ts: '1796813610.938549'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'Gaussian processes with general linear observations at noisy inputs: analysis
+  and physics-informed applications'
 ---
 # Gaussian processes with general linear observations at noisy inputs: analysis and physics-informed applications
 > 原文: [https://arxiv.org/abs/2612.08183](https://arxiv.org/abs/2612.08183)

@@ -1,11 +1,12 @@
 ---
-title: "A shape overlap rule that predicts fly wiring also lets networks learn"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.09229
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.09229
 next_step: skim
+priority: low
+slack_ts: '1796813606.958589'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: A shape overlap rule that predicts fly wiring also lets networks learn
 ---
 # A shape overlap rule that predicts fly wiring also lets networks learn
 > 原文: [https://arxiv.org/abs/2612.09229](https://arxiv.org/abs/2612.09229)

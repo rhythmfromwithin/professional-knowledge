@@ -1,11 +1,12 @@
 ---
-title: "${\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.06431
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06431
 next_step: skim
+priority: medium
+slack_ts: '1796813603.481079'
+source: cs.RO - Robotics
+status: unread
+title: '${   si}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation'
 ---
 # ${\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation
 > 原文: [https://arxiv.org/abs/2612.06431](https://arxiv.org/abs/2612.06431)

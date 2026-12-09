@@ -1,11 +1,12 @@
 ---
-title: "GeoCRC: Regionally Risk-controlled Spatial Decision Making for Disaster Management"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.08360
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08360
 next_step: skim
+priority: medium
+slack_ts: '1796813611.555189'
+source: cs.CY - Computers and Society
+status: unread
+title: 'GeoCRC: Regionally Risk-controlled Spatial Decision Making for Disaster Management'
 ---
 # GeoCRC: Regionally Risk-controlled Spatial Decision Making for Disaster Management
 > 原文: [https://arxiv.org/abs/2612.08360](https://arxiv.org/abs/2612.08360)

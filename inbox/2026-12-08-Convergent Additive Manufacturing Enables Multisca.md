@@ -1,11 +1,13 @@
 ---
-title: "Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.08031
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08031
 next_step: skim
+priority: medium
+slack_ts: '1796813609.295829'
+source: cs.RO - Robotics
+status: unread
+title: Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing
+  of Microfluidics and Soft Robotics
 ---
 # Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics
 > 原文: [https://arxiv.org/abs/2612.08031](https://arxiv.org/abs/2612.08031)

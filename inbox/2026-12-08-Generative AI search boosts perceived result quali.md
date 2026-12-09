@@ -1,11 +1,13 @@
 ---
-title: "Generative AI search boosts perceived result quality regardless of the underlying information availability"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.08402
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08402
 next_step: skim
+priority: medium
+slack_ts: '1796813611.243769'
+source: cs.CY - Computers and Society
+status: unread
+title: Generative AI search boosts perceived result quality regardless of the underlying
+  information availability
 ---
 # Generative AI search boosts perceived result quality regardless of the underlying information availability
 > 原文: [https://arxiv.org/abs/2612.08402](https://arxiv.org/abs/2612.08402)

@@ -1,11 +1,12 @@
 ---
-title: "Sierra completes 3 months of work in 2 days with Codex"
-source: "OpenAI Blog"
-link: https://openai.com/business/customer-stories/sierra-internal-ai-codex
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/business/customer-stories/sierra-internal-ai-codex
 next_step: skim
+priority: high
+slack_ts: '1796813604.236009'
+source: OpenAI Blog
+status: unread
+title: Sierra completes 3 months of work in 2 days with Codex
 ---
 # Sierra completes 3 months of work in 2 days with Codex
 > 原文: [https://openai.com/business/customer-stories/sierra-internal-ai-codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)

@@ -1,11 +1,13 @@
 ---
-title: "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.07999
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.07999
 next_step: skim
+priority: high
+slack_ts: '1796813609.438089'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation
+  of Multi-Modal Image Generation'
 ---
 # DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation
 > 原文: [https://arxiv.org/abs/2612.07999](https://arxiv.org/abs/2612.07999)

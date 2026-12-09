@@ -1,11 +1,13 @@
 ---
-title: "cuSpQCP and Diff-cuSpQCP: A CUDA Interior-Point Solver and Differentiable Layer for Parametric Cone Programs"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.07035
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.07035
 next_step: skim
+priority: low
+slack_ts: '1796813606.800749'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'cuSpQCP and Diff-cuSpQCP: A CUDA Interior-Point Solver and Differentiable
+  Layer for Parametric Cone Programs'
 ---
 # cuSpQCP and Diff-cuSpQCP: A CUDA Interior-Point Solver and Differentiable Layer for Parametric Cone Programs
 > 原文: [https://arxiv.org/abs/2612.07035](https://arxiv.org/abs/2612.07035)

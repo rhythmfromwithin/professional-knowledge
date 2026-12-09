@@ -1,11 +1,12 @@
 ---
-title: "VideoPkg: Bringing Code-as-Action to Small Video Agents"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.06392
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.06392
 next_step: skim
+priority: medium
+slack_ts: '1796813605.833249'
+source: cs.CV - Computer Vision
+status: unread
+title: 'VideoPkg: Bringing Code-as-Action to Small Video Agents'
 ---
 # VideoPkg: Bringing Code-as-Action to Small Video Agents
 > 原文: [https://arxiv.org/abs/2612.06392](https://arxiv.org/abs/2612.06392)
