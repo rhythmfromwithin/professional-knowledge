@@ -1,11 +1,13 @@
 ---
-title: "TIGER: Traversal-Informed Graph Enhancement with Query-Adaptive Search for OOD Vector Queries"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.08964
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08964
 next_step: skim
+priority: low
+slack_ts: '1796911582.909219'
+source: cs.DB - Databases
+status: unread
+title: 'TIGER: Traversal-Informed Graph Enhancement with Query-Adaptive Search for
+  OOD Vector Queries'
 ---
 # TIGER: Traversal-Informed Graph Enhancement with Query-Adaptive Search for OOD Vector Queries
 > 原文: [https://arxiv.org/abs/2612.08964](https://arxiv.org/abs/2612.08964)

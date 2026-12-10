@@ -1,11 +1,12 @@
 ---
-title: "Looking back on the 2026 midterms"
-source: "Anthropic"
-link: https://www.anthropic.com/research/2026-midterms
-priority: high
-status: unread
 interest: medium
+link: https://www.anthropic.com/research/2026-midterms
 next_step: skim
+priority: high
+slack_ts: '1796911581.737789'
+source: Anthropic
+status: unread
+title: Looking back on the 2026 midterms
 ---
 # Looking back on the 2026 midterms
 > 原文: [https://www.anthropic.com/research/2026-midterms](https://www.anthropic.com/research/2026-midterms)

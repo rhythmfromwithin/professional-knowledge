@@ -1,11 +1,13 @@
 ---
-title: "AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.11930
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11930
 next_step: skim
+priority: medium
+slack_ts: '1796911584.082619'
+source: cs.CY - Computers and Society
+status: unread
+title: 'AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability
+  in AI Delegation'
 ---
 # AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation
 > 原文: [https://arxiv.org/abs/2612.11930](https://arxiv.org/abs/2612.11930)

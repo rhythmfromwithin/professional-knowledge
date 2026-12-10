@@ -1,7 +1,9 @@
 ---
-title: "To Catch an Uplift: Measuring the Impact of Ads on Netflix"
-source: "Netflix Tech Blog"
-link: https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4
+link: https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss
+slack_ts: '1796911583.148019'
+source: Netflix Tech Blog
+title: 'To Catch an Uplift: Measuring the Impact of Ads on Netflix'
+----2615bd06b42e---4
 priority: high
 status: unread
 interest: medium

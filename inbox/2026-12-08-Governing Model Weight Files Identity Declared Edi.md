@@ -1,11 +1,13 @@
 ---
-title: "Governing Model Weight Files: Identity, Declared Edits, Revision Records and a Runtime Watch"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.08178
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08178
 next_step: skim
+priority: low
+slack_ts: '1796911580.806319'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Governing Model Weight Files: Identity, Declared Edits, Revision Records and
+  a Runtime Watch'
 ---
 # Governing Model Weight Files: Identity, Declared Edits, Revision Records and a Runtime Watch
 > 原文: [https://arxiv.org/abs/2612.08178](https://arxiv.org/abs/2612.08178)

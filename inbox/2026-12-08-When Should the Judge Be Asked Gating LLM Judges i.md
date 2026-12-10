@@ -1,11 +1,13 @@
 ---
-title: "When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.08485
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08485
 next_step: skim
+priority: low
+slack_ts: '1796911583.648739'
+source: cs.SE - Software Engineering
+status: unread
+title: When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause
+  Attribution for Agent Failures
 ---
 # When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures
 > 原文: [https://arxiv.org/abs/2612.08485](https://arxiv.org/abs/2612.08485)

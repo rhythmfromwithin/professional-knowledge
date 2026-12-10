@@ -1,11 +1,13 @@
 ---
-title: "Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.11787
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11787
 next_step: skim
+priority: medium
+slack_ts: '1796911585.838889'
+source: cs.RO - Robotics
+status: unread
+title: Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language
+  Model Agents
 ---
 # Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents
 > 原文: [https://arxiv.org/abs/2612.11787](https://arxiv.org/abs/2612.11787)

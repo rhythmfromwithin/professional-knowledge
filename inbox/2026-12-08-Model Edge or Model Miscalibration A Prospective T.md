@@ -1,11 +1,12 @@
 ---
-title: "Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.08019
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08019
 next_step: skim
+priority: low
+slack_ts: '1796911581.880149'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis
 ---
 # Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis
 > 原文: [https://arxiv.org/abs/2612.08019](https://arxiv.org/abs/2612.08019)

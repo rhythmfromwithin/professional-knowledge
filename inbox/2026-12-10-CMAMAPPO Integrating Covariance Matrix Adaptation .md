@@ -1,0 +1,14 @@
+---
+title: "CMA-MAPPO: Integrating Covariance Matrix Adaptation Evolution Strategy with Multi-Agent Proximal Policy Optimization for enhanced exploration in sparse-reward environments"
+source: "cs.NE - Neural and Evolutionary Computing"
+link: https://arxiv.org/abs/2612.14101
+priority: low
+status: unread
+interest: medium
+next_step: skim
+---
+# CMA-MAPPO: Integrating Covariance Matrix Adaptation Evolution Strategy with Multi-Agent Proximal Policy Optimization for enhanced exploration in sparse-reward environments
+> 原文: [https://arxiv.org/abs/2612.14101](https://arxiv.org/abs/2612.14101)
+
+arXiv:2612.14101v1 Announce Type: new
+Abstract: CMA-MAPPO combines multi-agent Proximal Policy Optimization (MAPPO) with the Covariance Matrix Adaptation Evolution Strategy (CMA-ES) to improve exploration in dynamic environments with sparse rewards. An inner PPO loop trains a shared policy with agent identity embeddings and local and joint-state critics under centralized training with decentralized execution. An outer CMA-ES loop periodically adapts the distribution of initial agent states. Training draws 70% of initial states from the default task distribution and 30% from the curriculum, while evaluation uses only the default distribution. We evaluate CMA-MAPPO on six dynamic optimization benchmarks in three dimensions, with additional experiments in up to 100 dimensions. We compare it with eight baselines: MAPPO, IPPO, MAPPO-RND, ALP-GMM, GoExplore-Restart, MERL, CMA-ES, and Differential Evolution. CMA-MAPPO achieves the best overall mean rank (1.000). A Friedman test finds differences among the algorithms ($p < 0.001$), and comparisons on individual benchmarks show significant gains over evolutionary baselines.

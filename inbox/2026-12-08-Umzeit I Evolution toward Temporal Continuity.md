@@ -1,11 +1,12 @@
 ---
-title: "Umzeit I: Evolution toward Temporal Continuity"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.08435
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08435
 next_step: skim
+priority: low
+slack_ts: '1796911583.348029'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'Umzeit I: Evolution toward Temporal Continuity'
 ---
 # Umzeit I: Evolution toward Temporal Continuity
 > 原文: [https://arxiv.org/abs/2612.08435](https://arxiv.org/abs/2612.08435)

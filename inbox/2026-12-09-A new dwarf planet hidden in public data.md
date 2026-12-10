@@ -1,11 +1,12 @@
 ---
-title: "A new dwarf planet, hidden in public data"
-source: "Anthropic"
-link: https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data
-priority: high
-status: unread
 interest: medium
+link: https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data
 next_step: skim
+priority: high
+slack_ts: '1796911584.002129'
+source: Anthropic
+status: unread
+title: A new dwarf planet, hidden in public data
 ---
 # A new dwarf planet, hidden in public data
 > 原文: [https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)

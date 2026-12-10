@@ -1,0 +1,14 @@
+---
+title: "A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware"
+source: "cs.NE - Neural and Evolutionary Computing"
+link: https://arxiv.org/abs/2612.14934
+priority: low
+status: unread
+interest: medium
+next_step: skim
+---
+# A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware
+> 原文: [https://arxiv.org/abs/2612.14934](https://arxiv.org/abs/2612.14934)
+
+arXiv:2612.14934v1 Announce Type: new
+Abstract: Training spiking neural networks with machine-learning- inspired gradient methods on mixed-signal neuromorphic hardware is challenging: physical substrates are "non-differentiable", only partially observable, and exhibit stochasticity, finite dynamic ranges, and deviations from idealized mathematical models. Systems such as BrainScaleS-2 (BSS-2) emulate time-continuous adaptive exponential integrate-and-fire neuron dynamics in analog circuits, typically accelerated by 1000-fold compared to biological real time, combined with digital spike routing. Although hardware-in-the-loop training has been used over the past decade on BrainScaleS architectures to compensate for substrate imperfections by injecting hardware measurements into the forward pass, parameter updates still commonly rely on gradients derived from idealized dynamics, causing gradient misalignment when hardware non-idealities substantially distort circuit behavior. In this work, we extend our PyTorch-based hxtorch framework with modular behavioral models of non- ideal behavior, using BSS-2 as an example. Using just-in-time code generation, the simulation algorithm is dynamically assembled at runtime to include only user-selected effects. We provide both a hardware-aware mode --- which incorporates effects such as range saturation into the backward pass --- for substrate-aware training, and a hardware-unaware mode for software-hardware co-design. Additionally, we introduce automated routines to characterize and extract noise and range-bound parameters directly from BSS-2 hardware, demonstrating a faithful reproduction of circuit-level temporal noise and saturation limits in simulation.

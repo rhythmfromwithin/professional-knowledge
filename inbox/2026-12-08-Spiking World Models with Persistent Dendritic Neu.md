@@ -1,11 +1,12 @@
 ---
-title: "Spiking World Models with Persistent Dendritic Neurons"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.08109
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08109
 next_step: skim
+priority: low
+slack_ts: '1796911582.832099'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: Spiking World Models with Persistent Dendritic Neurons
 ---
 # Spiking World Models with Persistent Dendritic Neurons
 > 原文: [https://arxiv.org/abs/2612.08109](https://arxiv.org/abs/2612.08109)

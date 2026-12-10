@@ -1,11 +1,13 @@
 ---
-title: "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.08167
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08167
 next_step: skim
+priority: high
+slack_ts: '1796911581.669429'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: Learning Set-Valued Generation for Language Models through Structured Deliberation
+  and Attribution
 ---
 # Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution
 > 原文: [https://arxiv.org/abs/2612.08167](https://arxiv.org/abs/2612.08167)

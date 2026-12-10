@@ -1,11 +1,13 @@
 ---
-title: "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.11774
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11774
 next_step: skim
+priority: low
+slack_ts: '1796911584.436069'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and
+  Extraction of Historical Print?'
 ---
 # Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?
 > 原文: [https://arxiv.org/abs/2612.11774](https://arxiv.org/abs/2612.11774)

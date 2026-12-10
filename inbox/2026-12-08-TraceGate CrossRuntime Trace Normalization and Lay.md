@@ -1,11 +1,13 @@
 ---
-title: "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.08011
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08011
 next_step: skim
+priority: high
+slack_ts: '1796911583.281479'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for
+  Local Agents'
 ---
 # TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents
 > 原文: [https://arxiv.org/abs/2612.08011](https://arxiv.org/abs/2612.08011)

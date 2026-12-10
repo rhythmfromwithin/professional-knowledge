@@ -1,11 +1,13 @@
 ---
-title: "TailSafe: Avoiding Conditional-Tail Loss in User-Level Differentially Private HPC Job Traces"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.12453
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.12453
 next_step: skim
+priority: medium
+slack_ts: '1796911587.828989'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'TailSafe: Avoiding Conditional-Tail Loss in User-Level Differentially Private
+  HPC Job Traces'
 ---
 # TailSafe: Avoiding Conditional-Tail Loss in User-Level Differentially Private HPC Job Traces
 > 原文: [https://arxiv.org/abs/2612.12453](https://arxiv.org/abs/2612.12453)

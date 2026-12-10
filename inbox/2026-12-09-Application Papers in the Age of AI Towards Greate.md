@@ -1,11 +1,13 @@
 ---
-title: "Application Papers in the Age of AI: Towards Greater Impact in the Domain Sciences"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.12247
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.12247
 next_step: skim
+priority: low
+slack_ts: '1796911584.509419'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Application Papers in the Age of AI: Towards Greater Impact in the Domain
+  Sciences'
 ---
 # Application Papers in the Age of AI: Towards Greater Impact in the Domain Sciences
 > 原文: [https://arxiv.org/abs/2612.12247](https://arxiv.org/abs/2612.12247)

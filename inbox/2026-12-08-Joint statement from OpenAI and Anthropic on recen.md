@@ -1,11 +1,12 @@
 ---
-title: "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
-source: "OpenAI Blog"
-link: https://openai.com/index/joint-statement-recent-advances-cryptography
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/joint-statement-recent-advances-cryptography
 next_step: skim
+priority: high
+slack_ts: '1796911581.511859'
+source: OpenAI Blog
+status: unread
+title: Joint statement from OpenAI and Anthropic on recent advances in cryptography
 ---
 # Joint statement from OpenAI and Anthropic on recent advances in cryptography
 > 原文: [https://openai.com/index/joint-statement-recent-advances-cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)

@@ -1,11 +1,13 @@
 ---
-title: "Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT Data Processing"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.08231
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08231
 next_step: skim
+priority: low
+slack_ts: '1796911582.170579'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT
+  Data Processing'
 ---
 # Q-PACE: Quorum-Controlled Private Aggregate Release for Decentralized IoT Data Processing
 > 原文: [https://arxiv.org/abs/2612.08231](https://arxiv.org/abs/2612.08231)

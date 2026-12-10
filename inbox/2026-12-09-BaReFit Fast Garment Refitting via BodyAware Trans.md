@@ -1,11 +1,12 @@
 ---
-title: "BaReFit: Fast Garment Refitting via Body-Aware Transfer and Learned Refinement"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.11832
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11832
 next_step: skim
+priority: medium
+slack_ts: '1796911584.836489'
+source: cs.CV - Computer Vision
+status: unread
+title: 'BaReFit: Fast Garment Refitting via Body-Aware Transfer and Learned Refinement'
 ---
 # BaReFit: Fast Garment Refitting via Body-Aware Transfer and Learned Refinement
 > 原文: [https://arxiv.org/abs/2612.11832](https://arxiv.org/abs/2612.11832)

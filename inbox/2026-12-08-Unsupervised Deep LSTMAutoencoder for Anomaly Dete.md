@@ -1,11 +1,13 @@
 ---
-title: "Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.08172
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08172
 next_step: skim
+priority: low
+slack_ts: '1796911583.495919'
+source: cs.CR - Cryptography and Security
+status: unread
+title: Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital
+  Substation
 ---
 # Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation
 > 原文: [https://arxiv.org/abs/2612.08172](https://arxiv.org/abs/2612.08172)

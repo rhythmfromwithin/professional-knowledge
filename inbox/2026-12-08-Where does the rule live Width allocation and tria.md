@@ -1,11 +1,13 @@
 ---
-title: "Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.08577
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08577
 next_step: skim
+priority: low
+slack_ts: '1796911583.789279'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Where does the rule live? Width allocation and trial stage shape the division
+  of labor in recurrent networks for working memory
 ---
 # Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory
 > 原文: [https://arxiv.org/abs/2612.08577](https://arxiv.org/abs/2612.08577)

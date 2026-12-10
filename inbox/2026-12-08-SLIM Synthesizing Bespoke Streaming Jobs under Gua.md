@@ -1,11 +1,12 @@
 ---
-title: "SLIM: Synthesizing Bespoke Streaming Jobs under Guarded Invariants"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.09179
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.09179
 next_step: skim
+priority: low
+slack_ts: '1796911582.386739'
+source: cs.DB - Databases
+status: unread
+title: 'SLIM: Synthesizing Bespoke Streaming Jobs under Guarded Invariants'
 ---
 # SLIM: Synthesizing Bespoke Streaming Jobs under Guarded Invariants
 > 原文: [https://arxiv.org/abs/2612.09179](https://arxiv.org/abs/2612.09179)

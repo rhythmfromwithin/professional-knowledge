@@ -1,11 +1,13 @@
 ---
-title: "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.11765
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11765
 next_step: skim
+priority: high
+slack_ts: '1796911584.365799'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited
+  Study of Candidate Evaluation and Physical-Design Outcomes'
 ---
 # Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes
 > 原文: [https://arxiv.org/abs/2612.11765](https://arxiv.org/abs/2612.11765)

@@ -1,11 +1,13 @@
 ---
-title: "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/
 next_step: skim
+priority: high
+slack_ts: '1796911581.429479'
+source: AWS Blog
+status: unread
+title: Introducing training, model deployment, and observability capabilities for
+  SageMaker HyperPod EKS in SageMaker Studio
 ---
 # Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio
 > 原文: [https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/)

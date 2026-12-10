@@ -1,11 +1,13 @@
 ---
-title: "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.08000
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08000
 next_step: skim
+priority: high
+slack_ts: '1796911582.613049'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized
+  Google Distance
 ---
 # Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance
 > 原文: [https://arxiv.org/abs/2612.08000](https://arxiv.org/abs/2612.08000)

@@ -1,11 +1,13 @@
 ---
-title: "Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.11730
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11730
 next_step: skim
+priority: high
+slack_ts: '1796911584.578829'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe
+  Enrichment'
 ---
 # Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment
 > 原文: [https://arxiv.org/abs/2612.11730](https://arxiv.org/abs/2612.11730)

@@ -1,11 +1,13 @@
 ---
-title: "How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph Systems"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.08565
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08565
 next_step: skim
+priority: low
+slack_ts: '1796911580.975609'
+source: cs.SE - Software Engineering
+status: unread
+title: How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph
+  Systems
 ---
 # How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph Systems
 > 原文: [https://arxiv.org/abs/2612.08565](https://arxiv.org/abs/2612.08565)

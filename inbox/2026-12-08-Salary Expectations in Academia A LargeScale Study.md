@@ -1,11 +1,12 @@
 ---
-title: "Salary Expectations in Academia: A Large-Scale Study of Gender Differences"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.07997
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.07997
 next_step: skim
+priority: low
+slack_ts: '1796911582.467919'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'Salary Expectations in Academia: A Large-Scale Study of Gender Differences'
 ---
 # Salary Expectations in Academia: A Large-Scale Study of Gender Differences
 > 原文: [https://arxiv.org/abs/2612.07997](https://arxiv.org/abs/2612.07997)

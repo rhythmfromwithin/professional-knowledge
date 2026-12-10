@@ -1,11 +1,13 @@
 ---
-title: "Volume-Adaptive Machine Learning Framework for Dynamic Nurse Staffing in Emergency Department Surge Periods"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.08284
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08284
 next_step: skim
+priority: medium
+slack_ts: '1796911583.574259'
+source: cs.DC - Distributed Computing
+status: unread
+title: Volume-Adaptive Machine Learning Framework for Dynamic Nurse Staffing in Emergency
+  Department Surge Periods
 ---
 # Volume-Adaptive Machine Learning Framework for Dynamic Nurse Staffing in Emergency Department Surge Periods
 > 原文: [https://arxiv.org/abs/2612.08284](https://arxiv.org/abs/2612.08284)

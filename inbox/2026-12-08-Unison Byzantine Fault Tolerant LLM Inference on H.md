@@ -1,11 +1,12 @@
 ---
-title: "Unison: Byzantine Fault Tolerant LLM Inference on Heterogeneous GPUs"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.08359
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08359
 next_step: skim
+priority: medium
+slack_ts: '1796911583.418869'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'Unison: Byzantine Fault Tolerant LLM Inference on Heterogeneous GPUs'
 ---
 # Unison: Byzantine Fault Tolerant LLM Inference on Heterogeneous GPUs
 > 原文: [https://arxiv.org/abs/2612.08359](https://arxiv.org/abs/2612.08359)

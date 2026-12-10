@@ -1,11 +1,13 @@
 ---
-title: "When keeping pace is not enough: An accounting framework for artificial intelligence catastrophic risk"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.08421
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.08421
 next_step: skim
+priority: medium
+slack_ts: '1796911583.717609'
+source: cs.CY - Computers and Society
+status: unread
+title: 'When keeping pace is not enough: An accounting framework for artificial intelligence
+  catastrophic risk'
 ---
 # When keeping pace is not enough: An accounting framework for artificial intelligence catastrophic risk
 > 原文: [https://arxiv.org/abs/2612.08421](https://arxiv.org/abs/2612.08421)

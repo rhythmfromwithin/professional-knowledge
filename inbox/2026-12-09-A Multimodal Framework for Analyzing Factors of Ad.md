@@ -1,11 +1,13 @@
 ---
-title: "A Multi-modal Framework for Analyzing Factors of Advertisement Liking and Prediction of Purchase Intent Through Emotionomics"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.11783
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11783
 next_step: skim
+priority: medium
+slack_ts: '1796911583.925379'
+source: cs.CY - Computers and Society
+status: unread
+title: A Multi-modal Framework for Analyzing Factors of Advertisement Liking and Prediction
+  of Purchase Intent Through Emotionomics
 ---
 # A Multi-modal Framework for Analyzing Factors of Advertisement Liking and Prediction of Purchase Intent Through Emotionomics
 > 原文: [https://arxiv.org/abs/2612.11783](https://arxiv.org/abs/2612.11783)

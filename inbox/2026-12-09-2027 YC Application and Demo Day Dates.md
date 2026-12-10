@@ -1,11 +1,12 @@
 ---
-title: "2027 YC Application and Demo Day Dates"
-source: "Y Combinator"
-link: https://www.ycombinator.com/blog/2027-app-and-demoday-dates/
-priority: high
-status: unread
 interest: medium
+link: https://www.ycombinator.com/blog/2027-app-and-demoday-dates/
 next_step: skim
+priority: high
+slack_ts: '1796911583.854849'
+source: Y Combinator
+status: unread
+title: 2027 YC Application and Demo Day Dates
 ---
 # 2027 YC Application and Demo Day Dates
 > 原文: [https://www.ycombinator.com/blog/2027-app-and-demoday-dates/](https://www.ycombinator.com/blog/2027-app-and-demoday-dates/)

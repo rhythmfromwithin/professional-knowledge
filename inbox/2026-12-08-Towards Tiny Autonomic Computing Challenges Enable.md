@@ -1,11 +1,13 @@
 ---
-title: "Towards Tiny Autonomic Computing: Challenges, Enablers, and Open Research Directions"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.07995
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.07995
 next_step: skim
+priority: medium
+slack_ts: '1796911583.217109'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'Towards Tiny Autonomic Computing: Challenges, Enablers, and Open Research
+  Directions'
 ---
 # Towards Tiny Autonomic Computing: Challenges, Enablers, and Open Research Directions
 > 原文: [https://arxiv.org/abs/2612.07995](https://arxiv.org/abs/2612.07995)
