@@ -1,11 +1,12 @@
 ---
-title: "Let's Invert It! From RDF to Relational Data with R2RML"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.11718
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11718
 next_step: skim
+priority: low
+slack_ts: '1797000098.944349'
+source: cs.DB - Databases
+status: unread
+title: Let's Invert It! From RDF to Relational Data with R2RML
 ---
 # Let's Invert It! From RDF to Relational Data with R2RML
 > 原文: [https://arxiv.org/abs/2612.11718](https://arxiv.org/abs/2612.11718)

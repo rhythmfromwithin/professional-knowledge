@@ -1,11 +1,13 @@
 ---
-title: "Hard Resets Compose: Exact Time-Parallel Spiking Neurons via Piecewise-Affine Map Scans"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.11799
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11799
 next_step: skim
+priority: low
+slack_ts: '1797000096.616679'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'Hard Resets Compose: Exact Time-Parallel Spiking Neurons via Piecewise-Affine
+  Map Scans'
 ---
 # Hard Resets Compose: Exact Time-Parallel Spiking Neurons via Piecewise-Affine Map Scans
 > 原文: [https://arxiv.org/abs/2612.11799](https://arxiv.org/abs/2612.11799)

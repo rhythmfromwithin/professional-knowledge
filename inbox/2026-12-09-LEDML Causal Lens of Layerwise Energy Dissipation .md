@@ -1,11 +1,12 @@
 ---
-title: "LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.11729
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11729
 next_step: skim
+priority: high
+slack_ts: '1797000098.488129'
+source: cs.LG - Machine Learning
+status: unread
+title: 'LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM'
 ---
 # LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM
 > 原文: [https://arxiv.org/abs/2612.11729](https://arxiv.org/abs/2612.11729)

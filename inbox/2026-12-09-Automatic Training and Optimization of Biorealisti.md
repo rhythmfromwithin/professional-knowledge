@@ -1,11 +1,13 @@
 ---
-title: "Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.13289
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13289
 next_step: skim
+priority: low
+slack_ts: '1797000091.004839'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Automatic Training and Optimization of Biorealistic Spiking Neural Networks
+  via Exact, Event-Based Gradients
 ---
 # Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients
 > 原文: [https://arxiv.org/abs/2612.13289](https://arxiv.org/abs/2612.13289)

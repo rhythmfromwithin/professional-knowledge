@@ -1,11 +1,12 @@
 ---
-title: "Create and edit images in Search with Nano Banana 3, our best image model yet."
-source: "Google AI Blog"
-link: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
 next_step: skim
+priority: high
+slack_ts: '1797000093.799449'
+source: Google AI Blog
+status: unread
+title: Create and edit images in Search with Nano Banana 3, our best image model yet.
 ---
 # Create and edit images in Search with Nano Banana 3, our best image model yet.
 > 原文: [https://blog.google/products-and-platforms/products/search/nano-banana-3-search/](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)

@@ -1,11 +1,12 @@
 ---
-title: "Who is using AI to code? Global diffusion and impact of generative AI"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2506.08945
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2506.08945
 next_step: skim
+priority: low
+slack_ts: '1797000124.242609'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Who is using AI to code? Global diffusion and impact of generative AI
 ---
 # Who is using AI to code? Global diffusion and impact of generative AI
 > 原文: [https://arxiv.org/abs/2506.08945](https://arxiv.org/abs/2506.08945)

@@ -1,11 +1,13 @@
 ---
-title: "SemantiPack: An Efficient Real-World Data Compressor Using Structural and Semantic Metadata"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.13705
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13705
 next_step: skim
+priority: low
+slack_ts: '1797000122.159719'
+source: cs.DB - Databases
+status: unread
+title: 'SemantiPack: An Efficient Real-World Data Compressor Using Structural and
+  Semantic Metadata'
 ---
 # SemantiPack: An Efficient Real-World Data Compressor Using Structural and Semantic Metadata
 > 原文: [https://arxiv.org/abs/2612.13705](https://arxiv.org/abs/2612.13705)

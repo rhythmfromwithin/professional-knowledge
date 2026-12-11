@@ -1,11 +1,12 @@
 ---
-title: "The Statistical Complexity of Selective State-Space Models"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.11727
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11727
 next_step: skim
+priority: high
+slack_ts: '1797000104.550419'
+source: cs.LG - Machine Learning
+status: unread
+title: The Statistical Complexity of Selective State-Space Models
 ---
 # The Statistical Complexity of Selective State-Space Models
 > 原文: [https://arxiv.org/abs/2612.11727](https://arxiv.org/abs/2612.11727)

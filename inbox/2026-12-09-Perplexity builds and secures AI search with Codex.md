@@ -1,11 +1,12 @@
 ---
-title: "Perplexity builds and secures AI search with Codex and Daybreak"
-source: "OpenAI Blog"
-link: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 next_step: skim
+priority: high
+slack_ts: '1797000101.743139'
+source: OpenAI Blog
+status: unread
+title: Perplexity builds and secures AI search with Codex and Daybreak
 ---
 # Perplexity builds and secures AI search with Codex and Daybreak
 > 原文: [https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)

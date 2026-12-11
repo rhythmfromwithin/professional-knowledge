@@ -1,11 +1,12 @@
 ---
-title: "Designing an SME-adapted Data Maturity Assessment Framework"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.11722
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11722
 next_step: skim
+priority: low
+slack_ts: '1797000094.284879'
+source: cs.DB - Databases
+status: unread
+title: Designing an SME-adapted Data Maturity Assessment Framework
 ---
 # Designing an SME-adapted Data Maturity Assessment Framework
 > 原文: [https://arxiv.org/abs/2612.11722](https://arxiv.org/abs/2612.11722)

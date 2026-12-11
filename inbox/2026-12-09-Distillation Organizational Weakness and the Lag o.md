@@ -1,11 +1,13 @@
 ---
-title: "Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance as a Case Study"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.11833
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11833
 next_step: skim
+priority: medium
+slack_ts: '1797000094.538329'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Distillation, Organizational Weakness, and the Lag of Chinese AI Developers:
+  ByteDance as a Case Study'
 ---
 # Distillation, Organizational Weakness, and the Lag of Chinese AI Developers: ByteDance as a Case Study
 > 原文: [https://arxiv.org/abs/2612.11833](https://arxiv.org/abs/2612.11833)

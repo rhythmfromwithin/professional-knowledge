@@ -1,11 +1,12 @@
 ---
-title: "SARCache: Controlling Forecast Age in Diffusion Transformers"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.11769
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11769
 next_step: skim
+priority: medium
+slack_ts: '1797000102.950959'
+source: cs.CV - Computer Vision
+status: unread
+title: 'SARCache: Controlling Forecast Age in Diffusion Transformers'
 ---
 # SARCache: Controlling Forecast Age in Diffusion Transformers
 > 原文: [https://arxiv.org/abs/2612.11769](https://arxiv.org/abs/2612.11769)

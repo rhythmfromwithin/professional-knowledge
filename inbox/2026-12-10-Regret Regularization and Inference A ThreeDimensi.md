@@ -1,11 +1,13 @@
 ---
-title: "Regret, Regularization, and Inference: A Three-Dimensional Trade-off in Online Experimental Design"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.14199
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.14199
 next_step: skim
+priority: medium
+slack_ts: '1797000121.138069'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'Regret, Regularization, and Inference: A Three-Dimensional Trade-off in Online
+  Experimental Design'
 ---
 # Regret, Regularization, and Inference: A Three-Dimensional Trade-off in Online Experimental Design
 > 原文: [https://arxiv.org/abs/2612.14199](https://arxiv.org/abs/2612.14199)

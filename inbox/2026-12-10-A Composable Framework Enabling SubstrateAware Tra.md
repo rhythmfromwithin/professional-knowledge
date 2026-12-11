@@ -1,11 +1,13 @@
 ---
-title: "A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.14934
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.14934
 next_step: skim
+priority: low
+slack_ts: '1797000106.658269'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic
+  Hardware
 ---
 # A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware
 > 原文: [https://arxiv.org/abs/2612.14934](https://arxiv.org/abs/2612.14934)

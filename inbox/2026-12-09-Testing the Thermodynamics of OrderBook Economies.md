@@ -1,11 +1,12 @@
 ---
-title: "Testing the Thermodynamics of Order-Book Economies"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.11721
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11721
 next_step: skim
+priority: low
+slack_ts: '1797000104.305469'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Testing the Thermodynamics of Order-Book Economies
 ---
 # Testing the Thermodynamics of Order-Book Economies
 > 原文: [https://arxiv.org/abs/2612.11721](https://arxiv.org/abs/2612.11721)

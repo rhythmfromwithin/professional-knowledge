@@ -1,11 +1,13 @@
 ---
-title: "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.11742
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11742
 next_step: skim
+priority: high
+slack_ts: '1797000102.233719'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic
+  Embeddings'
 ---
 # Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings
 > 原文: [https://arxiv.org/abs/2612.11742](https://arxiv.org/abs/2612.11742)

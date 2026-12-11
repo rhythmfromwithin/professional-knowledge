@@ -1,11 +1,12 @@
 ---
-title: "Shared recall errors under cue rewiring in a modular associative memory"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.12835
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.12835
 next_step: skim
+priority: low
+slack_ts: '1797000103.621099'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: Shared recall errors under cue rewiring in a modular associative memory
 ---
 # Shared recall errors under cue rewiring in a modular associative memory
 > 原文: [https://arxiv.org/abs/2612.12835](https://arxiv.org/abs/2612.12835)

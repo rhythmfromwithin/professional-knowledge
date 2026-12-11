@@ -1,0 +1,14 @@
+---
+title: "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
+source: "cs.AI - Artificial Intelligence"
+link: https://arxiv.org/abs/2612.15631
+priority: high
+status: unread
+interest: medium
+next_step: skim
+---
+# Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation
+> 原文: [https://arxiv.org/abs/2612.15631](https://arxiv.org/abs/2612.15631)
+
+arXiv:2612.15631v1 Announce Type: new
+Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coefficients, adjustable gains, and band energies stored in the code. Across nine tasks, we demonstrate how a common code-generation formulation supports unified multimodal generation. The homepage link is https://github.com/QwenLM/Qwen-SVG

@@ -1,11 +1,12 @@
 ---
-title: "Governance Without Authorship: Answering for Agent-Built Systems"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.11807
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11807
 next_step: skim
+priority: low
+slack_ts: '1797000096.160949'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Governance Without Authorship: Answering for Agent-Built Systems'
 ---
 # Governance Without Authorship: Answering for Agent-Built Systems
 > 原文: [https://arxiv.org/abs/2612.11807](https://arxiv.org/abs/2612.11807)

@@ -1,11 +1,12 @@
 ---
-title: "Fast Paxos meets Erasure-Codes and Elastic Quorums"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.12481
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.12481
 next_step: skim
+priority: medium
+slack_ts: '1797000095.235769'
+source: cs.DC - Distributed Computing
+status: unread
+title: Fast Paxos meets Erasure-Codes and Elastic Quorums
 ---
 # Fast Paxos meets Erasure-Codes and Elastic Quorums
 > 原文: [https://arxiv.org/abs/2612.12481](https://arxiv.org/abs/2612.12481)

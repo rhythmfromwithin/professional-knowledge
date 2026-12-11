@@ -1,11 +1,12 @@
 ---
-title: "Modularity-preserving growth in neural networks"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.13240
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13240
 next_step: skim
+priority: low
+slack_ts: '1797000100.372619'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Modularity-preserving growth in neural networks
 ---
 # Modularity-preserving growth in neural networks
 > 原文: [https://arxiv.org/abs/2612.13240](https://arxiv.org/abs/2612.13240)

@@ -1,11 +1,13 @@
 ---
-title: "Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.11767
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11767
 next_step: skim
+priority: low
+slack_ts: '1797000104.068369'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline,
+  Deterministic Runner for Tool-Using LLM Agents'
 ---
 # Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents
 > 原文: [https://arxiv.org/abs/2612.11767](https://arxiv.org/abs/2612.11767)

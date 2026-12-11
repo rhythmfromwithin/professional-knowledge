@@ -1,11 +1,12 @@
 ---
-title: "Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.12039
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.12039
 next_step: skim
+priority: low
+slack_ts: '1797000103.405349'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces'
 ---
 # Selection Biases in LLM Attack Agents: Vulnerabilities as Deception Surfaces
 > 原文: [https://arxiv.org/abs/2612.12039](https://arxiv.org/abs/2612.12039)

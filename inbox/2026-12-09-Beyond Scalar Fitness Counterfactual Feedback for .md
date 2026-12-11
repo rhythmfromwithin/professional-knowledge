@@ -1,11 +1,13 @@
 ---
-title: "Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.11831
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11831
 next_step: skim
+priority: low
+slack_ts: '1797000091.491589'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic
+  Design'
 ---
 # Beyond Scalar Fitness: Counterfactual Feedback for LLM-Driven Automated Heuristic Design
 > 原文: [https://arxiv.org/abs/2612.11831](https://arxiv.org/abs/2612.11831)

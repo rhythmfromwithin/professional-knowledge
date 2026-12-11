@@ -1,11 +1,12 @@
 ---
-title: "Distributed Runtime Monitoring with Aggregate Computing on Mobile Devices"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.13714
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13714
 next_step: skim
+priority: medium
+slack_ts: '1797000113.173739'
+source: cs.DC - Distributed Computing
+status: unread
+title: Distributed Runtime Monitoring with Aggregate Computing on Mobile Devices
 ---
 # Distributed Runtime Monitoring with Aggregate Computing on Mobile Devices
 > 原文: [https://arxiv.org/abs/2612.13714](https://arxiv.org/abs/2612.13714)

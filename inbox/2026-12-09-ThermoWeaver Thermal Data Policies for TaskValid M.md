@@ -1,11 +1,12 @@
 ---
-title: "ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.11780
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11780
 next_step: skim
+priority: medium
+slack_ts: '1797000104.772689'
+source: cs.RO - Robotics
+status: unread
+title: 'ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data'
 ---
 # ThermoWeaver: Thermal Data Policies for Task-Valid Manipulation Data
 > 原文: [https://arxiv.org/abs/2612.11780](https://arxiv.org/abs/2612.11780)

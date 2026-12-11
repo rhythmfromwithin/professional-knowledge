@@ -1,11 +1,12 @@
 ---
-title: "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.11766
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11766
 next_step: skim
+priority: high
+slack_ts: '1797000096.391669'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance
 ---
 # Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance
 > 原文: [https://arxiv.org/abs/2612.11766](https://arxiv.org/abs/2612.11766)

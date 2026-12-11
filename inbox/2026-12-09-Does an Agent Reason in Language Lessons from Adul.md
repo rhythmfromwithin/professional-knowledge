@@ -1,11 +1,12 @@
 ---
-title: "Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.11743
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11743
 next_step: skim
+priority: high
+slack_ts: '1797000094.775139'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation
 ---
 # Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation
 > 原文: [https://arxiv.org/abs/2612.11743](https://arxiv.org/abs/2612.11743)

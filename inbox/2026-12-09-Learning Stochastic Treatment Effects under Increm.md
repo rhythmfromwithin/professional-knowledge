@@ -1,11 +1,12 @@
 ---
-title: "Learning Stochastic Treatment Effects under Incremental Propensity Score Intervention"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.11848
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11848
 next_step: skim
+priority: medium
+slack_ts: '1797000098.721439'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Learning Stochastic Treatment Effects under Incremental Propensity Score Intervention
 ---
 # Learning Stochastic Treatment Effects under Incremental Propensity Score Intervention
 > 原文: [https://arxiv.org/abs/2612.11848](https://arxiv.org/abs/2612.11848)

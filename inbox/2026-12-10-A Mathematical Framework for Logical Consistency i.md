@@ -1,11 +1,12 @@
 ---
-title: "A Mathematical Framework for Logical Consistency in Rule-Based Data Editing"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.13738
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13738
 next_step: skim
+priority: low
+slack_ts: '1797000107.111489'
+source: cs.DB - Databases
+status: unread
+title: A Mathematical Framework for Logical Consistency in Rule-Based Data Editing
 ---
 # A Mathematical Framework for Logical Consistency in Rule-Based Data Editing
 > 原文: [https://arxiv.org/abs/2612.13738](https://arxiv.org/abs/2612.13738)

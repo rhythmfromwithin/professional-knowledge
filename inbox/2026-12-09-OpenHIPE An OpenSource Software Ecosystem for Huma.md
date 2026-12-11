@@ -1,11 +1,13 @@
 ---
-title: "OpenHIPE: An Open-Source Software Ecosystem for Human-Centered Evaluation of Interactive Perception Systems"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.12063
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.12063
 next_step: skim
+priority: low
+slack_ts: '1797000101.071209'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'OpenHIPE: An Open-Source Software Ecosystem for Human-Centered Evaluation
+  of Interactive Perception Systems'
 ---
 # OpenHIPE: An Open-Source Software Ecosystem for Human-Centered Evaluation of Interactive Perception Systems
 > 原文: [https://arxiv.org/abs/2612.12063](https://arxiv.org/abs/2612.12063)

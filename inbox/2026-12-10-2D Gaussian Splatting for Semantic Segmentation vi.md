@@ -1,11 +1,13 @@
 ---
-title: "2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.13794
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13794
 next_step: skim
+priority: medium
+slack_ts: '1797000106.423959'
+source: cs.CV - Computer Vision
+status: unread
+title: 2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous
+  Representation toward Boundary-Preserving Feature Upsampling
 ---
 # 2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling
 > 原文: [https://arxiv.org/abs/2612.13794](https://arxiv.org/abs/2612.13794)

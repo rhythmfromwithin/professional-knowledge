@@ -1,11 +1,13 @@
 ---
-title: "Certified Bounds for KL-Constrained Robust Optimal Transport via $\epsilon$-Contamination Sets"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.11935
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11935
 next_step: skim
+priority: medium
+slack_ts: '1797000093.305089'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: "Certified Bounds for KL-Constrained Robust Optimal Transport via $\epsilon$-Contamination\
+  \ Sets"
 ---
 # Certified Bounds for KL-Constrained Robust Optimal Transport via $\epsilon$-Contamination Sets
 > 原文: [https://arxiv.org/abs/2612.11935](https://arxiv.org/abs/2612.11935)

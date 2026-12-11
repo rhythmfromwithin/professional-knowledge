@@ -1,11 +1,12 @@
 ---
-title: "Mafia-MD: Forecasting Human Decisions from Multimodal Group Discussion"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.11768
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11768
 next_step: skim
+priority: medium
+slack_ts: '1797000099.434159'
+source: cs.CV - Computer Vision
+status: unread
+title: 'Mafia-MD: Forecasting Human Decisions from Multimodal Group Discussion'
 ---
 # Mafia-MD: Forecasting Human Decisions from Multimodal Group Discussion
 > 原文: [https://arxiv.org/abs/2612.11768](https://arxiv.org/abs/2612.11768)

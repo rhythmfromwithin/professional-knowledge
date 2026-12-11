@@ -1,11 +1,12 @@
 ---
-title: "Briber's Paradise: Bribing Digital Identities With Digital Currencies"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.11956
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11956
 next_step: skim
+priority: low
+slack_ts: '1797000092.274009'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Briber''s Paradise: Bribing Digital Identities With Digital Currencies'
 ---
 # Briber's Paradise: Bribing Digital Identities With Digital Currencies
 > 原文: [https://arxiv.org/abs/2612.11956](https://arxiv.org/abs/2612.11956)

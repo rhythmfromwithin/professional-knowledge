@@ -1,0 +1,14 @@
+---
+title: "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays"
+source: "q-bio.NC - Neurons and Cognition"
+link: https://arxiv.org/abs/2612.16348
+priority: low
+status: unread
+interest: medium
+next_step: skim
+---
+# Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays
+> 原文: [https://arxiv.org/abs/2612.16348](https://arxiv.org/abs/2612.16348)
+
+arXiv:2612.16348v1 Announce Type: new
+Abstract: Biological analogies can guide neural architecture design. Evaluating claims of biological plausibility requires distinguishing hypotheses about fixed wiring, stimulus-conditioned activity, and the link between structure and dynamics. We propose a claim-specific audit that pairs each hypothesis with a measured object, metric, control, and failure mode. The assays measure exact-zero structural sparsity, degree heterogeneity, weighted reciprocity, spectral scale, intrinsic timescales, same-input visual alignment, and correlations between in-degree and timescale. We audit dense language models, visual Transformers, Transformer-equivalent Hopfield retrieval, independently trained static-memory Hopfield models, Brain Dragon Hatchling (BDH), and FORCE and topology-constrained recurrent networks, using biological references from C. elegans, mouse V1, MICrONS, and Allen Mouse resources. Dense weights fail basic anatomical tests. On shared visual stimuli, models show above-random representational alignment with mouse V1 and weak linear prediction of neural responses. Sparse recurrent baselines have sparser wiring, while their in-degree-timescale correlations remain weak or negative. BDH shows a learned positive correlation between effective in-degree and timescale across seeds and on held-out text, supported by permutation and random-initialization controls. Across language and vision, we analyze the retrieval matrix and retrieved content separately. HopfieldLM correlations vary across seeds, whereas ViTH consistently shows positive routing correlations and negative retrieved-content correlations. The audit makes biological plausibility claims testable at the level of individual measurements.

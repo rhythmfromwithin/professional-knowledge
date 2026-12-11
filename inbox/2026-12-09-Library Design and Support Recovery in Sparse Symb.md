@@ -1,11 +1,12 @@
 ---
-title: "Library Design and Support Recovery in Sparse Symbolic Regression"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.11976
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11976
 next_step: skim
+priority: medium
+slack_ts: '1797000099.201469'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Library Design and Support Recovery in Sparse Symbolic Regression
 ---
 # Library Design and Support Recovery in Sparse Symbolic Regression
 > 原文: [https://arxiv.org/abs/2612.11976](https://arxiv.org/abs/2612.11976)

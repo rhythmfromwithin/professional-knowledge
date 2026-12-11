@@ -1,11 +1,12 @@
 ---
-title: "Get transcripts in seconds with the new Amazon Transcribe synchronous API"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/
 next_step: skim
+priority: high
+slack_ts: '1797000095.928739'
+source: AWS Blog
+status: unread
+title: Get transcripts in seconds with the new Amazon Transcribe synchronous API
 ---
 # Get transcripts in seconds with the new Amazon Transcribe synchronous API
 > 原文: [https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/](https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/)

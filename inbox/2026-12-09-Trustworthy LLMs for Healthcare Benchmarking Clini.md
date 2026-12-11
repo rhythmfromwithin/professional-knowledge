@@ -1,11 +1,13 @@
 ---
-title: "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.11759
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11759
 next_step: skim
+priority: high
+slack_ts: '1797000105.715839'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and
+  Sycophancy'
 ---
 # Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy
 > 原文: [https://arxiv.org/abs/2612.11759](https://arxiv.org/abs/2612.11759)

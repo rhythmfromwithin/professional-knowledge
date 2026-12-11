@@ -1,11 +1,12 @@
 ---
-title: "Moore Families in Database Repair Semantics"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.11719
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11719
 next_step: skim
+priority: low
+slack_ts: '1797000100.599829'
+source: cs.DB - Databases
+status: unread
+title: Moore Families in Database Repair Semantics
 ---
 # Moore Families in Database Repair Semantics
 > 原文: [https://arxiv.org/abs/2612.11719](https://arxiv.org/abs/2612.11719)

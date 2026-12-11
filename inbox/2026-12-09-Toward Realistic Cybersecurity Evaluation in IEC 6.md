@@ -1,11 +1,13 @@
 ---
-title: "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.12073
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.12073
 next_step: skim
+priority: low
+slack_ts: '1797000105.494649'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations:
+  A Benchmark Dataset'
 ---
 # Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset
 > 原文: [https://arxiv.org/abs/2612.12073](https://arxiv.org/abs/2612.12073)

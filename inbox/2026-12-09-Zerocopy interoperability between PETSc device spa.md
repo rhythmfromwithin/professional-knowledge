@@ -1,11 +1,13 @@
 ---
-title: "Zero-copy interoperability between PETSc device sparse operators and PyTorch autograd"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.11728
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11728
 next_step: skim
+priority: medium
+slack_ts: '1797000105.936219'
+source: cs.DC - Distributed Computing
+status: unread
+title: Zero-copy interoperability between PETSc device sparse operators and PyTorch
+  autograd
 ---
 # Zero-copy interoperability between PETSc device sparse operators and PyTorch autograd
 > 原文: [https://arxiv.org/abs/2612.11728](https://arxiv.org/abs/2612.11728)

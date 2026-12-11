@@ -1,11 +1,12 @@
 ---
-title: "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
-source: "Google AI Blog"
-link: https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
 next_step: skim
+priority: high
+slack_ts: '1797000103.182429'
+source: Google AI Blog
+status: unread
+title: See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.
 ---
 # See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.
 > 原文: [https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)

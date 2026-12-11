@@ -1,11 +1,13 @@
 ---
-title: "Regulating the inhibition parameter: a two-timescale control model of numerosity range switching"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.12806
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.12806
 next_step: skim
+priority: low
+slack_ts: '1797000102.484029'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'Regulating the inhibition parameter: a two-timescale control model of numerosity
+  range switching'
 ---
 # Regulating the inhibition parameter: a two-timescale control model of numerosity range switching
 > 原文: [https://arxiv.org/abs/2612.12806](https://arxiv.org/abs/2612.12806)

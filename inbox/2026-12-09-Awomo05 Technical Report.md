@@ -1,11 +1,12 @@
 ---
-title: "Awomo-0.5 Technical Report"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.11741
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.11741
 next_step: skim
+priority: medium
+slack_ts: '1797000091.258139'
+source: cs.RO - Robotics
+status: unread
+title: Awomo-0.5 Technical Report
 ---
 # Awomo-0.5 Technical Report
 > 原文: [https://arxiv.org/abs/2612.11741](https://arxiv.org/abs/2612.11741)

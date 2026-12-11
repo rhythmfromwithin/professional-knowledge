@@ -1,11 +1,12 @@
 ---
-title: "Can coding agents accelerate social science?"
-source: "Anthropic"
-link: https://www.anthropic.com/research/social-science-rct
-priority: high
-status: unread
 interest: medium
+link: https://www.anthropic.com/research/social-science-rct
 next_step: skim
+priority: high
+slack_ts: '1797000092.782369'
+source: Anthropic
+status: unread
+title: Can coding agents accelerate social science?
 ---
 # Can coding agents accelerate social science?
 > 原文: [https://www.anthropic.com/research/social-science-rct](https://www.anthropic.com/research/social-science-rct)
