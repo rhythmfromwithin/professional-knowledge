@@ -1,11 +1,13 @@
 ---
-title: "SCRIBE: A Source-Cumulative Retrospective Incident-Briefing Engine for Automated Postmortem Generation"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.13716
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13716
 next_step: skim
+priority: medium
+slack_ts: '1797085834.367419'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'SCRIBE: A Source-Cumulative Retrospective Incident-Briefing Engine for Automated
+  Postmortem Generation'
 ---
 # SCRIBE: A Source-Cumulative Retrospective Incident-Briefing Engine for Automated Postmortem Generation
 > 原文: [https://arxiv.org/abs/2612.13716](https://arxiv.org/abs/2612.13716)

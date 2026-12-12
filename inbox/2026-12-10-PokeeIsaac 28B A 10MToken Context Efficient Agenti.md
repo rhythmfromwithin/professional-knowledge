@@ -1,11 +1,12 @@
 ---
-title: "Pokee-Isaac 28B: A 10M-Token Context Efficient Agentic Model"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.13717
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13717
 next_step: skim
+priority: medium
+slack_ts: '1797085833.555049'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'Pokee-Isaac 28B: A 10M-Token Context Efficient Agentic Model'
 ---
 # Pokee-Isaac 28B: A 10M-Token Context Efficient Agentic Model
 > 原文: [https://arxiv.org/abs/2612.13717](https://arxiv.org/abs/2612.13717)

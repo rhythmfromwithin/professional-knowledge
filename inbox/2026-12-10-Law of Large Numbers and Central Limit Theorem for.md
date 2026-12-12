@@ -1,11 +1,12 @@
 ---
-title: "Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.13817
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13817
 next_step: skim
+priority: medium
+slack_ts: '1797085832.023129'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks
 ---
 # Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks
 > 原文: [https://arxiv.org/abs/2612.13817](https://arxiv.org/abs/2612.13817)

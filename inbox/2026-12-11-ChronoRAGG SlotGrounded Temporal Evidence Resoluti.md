@@ -1,11 +1,13 @@
 ---
-title: "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.15511
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15511
 next_step: skim
+priority: high
+slack_ts: '1797085838.865899'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations
+  Over a Graph-Structured Context Corpus'
 ---
 # ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus
 > 原文: [https://arxiv.org/abs/2612.15511](https://arxiv.org/abs/2612.15511)

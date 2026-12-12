@@ -1,11 +1,12 @@
 ---
-title: "We’re co-designing an AI research assistant for policymakers."
-source: "Google AI Blog"
-link: https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/
 next_step: skim
+priority: high
+slack_ts: '1797085835.888409'
+source: Google AI Blog
+status: unread
+title: We’re co-designing an AI research assistant for policymakers.
 ---
 # We’re co-designing an AI research assistant for policymakers.
 > 原文: [https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/)

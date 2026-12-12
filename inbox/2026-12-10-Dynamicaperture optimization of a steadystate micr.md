@@ -1,11 +1,13 @@
 ---
-title: "Dynamic-aperture optimization of a steady-state microbunching ring model using neural priors and local Gaussian processes"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.14435
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.14435
 next_step: skim
+priority: low
+slack_ts: '1797085828.906399'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: Dynamic-aperture optimization of a steady-state microbunching ring model using
+  neural priors and local Gaussian processes
 ---
 # Dynamic-aperture optimization of a steady-state microbunching ring model using neural priors and local Gaussian processes
 > 原文: [https://arxiv.org/abs/2612.14435](https://arxiv.org/abs/2612.14435)

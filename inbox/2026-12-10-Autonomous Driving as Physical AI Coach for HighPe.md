@@ -1,11 +1,12 @@
 ---
-title: "Autonomous Driving as Physical AI Coach for High-Performance Driving"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.14212
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.14212
 next_step: skim
+priority: low
+slack_ts: '1797085826.279239'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: Autonomous Driving as Physical AI Coach for High-Performance Driving
 ---
 # Autonomous Driving as Physical AI Coach for High-Performance Driving
 > 原文: [https://arxiv.org/abs/2612.14212](https://arxiv.org/abs/2612.14212)

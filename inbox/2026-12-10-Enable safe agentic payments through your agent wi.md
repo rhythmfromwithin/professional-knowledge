@@ -1,11 +1,12 @@
 ---
-title: "Enable safe agentic payments through your agent with AgentCore payments"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/
 next_step: skim
+priority: high
+slack_ts: '1797085829.106209'
+source: AWS Blog
+status: unread
+title: Enable safe agentic payments through your agent with AgentCore payments
 ---
 # Enable safe agentic payments through your agent with AgentCore payments
 > 原文: [https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/](https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/)

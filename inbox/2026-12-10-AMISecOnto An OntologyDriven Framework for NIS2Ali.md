@@ -1,11 +1,13 @@
 ---
-title: "AMISecOnto: An Ontology-Driven Framework for NIS2-Aligned Cybersecurity Analysis in Academic Management Information Systems"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.13916
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13916
 next_step: skim
+priority: low
+slack_ts: '1797085825.168009'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'AMISecOnto: An Ontology-Driven Framework for NIS2-Aligned Cybersecurity Analysis
+  in Academic Management Information Systems'
 ---
 # AMISecOnto: An Ontology-Driven Framework for NIS2-Aligned Cybersecurity Analysis in Academic Management Information Systems
 > 原文: [https://arxiv.org/abs/2612.13916](https://arxiv.org/abs/2612.13916)

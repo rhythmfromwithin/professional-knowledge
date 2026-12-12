@@ -1,11 +1,13 @@
 ---
-title: "Reliability and stability of EEG features commonly used to predict neurodevelopmental outcomes"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.15354
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15354
 next_step: skim
+priority: low
+slack_ts: '1797085834.053719'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Reliability and stability of EEG features commonly used to predict neurodevelopmental
+  outcomes
 ---
 # Reliability and stability of EEG features commonly used to predict neurodevelopmental outcomes
 > 原文: [https://arxiv.org/abs/2612.15354](https://arxiv.org/abs/2612.15354)

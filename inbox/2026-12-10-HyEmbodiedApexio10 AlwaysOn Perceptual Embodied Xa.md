@@ -1,11 +1,13 @@
 ---
-title: "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.13810
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13810
 next_step: skim
+priority: medium
+slack_ts: '1797085831.092559'
+source: cs.RO - Robotics
+status: unread
+title: 'Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive
+  Operations'
 ---
 # Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations
 > 原文: [https://arxiv.org/abs/2612.13810](https://arxiv.org/abs/2612.13810)

@@ -1,11 +1,13 @@
 ---
-title: "The Kate Chopin experiment: comparing generative AI and human creative writing fictional narrative processes"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.13802
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13802
 next_step: skim
+priority: medium
+slack_ts: '1797085835.298759'
+source: cs.CY - Computers and Society
+status: unread
+title: 'The Kate Chopin experiment: comparing generative AI and human creative writing
+  fictional narrative processes'
 ---
 # The Kate Chopin experiment: comparing generative AI and human creative writing fictional narrative processes
 > 原文: [https://arxiv.org/abs/2612.13802](https://arxiv.org/abs/2612.13802)

@@ -1,11 +1,12 @@
 ---
-title: "Large language models' biased associations towards people with HIV"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.13754
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13754
 next_step: skim
+priority: high
+slack_ts: '1797085831.829179'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: Large language models' biased associations towards people with HIV
 ---
 # Large language models' biased associations towards people with HIV
 > 原文: [https://arxiv.org/abs/2612.13754](https://arxiv.org/abs/2612.13754)

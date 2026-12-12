@@ -1,11 +1,13 @@
 ---
-title: "Benchmarking synthetic tabular data generators for structural coherence of behavioral and educational datasets"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.13735
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13735
 next_step: skim
+priority: medium
+slack_ts: '1797085826.590789'
+source: cs.CY - Computers and Society
+status: unread
+title: Benchmarking synthetic tabular data generators for structural coherence of
+  behavioral and educational datasets
 ---
 # Benchmarking synthetic tabular data generators for structural coherence of behavioral and educational datasets
 > 原文: [https://arxiv.org/abs/2612.13735](https://arxiv.org/abs/2612.13735)

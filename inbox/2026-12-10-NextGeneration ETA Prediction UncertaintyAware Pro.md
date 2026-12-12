@@ -1,11 +1,13 @@
 ---
-title: "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.13759
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13759
 next_step: skim
+priority: high
+slack_ts: '1797085832.688769'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task
+  Modeling for On-Demand Delivery'
 ---
 # Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery
 > 原文: [https://arxiv.org/abs/2612.13759](https://arxiv.org/abs/2612.13759)

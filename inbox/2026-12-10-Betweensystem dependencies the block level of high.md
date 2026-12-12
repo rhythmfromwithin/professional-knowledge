@@ -1,11 +1,13 @@
 ---
-title: "Between-system dependencies: the block level of higher-order interactions in network physiology"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.15122
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15122
 next_step: skim
+priority: low
+slack_ts: '1797085826.772579'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'Between-system dependencies: the block level of higher-order interactions
+  in network physiology'
 ---
 # Between-system dependencies: the block level of higher-order interactions in network physiology
 > 原文: [https://arxiv.org/abs/2612.15122](https://arxiv.org/abs/2612.15122)

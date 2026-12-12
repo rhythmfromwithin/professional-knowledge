@@ -1,11 +1,13 @@
 ---
-title: "Developing Baseline Training for Responsible AI-Assisted Coding at the HEP Software Foundation"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.14090
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.14090
 next_step: skim
+priority: low
+slack_ts: '1797085828.578939'
+source: cs.SE - Software Engineering
+status: unread
+title: Developing Baseline Training for Responsible AI-Assisted Coding at the HEP
+  Software Foundation
 ---
 # Developing Baseline Training for Responsible AI-Assisted Coding at the HEP Software Foundation
 > 原文: [https://arxiv.org/abs/2612.14090](https://arxiv.org/abs/2612.14090)

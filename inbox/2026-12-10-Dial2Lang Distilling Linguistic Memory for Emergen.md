@@ -1,11 +1,13 @@
 ---
-title: "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.13755
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13755
 next_step: skim
+priority: high
+slack_ts: '1797085828.724989'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot
+  Transfer with LLMs'
 ---
 # Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs
 > 原文: [https://arxiv.org/abs/2612.13755](https://arxiv.org/abs/2612.13755)

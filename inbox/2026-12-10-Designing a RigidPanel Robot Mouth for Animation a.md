@@ -1,11 +1,12 @@
 ---
-title: "Designing a Rigid-Panel Robot Mouth for Animation and Practical Effects"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.13795
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13795
 next_step: skim
+priority: medium
+slack_ts: '1797085828.380329'
+source: cs.RO - Robotics
+status: unread
+title: Designing a Rigid-Panel Robot Mouth for Animation and Practical Effects
 ---
 # Designing a Rigid-Panel Robot Mouth for Animation and Practical Effects
 > 原文: [https://arxiv.org/abs/2612.13795](https://arxiv.org/abs/2612.13795)

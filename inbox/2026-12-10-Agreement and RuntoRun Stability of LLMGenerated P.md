@@ -1,11 +1,13 @@
 ---
-title: "Agreement and Run-to-Run Stability of LLM-Generated Programming Skill Profiles: An Exploratory Study"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.13930
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13930
 next_step: skim
+priority: medium
+slack_ts: '1797085825.945059'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Agreement and Run-to-Run Stability of LLM-Generated Programming Skill Profiles:
+  An Exploratory Study'
 ---
 # Agreement and Run-to-Run Stability of LLM-Generated Programming Skill Profiles: An Exploratory Study
 > 原文: [https://arxiv.org/abs/2612.13930](https://arxiv.org/abs/2612.13930)

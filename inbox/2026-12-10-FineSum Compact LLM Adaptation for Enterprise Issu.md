@@ -1,11 +1,13 @@
 ---
-title: "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.13750
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13750
 next_step: skim
+priority: high
+slack_ts: '1797085829.478829'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB
+  Retrieval'
 ---
 # FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval
 > 原文: [https://arxiv.org/abs/2612.13750](https://arxiv.org/abs/2612.13750)

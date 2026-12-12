@@ -1,11 +1,13 @@
 ---
-title: "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.13757
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13757
 next_step: skim
+priority: high
+slack_ts: '1797085835.117929'
+source: cs.LG - Machine Learning
+status: unread
+title: Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based
+  Survey Data
 ---
 # Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data
 > 原文: [https://arxiv.org/abs/2612.13757](https://arxiv.org/abs/2612.13757)

@@ -1,11 +1,12 @@
 ---
-title: "Scheduling long-haul battery-electric trucks: conditions for efficient operation"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.15824
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15824
 next_step: skim
+priority: low
+slack_ts: '1797085844.904829'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'Scheduling long-haul battery-electric trucks: conditions for efficient operation'
 ---
 # Scheduling long-haul battery-electric trucks: conditions for efficient operation
 > 原文: [https://arxiv.org/abs/2612.15824](https://arxiv.org/abs/2612.15824)

@@ -1,11 +1,12 @@
 ---
-title: "Conditional optimal transport with mean-variance constraints"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.13787
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13787
 next_step: skim
+priority: medium
+slack_ts: '1797085827.724199'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Conditional optimal transport with mean-variance constraints
 ---
 # Conditional optimal transport with mean-variance constraints
 > 原文: [https://arxiv.org/abs/2612.13787](https://arxiv.org/abs/2612.13787)

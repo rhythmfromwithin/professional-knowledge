@@ -1,11 +1,13 @@
 ---
-title: "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.13820
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13820
 next_step: skim
+priority: medium
+slack_ts: '1797085833.719849'
+source: cs.CV - Computer Vision
+status: unread
+title: 'PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological
+  States from Faces?'
 ---
 # PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?
 > 原文: [https://arxiv.org/abs/2612.13820](https://arxiv.org/abs/2612.13820)

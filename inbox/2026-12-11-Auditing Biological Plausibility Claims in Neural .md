@@ -1,11 +1,13 @@
 ---
-title: "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.16348
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.16348
 next_step: skim
+priority: low
+slack_ts: '1797085837.810779'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional
+  Connectomic Assays
 ---
 # Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays
 > 原文: [https://arxiv.org/abs/2612.16348](https://arxiv.org/abs/2612.16348)

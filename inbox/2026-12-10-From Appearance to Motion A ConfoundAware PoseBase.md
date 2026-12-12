@@ -1,11 +1,13 @@
 ---
-title: "From Appearance to Motion: A Confound-Aware, Pose-Based Framework for Front-Foot No-Ball Detection in Grassroots Cricket"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.13816
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13816
 next_step: skim
+priority: medium
+slack_ts: '1797085829.916229'
+source: cs.CV - Computer Vision
+status: unread
+title: 'From Appearance to Motion: A Confound-Aware, Pose-Based Framework for Front-Foot
+  No-Ball Detection in Grassroots Cricket'
 ---
 # From Appearance to Motion: A Confound-Aware, Pose-Based Framework for Front-Foot No-Ball Detection in Grassroots Cricket
 > 原文: [https://arxiv.org/abs/2612.13816](https://arxiv.org/abs/2612.13816)

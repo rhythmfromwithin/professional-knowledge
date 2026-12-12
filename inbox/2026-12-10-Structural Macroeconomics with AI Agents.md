@@ -1,11 +1,12 @@
 ---
-title: "Structural Macroeconomics with AI Agents"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.14106
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.14106
 next_step: skim
+priority: low
+slack_ts: '1797085834.924429'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Structural Macroeconomics with AI Agents
 ---
 # Structural Macroeconomics with AI Agents
 > 原文: [https://arxiv.org/abs/2612.14106](https://arxiv.org/abs/2612.14106)

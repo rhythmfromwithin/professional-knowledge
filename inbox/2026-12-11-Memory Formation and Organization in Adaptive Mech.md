@@ -1,11 +1,12 @@
 ---
-title: "Memory Formation and Organization in Adaptive Mechanical Networks"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.16764
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.16764
 next_step: skim
+priority: low
+slack_ts: '1797085841.848049'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Memory Formation and Organization in Adaptive Mechanical Networks
 ---
 # Memory Formation and Organization in Adaptive Mechanical Networks
 > 原文: [https://arxiv.org/abs/2612.16764](https://arxiv.org/abs/2612.16764)

@@ -1,11 +1,13 @@
 ---
-title: "Mutation Testing and Fuzzing at Scale: Growing the WebGPU Conformance Test Suite"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.14035
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.14035
 next_step: skim
+priority: low
+slack_ts: '1797085832.539999'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Mutation Testing and Fuzzing at Scale: Growing the WebGPU Conformance Test
+  Suite'
 ---
 # Mutation Testing and Fuzzing at Scale: Growing the WebGPU Conformance Test Suite
 > 原文: [https://arxiv.org/abs/2612.14035](https://arxiv.org/abs/2612.14035)

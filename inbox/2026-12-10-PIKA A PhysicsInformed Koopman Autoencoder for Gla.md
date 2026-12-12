@@ -1,11 +1,12 @@
 ---
-title: "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.13758
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13758
 next_step: skim
+priority: high
+slack_ts: '1797085833.008979'
+source: cs.LG - Machine Learning
+status: unread
+title: 'PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting'
 ---
 # PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting
 > 原文: [https://arxiv.org/abs/2612.13758](https://arxiv.org/abs/2612.13758)

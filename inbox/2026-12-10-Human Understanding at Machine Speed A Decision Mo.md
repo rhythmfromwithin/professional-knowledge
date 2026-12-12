@@ -1,11 +1,13 @@
 ---
-title: "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.13798
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13798
 next_step: skim
+priority: high
+slack_ts: '1797085830.915129'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Human Understanding at Machine Speed: A Decision Model of Research Comprehension,
+  with Conditional Bounds and Simulations'
 ---
 # Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations
 > 原文: [https://arxiv.org/abs/2612.13798](https://arxiv.org/abs/2612.13798)

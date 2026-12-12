@@ -1,11 +1,12 @@
 ---
-title: "SDGYM Benchmarking generative relational models for synthetic data generation"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.13814
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13814
 next_step: skim
+priority: high
+slack_ts: '1797085834.553339'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: SDGYM Benchmarking generative relational models for synthetic data generation
 ---
 # SDGYM Benchmarking generative relational models for synthetic data generation
 > 原文: [https://arxiv.org/abs/2612.13814](https://arxiv.org/abs/2612.13814)

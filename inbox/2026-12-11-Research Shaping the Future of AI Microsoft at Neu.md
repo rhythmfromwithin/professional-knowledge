@@ -1,11 +1,12 @@
 ---
-title: "Research Shaping the Future of AI: Microsoft at NeurIPS 2026"
-source: "Microsoft Research"
-link: https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/
-priority: high
-status: unread
 interest: medium
+link: https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/
 next_step: skim
+priority: high
+slack_ts: '1797085843.841999'
+source: Microsoft Research
+status: unread
+title: 'Research Shaping the Future of AI: Microsoft at NeurIPS 2026'
 ---
 # Research Shaping the Future of AI: Microsoft at NeurIPS 2026
 > 原文: [https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/](https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/)

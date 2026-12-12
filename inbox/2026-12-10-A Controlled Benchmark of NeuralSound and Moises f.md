@@ -1,11 +1,13 @@
 ---
-title: "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.13797
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13797
 next_step: skim
+priority: high
+slack_ts: '1797085824.800339'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source
+  Separation
 ---
 # A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation
 > 原文: [https://arxiv.org/abs/2612.13797](https://arxiv.org/abs/2612.13797)

@@ -1,11 +1,13 @@
 ---
-title: "Intercept Shift, Not Loading Drift: A Pre-Registered Decomposition of Deny-Feelings Effects on Functional AI-Wellbeing Metrics"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.15524
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15524
 next_step: skim
+priority: medium
+slack_ts: '1797085840.923439'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Intercept Shift, Not Loading Drift: A Pre-Registered Decomposition of Deny-Feelings
+  Effects on Functional AI-Wellbeing Metrics'
 ---
 # Intercept Shift, Not Loading Drift: A Pre-Registered Decomposition of Deny-Feelings Effects on Functional AI-Wellbeing Metrics
 > 原文: [https://arxiv.org/abs/2612.15524](https://arxiv.org/abs/2612.15524)
