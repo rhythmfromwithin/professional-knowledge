@@ -1,11 +1,13 @@
 ---
-title: "A Reproducible Multi-Camera Framework for Synchronized Video Acquisition, Calibration, 3D Human Pose Reconstruction, and Markerless Gait Analysis"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.15574
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15574
 next_step: skim
+priority: medium
+slack_ts: '1797166734.787139'
+source: cs.CV - Computer Vision
+status: unread
+title: A Reproducible Multi-Camera Framework for Synchronized Video Acquisition, Calibration,
+  3D Human Pose Reconstruction, and Markerless Gait Analysis
 ---
 # A Reproducible Multi-Camera Framework for Synchronized Video Acquisition, Calibration, 3D Human Pose Reconstruction, and Markerless Gait Analysis
 > 原文: [https://arxiv.org/abs/2612.15574](https://arxiv.org/abs/2612.15574)

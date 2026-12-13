@@ -1,11 +1,13 @@
 ---
-title: "No One-Size-Fits-All: Context-Shaped Neuronal Differentiation for Fully Spike-Driven LLM Conversion"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.16361
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.16361
 next_step: skim
+priority: low
+slack_ts: '1797166739.551829'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'No One-Size-Fits-All: Context-Shaped Neuronal Differentiation for Fully Spike-Driven
+  LLM Conversion'
 ---
 # No One-Size-Fits-All: Context-Shaped Neuronal Differentiation for Fully Spike-Driven LLM Conversion
 > 原文: [https://arxiv.org/abs/2612.16361](https://arxiv.org/abs/2612.16361)

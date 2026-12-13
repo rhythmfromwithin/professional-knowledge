@@ -1,11 +1,13 @@
 ---
-title: "A Hybrid Discrete Differential Evolution Algorithm with Tardiness-Guided Destroy-and-Repair Local Search for the Customer Order Scheduling Problem with Missing Operations"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.16315
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.16315
 next_step: skim
+priority: low
+slack_ts: '1797166734.392229'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: A Hybrid Discrete Differential Evolution Algorithm with Tardiness-Guided Destroy-and-Repair
+  Local Search for the Customer Order Scheduling Problem with Missing Operations
 ---
 # A Hybrid Discrete Differential Evolution Algorithm with Tardiness-Guided Destroy-and-Repair Local Search for the Customer Order Scheduling Problem with Missing Operations
 > 原文: [https://arxiv.org/abs/2612.16315](https://arxiv.org/abs/2612.16315)

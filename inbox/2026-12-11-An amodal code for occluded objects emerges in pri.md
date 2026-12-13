@@ -1,11 +1,12 @@
 ---
-title: "An amodal code for occluded objects emerges in primate visual cortex"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.17160
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17160
 next_step: skim
+priority: low
+slack_ts: '1797166735.540579'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: An amodal code for occluded objects emerges in primate visual cortex
 ---
 # An amodal code for occluded objects emerges in primate visual cortex
 > 原文: [https://arxiv.org/abs/2612.17160](https://arxiv.org/abs/2612.17160)

@@ -1,11 +1,13 @@
 ---
-title: "Revisiting Backdoor Evaluation: A Joint Framework for Assessing the Stealthiness and Cross-Domain Transferability of Backdoor Attacks"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.15615
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15615
 next_step: skim
+priority: low
+slack_ts: '1797166740.879079'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Revisiting Backdoor Evaluation: A Joint Framework for Assessing the Stealthiness
+  and Cross-Domain Transferability of Backdoor Attacks'
 ---
 # Revisiting Backdoor Evaluation: A Joint Framework for Assessing the Stealthiness and Cross-Domain Transferability of Backdoor Attacks
 > 原文: [https://arxiv.org/abs/2612.15615](https://arxiv.org/abs/2612.15615)

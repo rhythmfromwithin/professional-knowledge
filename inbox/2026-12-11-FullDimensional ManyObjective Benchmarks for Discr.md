@@ -1,11 +1,12 @@
 ---
-title: "Full-Dimensional Many-Objective Benchmarks for Discrete Multi-Objective Optimization"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.16605
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.16605
 next_step: skim
+priority: low
+slack_ts: '1797166737.235429'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: Full-Dimensional Many-Objective Benchmarks for Discrete Multi-Objective Optimization
 ---
 # Full-Dimensional Many-Objective Benchmarks for Discrete Multi-Objective Optimization
 > 原文: [https://arxiv.org/abs/2612.16605](https://arxiv.org/abs/2612.16605)

@@ -1,11 +1,12 @@
 ---
-title: "Understanding the acceleration in AI capabilities"
-source: "Anthropic"
-link: https://www.anthropic.com/research/acceleration-in-ai-capabilities
-priority: high
-status: unread
 interest: medium
+link: https://www.anthropic.com/research/acceleration-in-ai-capabilities
 next_step: skim
+priority: high
+slack_ts: '1797166746.882609'
+source: Anthropic
+status: unread
+title: Understanding the acceleration in AI capabilities
 ---
 # Understanding the acceleration in AI capabilities
 > 原文: [https://www.anthropic.com/research/acceleration-in-ai-capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities)

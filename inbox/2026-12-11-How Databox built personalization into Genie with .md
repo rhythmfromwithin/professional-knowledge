@@ -1,11 +1,13 @@
 ---
-title: "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/
 next_step: skim
+priority: high
+slack_ts: '1797166737.919319'
+source: AWS Blog
+status: unread
+title: How Databox built personalization into Genie with Amazon Bedrock AgentCore
+  Memory
 ---
 # How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory
 > 原文: [https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/](https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/)

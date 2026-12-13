@@ -1,11 +1,12 @@
 ---
-title: "Additional privacy information for Australian users"
-source: "OpenAI Blog"
-link: https://openai.com/policies/au-privacy-information
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/policies/au-privacy-information
 next_step: skim
+priority: high
+slack_ts: '1797166735.408809'
+source: OpenAI Blog
+status: unread
+title: Additional privacy information for Australian users
 ---
 # Additional privacy information for Australian users
 > 原文: [https://openai.com/policies/au-privacy-information](https://openai.com/policies/au-privacy-information)

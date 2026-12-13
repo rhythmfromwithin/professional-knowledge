@@ -1,11 +1,12 @@
 ---
-title: "KADI: Knowledge & Ability Deployment Infrastructure"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.15496
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15496
 next_step: skim
+priority: medium
+slack_ts: '1797166738.907829'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'KADI: Knowledge & Ability Deployment Infrastructure'
 ---
 # KADI: Knowledge & Ability Deployment Infrastructure
 > 原文: [https://arxiv.org/abs/2612.15496](https://arxiv.org/abs/2612.15496)

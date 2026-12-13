@@ -1,11 +1,12 @@
 ---
-title: "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.15592
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15592
 next_step: skim
+priority: low
+slack_ts: '1797166741.783449'
+source: cs.CR - Cryptography and Security
+status: unread
+title: Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection
 ---
 # Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection
 > 原文: [https://arxiv.org/abs/2612.15592](https://arxiv.org/abs/2612.15592)

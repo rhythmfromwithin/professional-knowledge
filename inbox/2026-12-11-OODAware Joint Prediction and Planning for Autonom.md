@@ -1,11 +1,13 @@
 ---
-title: "OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.15629
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15629
 next_step: skim
+priority: medium
+slack_ts: '1797166739.678949'
+source: cs.RO - Robotics
+status: unread
+title: OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive
+  Learning and Reconstruction-Based Filtering
 ---
 # OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering
 > 原文: [https://arxiv.org/abs/2612.15629](https://arxiv.org/abs/2612.15629)

@@ -1,11 +1,13 @@
 ---
-title: "Rethinking Mutation Testing When the Natural Language Specification Is the Program"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.16085
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.16085
 next_step: skim
+priority: low
+slack_ts: '1797166740.748329'
+source: cs.SE - Software Engineering
+status: unread
+title: Rethinking Mutation Testing When the Natural Language Specification Is the
+  Program
 ---
 # Rethinking Mutation Testing When the Natural Language Specification Is the Program
 > 原文: [https://arxiv.org/abs/2612.16085](https://arxiv.org/abs/2612.16085)

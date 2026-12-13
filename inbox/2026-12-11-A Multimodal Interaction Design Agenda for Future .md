@@ -1,11 +1,12 @@
 ---
-title: "A Multimodal Interaction Design Agenda for Future Remote Patient Care Technologies"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.15872
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15872
 next_step: skim
+priority: low
+slack_ts: '1797166734.656969'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: A Multimodal Interaction Design Agenda for Future Remote Patient Care Technologies
 ---
 # A Multimodal Interaction Design Agenda for Future Remote Patient Care Technologies
 > 原文: [https://arxiv.org/abs/2612.15872](https://arxiv.org/abs/2612.15872)

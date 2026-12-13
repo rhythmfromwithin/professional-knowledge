@@ -1,11 +1,13 @@
 ---
-title: "Caught on Camera: Toward Evaluating and Defending On-screen Deepfakes With Mobile and Wearable Camera Devices"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.15512
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15512
 next_step: skim
+priority: medium
+slack_ts: '1797166736.336089'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Caught on Camera: Toward Evaluating and Defending On-screen Deepfakes With
+  Mobile and Wearable Camera Devices'
 ---
 # Caught on Camera: Toward Evaluating and Defending On-screen Deepfakes With Mobile and Wearable Camera Devices
 > 原文: [https://arxiv.org/abs/2612.15512](https://arxiv.org/abs/2612.15512)

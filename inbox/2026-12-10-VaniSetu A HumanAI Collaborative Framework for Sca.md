@@ -1,11 +1,13 @@
 ---
-title: "VaniSetu: A Human-AI Collaborative Framework for Scalable Conversational Speech Corpus Creation in Low-Resource Settings"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.13852
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.13852
 next_step: skim
+priority: low
+slack_ts: '1797166734.125679'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'VaniSetu: A Human-AI Collaborative Framework for Scalable Conversational Speech
+  Corpus Creation in Low-Resource Settings'
 ---
 # VaniSetu: A Human-AI Collaborative Framework for Scalable Conversational Speech Corpus Creation in Low-Resource Settings
 > 原文: [https://arxiv.org/abs/2612.13852](https://arxiv.org/abs/2612.13852)

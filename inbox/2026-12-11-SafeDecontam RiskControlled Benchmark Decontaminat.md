@@ -1,11 +1,12 @@
 ---
-title: "SafeDecontam: Risk-Controlled Benchmark Decontamination"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.15610
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15610
 next_step: skim
+priority: high
+slack_ts: '1797166741.508509'
+source: cs.LG - Machine Learning
+status: unread
+title: 'SafeDecontam: Risk-Controlled Benchmark Decontamination'
 ---
 # SafeDecontam: Risk-Controlled Benchmark Decontamination
 > 原文: [https://arxiv.org/abs/2612.15610](https://arxiv.org/abs/2612.15610)

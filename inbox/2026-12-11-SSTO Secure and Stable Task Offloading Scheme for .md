@@ -1,11 +1,13 @@
 ---
-title: "SSTO: Secure and Stable Task Offloading Scheme for Blockchain-Enabled Vehicular Edge Computing"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.15500
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15500
 next_step: skim
+priority: medium
+slack_ts: '1797166741.265819'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'SSTO: Secure and Stable Task Offloading Scheme for Blockchain-Enabled Vehicular
+  Edge Computing'
 ---
 # SSTO: Secure and Stable Task Offloading Scheme for Blockchain-Enabled Vehicular Edge Computing
 > 原文: [https://arxiv.org/abs/2612.15500](https://arxiv.org/abs/2612.15500)

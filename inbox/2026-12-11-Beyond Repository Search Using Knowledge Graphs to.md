@@ -1,11 +1,13 @@
 ---
-title: "Beyond Repository Search: Using Knowledge Graphs to Support Semantic Discovery of Machine Learning Resources"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.15608
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15608
 next_step: skim
+priority: low
+slack_ts: '1797166735.926749'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Beyond Repository Search: Using Knowledge Graphs to Support Semantic Discovery
+  of Machine Learning Resources'
 ---
 # Beyond Repository Search: Using Knowledge Graphs to Support Semantic Discovery of Machine Learning Resources
 > 原文: [https://arxiv.org/abs/2612.15608](https://arxiv.org/abs/2612.15608)

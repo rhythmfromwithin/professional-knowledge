@@ -1,11 +1,12 @@
 ---
-title: "A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.15687
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15687
 next_step: skim
+priority: medium
+slack_ts: '1797166734.526369'
+source: cs.RO - Robotics
+status: unread
+title: A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility
 ---
 # A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility
 > 原文: [https://arxiv.org/abs/2612.15687](https://arxiv.org/abs/2612.15687)

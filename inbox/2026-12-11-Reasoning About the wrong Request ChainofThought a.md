@@ -1,11 +1,13 @@
 ---
-title: "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.15628
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15628
 next_step: skim
+priority: high
+slack_ts: '1797166740.610339'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in
+  Low-Resource African Languages'
 ---
 # Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages
 > 原文: [https://arxiv.org/abs/2612.15628](https://arxiv.org/abs/2612.15628)

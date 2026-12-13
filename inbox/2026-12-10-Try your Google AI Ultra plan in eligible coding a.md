@@ -1,11 +1,12 @@
 ---
-title: "Try your Google AI Ultra plan in eligible coding agents"
-source: "Google AI Blog"
-link: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
 next_step: skim
+priority: high
+slack_ts: '1797166733.984239'
+source: Google AI Blog
+status: unread
+title: Try your Google AI Ultra plan in eligible coding agents
 ---
 # Try your Google AI Ultra plan in eligible coding agents
 > 原文: [https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)

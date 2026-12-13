@@ -1,11 +1,13 @@
 ---
-title: "Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.15556
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15556
 next_step: skim
+priority: low
+slack_ts: '1797166739.161139'
+source: cs.DB - Databases
+status: unread
+title: 'Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory
+  Systems'
 ---
 # Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems
 > 原文: [https://arxiv.org/abs/2612.15556](https://arxiv.org/abs/2612.15556)

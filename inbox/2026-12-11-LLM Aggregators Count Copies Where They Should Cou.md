@@ -1,11 +1,12 @@
 ---
-title: "LLM Aggregators Count Copies Where They Should Count Sources"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.15557
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15557
 next_step: skim
+priority: low
+slack_ts: '1797166739.032869'
+source: cs.DB - Databases
+status: unread
+title: LLM Aggregators Count Copies Where They Should Count Sources
 ---
 # LLM Aggregators Count Copies Where They Should Count Sources
 > 原文: [https://arxiv.org/abs/2612.15557](https://arxiv.org/abs/2612.15557)

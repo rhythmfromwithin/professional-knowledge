@@ -1,11 +1,12 @@
 ---
-title: "Estimation and Inference for Matrix Factor Models with Unknown Loading Groups"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.15700
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15700
 next_step: skim
+priority: medium
+slack_ts: '1797166736.985419'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Estimation and Inference for Matrix Factor Models with Unknown Loading Groups
 ---
 # Estimation and Inference for Matrix Factor Models with Unknown Loading Groups
 > 原文: [https://arxiv.org/abs/2612.15700](https://arxiv.org/abs/2612.15700)

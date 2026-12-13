@@ -1,11 +1,12 @@
 ---
-title: "DataGEMS - Next Generation Intelligent Dataset Search"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.16945
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.16945
 next_step: skim
+priority: low
+slack_ts: '1797166736.593959'
+source: cs.DB - Databases
+status: unread
+title: DataGEMS - Next Generation Intelligent Dataset Search
 ---
 # DataGEMS - Next Generation Intelligent Dataset Search
 > 原文: [https://arxiv.org/abs/2612.16945](https://arxiv.org/abs/2612.16945)

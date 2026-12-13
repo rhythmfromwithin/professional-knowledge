@@ -1,11 +1,13 @@
 ---
-title: "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.15599
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15599
 next_step: skim
+priority: high
+slack_ts: '1797166735.671959'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies
+  of Generative AI Resume Screening
 ---
 # Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening
 > 原文: [https://arxiv.org/abs/2612.15599](https://arxiv.org/abs/2612.15599)

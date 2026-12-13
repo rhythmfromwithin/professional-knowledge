@@ -1,11 +1,12 @@
 ---
-title: "A-PIKS: Active Learning for Physics-Informed Kernel Methods"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.15598
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15598
 next_step: skim
+priority: medium
+slack_ts: '1797166734.930879'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'A-PIKS: Active Learning for Physics-Informed Kernel Methods'
 ---
 # A-PIKS: Active Learning for Physics-Informed Kernel Methods
 > 原文: [https://arxiv.org/abs/2612.15598](https://arxiv.org/abs/2612.15598)

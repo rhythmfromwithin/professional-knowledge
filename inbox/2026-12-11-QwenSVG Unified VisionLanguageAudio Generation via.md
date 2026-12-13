@@ -1,11 +1,12 @@
 ---
-title: "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.15631
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15631
 next_step: skim
+priority: high
+slack_ts: '1797166740.340929'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation'
 ---
 # Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation
 > 原文: [https://arxiv.org/abs/2612.15631](https://arxiv.org/abs/2612.15631)

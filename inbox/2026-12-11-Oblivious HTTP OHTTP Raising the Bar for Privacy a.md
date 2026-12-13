@@ -1,11 +1,12 @@
 ---
-title: "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta"
-source: "Meta Engineering"
-link: https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/
-priority: medium
-status: unread
 interest: medium
+link: https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/
 next_step: skim
+priority: medium
+slack_ts: '1797166739.810749'
+source: Meta Engineering
+status: unread
+title: 'Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta'
 ---
 # Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta
 > 原文: [https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/](https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/)

@@ -1,11 +1,13 @@
 ---
-title: "How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.15817
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15817
 next_step: skim
+priority: medium
+slack_ts: '1797166738.343989'
+source: cs.RO - Robotics
+status: unread
+title: 'How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing:
+  A Saddle-Node Analysis of Hybrid 2D/3D Control'
 ---
 # How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control
 > 原文: [https://arxiv.org/abs/2612.15817](https://arxiv.org/abs/2612.15817)

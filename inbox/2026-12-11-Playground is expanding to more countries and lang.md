@@ -1,11 +1,12 @@
 ---
-title: "Playground is expanding to more countries and languages around the world."
-source: "Google AI Blog"
-link: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
 next_step: skim
+priority: high
+slack_ts: '1797166740.212699'
+source: Google AI Blog
+status: unread
+title: Playground is expanding to more countries and languages around the world.
 ---
 # Playground is expanding to more countries and languages around the world.
 > 原文: [https://blog.google/innovation-and-ai/technology/ai/playground-expansion/](https://blog.google/innovation-and-ai/technology/ai/playground-expansion/)

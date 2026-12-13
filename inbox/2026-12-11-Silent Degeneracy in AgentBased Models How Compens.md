@@ -1,11 +1,13 @@
 ---
-title: "Silent Degeneracy in Agent-Based Models: How Compensating Defects Produce Plausible Simulation Results"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.15494
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15494
 next_step: skim
+priority: medium
+slack_ts: '1797166741.654509'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'Silent Degeneracy in Agent-Based Models: How Compensating Defects Produce
+  Plausible Simulation Results'
 ---
 # Silent Degeneracy in Agent-Based Models: How Compensating Defects Produce Plausible Simulation Results
 > 原文: [https://arxiv.org/abs/2612.15494](https://arxiv.org/abs/2612.15494)
