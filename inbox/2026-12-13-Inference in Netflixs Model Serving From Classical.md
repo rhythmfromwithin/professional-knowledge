@@ -1,7 +1,9 @@
 ---
-title: "Inference in Netflix’s Model Serving: From Classical ML to LLMs"
-source: "Netflix Tech Blog"
-link: https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4
+link: https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss
+slack_ts: '1797255479.353449'
+source: Netflix Tech Blog
+title: 'Inference in Netflix’s Model Serving: From Classical ML to LLMs'
+----2615bd06b42e---4
 priority: high
 status: unread
 interest: medium

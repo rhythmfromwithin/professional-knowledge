@@ -1,11 +1,12 @@
 ---
-title: "Easing power grid congestion"
-source: "DeepMind Blog"
-link: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
-priority: high
-status: unread
 interest: medium
+link: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 next_step: skim
+priority: high
+slack_ts: '1797255469.797029'
+source: DeepMind Blog
+status: unread
+title: Easing power grid congestion
 ---
 # Easing power grid congestion
 > 原文: [https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/)

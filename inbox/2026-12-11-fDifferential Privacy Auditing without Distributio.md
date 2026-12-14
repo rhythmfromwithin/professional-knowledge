@@ -1,11 +1,12 @@
 ---
-title: "$f$-Differential Privacy Auditing without Distributional Assumptions"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.15603
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15603
 next_step: skim
+priority: high
+slack_ts: '1797255467.210919'
+source: cs.LG - Machine Learning
+status: unread
+title: $f$-Differential Privacy Auditing without Distributional Assumptions
 ---
 # $f$-Differential Privacy Auditing without Distributional Assumptions
 > 原文: [https://arxiv.org/abs/2612.15603](https://arxiv.org/abs/2612.15603)

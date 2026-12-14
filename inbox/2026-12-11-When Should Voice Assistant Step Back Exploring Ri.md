@@ -1,11 +1,13 @@
 ---
-title: "When Should Voice Assistant Step Back? Exploring Risk-Adaptive AI Voice Assistance with Older Adults in Mobile Banking"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.16012
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.16012
 next_step: skim
+priority: low
+slack_ts: '1797255466.771219'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: When Should Voice Assistant Step Back? Exploring Risk-Adaptive AI Voice Assistance
+  with Older Adults in Mobile Banking
 ---
 # When Should Voice Assistant Step Back? Exploring Risk-Adaptive AI Voice Assistance with Older Adults in Mobile Banking
 > 原文: [https://arxiv.org/abs/2612.16012](https://arxiv.org/abs/2612.16012)

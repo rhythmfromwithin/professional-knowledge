@@ -1,0 +1,14 @@
+---
+title: "UnsupTissueFlow: Motion-guided Unsupervised Soft Tissue Segmentation"
+source: "cs.CV - Computer Vision"
+link: https://arxiv.org/abs/2612.17632
+priority: medium
+status: unread
+interest: medium
+next_step: skim
+---
+# UnsupTissueFlow: Motion-guided Unsupervised Soft Tissue Segmentation
+> 原文: [https://arxiv.org/abs/2612.17632](https://arxiv.org/abs/2612.17632)
+
+arXiv:2612.17632v1 Announce Type: new
+Abstract: Understanding anatomical structures in surgical videos is essential for developing autonomous and semi-autonomous surgical systems. In colorectal surgery, the mobilization of the colon requires identifying and following anatomical tissue planes, which can be challenging to distinguish based on visual appearance alone. While existing surgical segmentation approaches predominantly rely on manually annotated training data for anatomical segmentation or resort to instrument segmentation, this work investigates the potential of optical flow for unsupervised soft-tissue segmentation. We propose a motion-guided segmentation pipeline that exploits pixel-wise apparent motion between consecutive laparoscopic video frames to identify tissue regions exhibiting characteristic movement and deformation patterns. The proposed approach is evaluated on two surgical centers. Results demonstrate that optical flow can help delineate anatomical boundaries, with a decrease in HD95 by 5.18 percentage points on unseen centers compared to the state of the art. These findings demonstrate the potential of motion-based unsupervised segmentation for identifying soft-tissue structures in laparoscopic videos and provide a foundation for large-scale motion-based unsupervised surgical scene understanding.

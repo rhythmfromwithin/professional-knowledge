@@ -1,11 +1,12 @@
 ---
-title: "Your thoughts on AI, 2026"
-source: "Anthropic"
-link: https://institute.anthropic.com/your-thoughts-on-ai
-priority: high
-status: unread
 interest: medium
+link: https://institute.anthropic.com/your-thoughts-on-ai
 next_step: skim
+priority: high
+slack_ts: '1797255466.989929'
+source: Anthropic
+status: unread
+title: Your thoughts on AI, 2026
 ---
 # Your thoughts on AI, 2026
 > 原文: [https://institute.anthropic.com/your-thoughts-on-ai](https://institute.anthropic.com/your-thoughts-on-ai)

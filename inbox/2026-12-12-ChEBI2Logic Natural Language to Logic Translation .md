@@ -1,11 +1,12 @@
 ---
-title: "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.15625
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.15625
 next_step: skim
+priority: high
+slack_ts: '1797255469.363599'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification'
 ---
 # ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification
 > 原文: [https://arxiv.org/abs/2612.15625](https://arxiv.org/abs/2612.15625)

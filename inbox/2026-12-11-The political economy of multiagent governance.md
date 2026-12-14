@@ -1,11 +1,12 @@
 ---
-title: "The political economy of multi-agent governance"
-source: "Anthropic"
-link: https://www.anthropic.com/research/multi-agent-governance
-priority: high
-status: unread
 interest: medium
+link: https://www.anthropic.com/research/multi-agent-governance
 next_step: skim
+priority: high
+slack_ts: '1797255466.081029'
+source: Anthropic
+status: unread
+title: The political economy of multi-agent governance
 ---
 # The political economy of multi-agent governance
 > 原文: [https://www.anthropic.com/research/multi-agent-governance](https://www.anthropic.com/research/multi-agent-governance)

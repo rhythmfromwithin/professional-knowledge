@@ -1,11 +1,12 @@
 ---
-title: "Build conversational voice agents on WebRTC with Amazon IVS"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/
 next_step: skim
+priority: high
+slack_ts: '1797255476.713799'
+source: AWS Blog
+status: unread
+title: Build conversational voice agents on WebRTC with Amazon IVS
 ---
 # Build conversational voice agents on WebRTC with Amazon IVS
 > 原文: [https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/](https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/)
