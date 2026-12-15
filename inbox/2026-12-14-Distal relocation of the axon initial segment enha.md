@@ -1,11 +1,13 @@
 ---
-title: "Distal relocation of the axon initial segment enhances neuronal excitability while suppressing network synchrony"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.18002
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.18002
 next_step: skim
+priority: low
+slack_ts: '1797362194.834439'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Distal relocation of the axon initial segment enhances neuronal excitability
+  while suppressing network synchrony
 ---
 # Distal relocation of the axon initial segment enhances neuronal excitability while suppressing network synchrony
 > 原文: [https://arxiv.org/abs/2612.18002](https://arxiv.org/abs/2612.18002)

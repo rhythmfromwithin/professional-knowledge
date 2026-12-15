@@ -1,11 +1,12 @@
 ---
-title: "A Formal Embedding for Assessing the Complexity of Model Consistency"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.17678
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17678
 next_step: skim
+priority: low
+slack_ts: '1797362191.978999'
+source: cs.SE - Software Engineering
+status: unread
+title: A Formal Embedding for Assessing the Complexity of Model Consistency
 ---
 # A Formal Embedding for Assessing the Complexity of Model Consistency
 > 原文: [https://arxiv.org/abs/2612.17678](https://arxiv.org/abs/2612.17678)

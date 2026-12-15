@@ -1,11 +1,13 @@
 ---
-title: "A Negative-Control Protocol for Clinical EEG Foundation-Model Benchmarks: Dataset Identity and External-Cohort Stress Testing"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2607.24519
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2607.24519
 next_step: skim
+priority: low
+slack_ts: '1797362192.111729'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'A Negative-Control Protocol for Clinical EEG Foundation-Model Benchmarks:
+  Dataset Identity and External-Cohort Stress Testing'
 ---
 # A Negative-Control Protocol for Clinical EEG Foundation-Model Benchmarks: Dataset Identity and External-Cohort Stress Testing
 > 原文: [https://arxiv.org/abs/2607.24519](https://arxiv.org/abs/2607.24519)

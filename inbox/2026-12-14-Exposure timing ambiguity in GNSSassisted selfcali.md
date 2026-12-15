@@ -1,11 +1,13 @@
 ---
-title: "Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.17566
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17566
 next_step: skim
+priority: medium
+slack_ts: '1797362195.102939'
+source: cs.CV - Computer Vision
+status: unread
+title: 'Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry:
+  invariances, identifiability, and timing without exposure feedback'
 ---
 # Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback
 > 原文: [https://arxiv.org/abs/2612.17566](https://arxiv.org/abs/2612.17566)

@@ -1,11 +1,12 @@
 ---
-title: "Evolutionary algorithms for the optimization of irrigation systems"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.17728
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17728
 next_step: skim
+priority: low
+slack_ts: '1797362194.962309'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: Evolutionary algorithms for the optimization of irrigation systems
 ---
 # Evolutionary algorithms for the optimization of irrigation systems
 > 原文: [https://arxiv.org/abs/2612.17728](https://arxiv.org/abs/2612.17728)

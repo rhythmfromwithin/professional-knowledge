@@ -1,11 +1,13 @@
 ---
-title: "FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.18072
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.18072
 next_step: skim
+priority: low
+slack_ts: '1797362195.233519'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central
+  Bank''s Growth-Employment-Inflation Dilemma'
 ---
 # FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma
 > 原文: [https://arxiv.org/abs/2612.18072](https://arxiv.org/abs/2612.18072)

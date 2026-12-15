@@ -1,11 +1,13 @@
 ---
-title: "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.17422
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17422
 next_step: skim
+priority: high
+slack_ts: '1797362194.577149'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented
+  Generation for Engineering Standards
 ---
 # Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards
 > 原文: [https://arxiv.org/abs/2612.17422](https://arxiv.org/abs/2612.17422)

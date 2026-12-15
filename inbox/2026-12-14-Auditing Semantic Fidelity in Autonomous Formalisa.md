@@ -1,11 +1,13 @@
 ---
-title: "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.17398
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17398
 next_step: skim
+priority: high
+slack_ts: '1797362192.874229'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic''s
+  Lean Mechanisation of Fermat''s Last Theorem'
 ---
 # Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem
 > 原文: [https://arxiv.org/abs/2612.17398](https://arxiv.org/abs/2612.17398)

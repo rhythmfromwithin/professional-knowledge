@@ -1,11 +1,13 @@
 ---
-title: "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.17541
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17541
 next_step: skim
+priority: medium
+slack_ts: '1797362193.262979'
+source: cs.RO - Robotics
+status: unread
+title: Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled
+  Partners
 ---
 # Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners
 > 原文: [https://arxiv.org/abs/2612.17541](https://arxiv.org/abs/2612.17541)

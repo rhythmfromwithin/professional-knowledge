@@ -1,11 +1,12 @@
 ---
-title: "Not All Linguistic Capabilities Degrade Equally Under Quantization"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.17349
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17349
 next_step: skim
+priority: high
+slack_ts: '1797362197.892069'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: Not All Linguistic Capabilities Degrade Equally Under Quantization
 ---
 # Not All Linguistic Capabilities Degrade Equally Under Quantization
 > 原文: [https://arxiv.org/abs/2612.17349](https://arxiv.org/abs/2612.17349)

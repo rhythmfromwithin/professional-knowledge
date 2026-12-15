@@ -1,11 +1,13 @@
 ---
-title: "Decide Whether to Scan, Not Which Rules: A Cost Study of Selective Static Security Analysis and LLM Selectors in CI"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.17523
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17523
 next_step: skim
+priority: low
+slack_ts: '1797362194.310679'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Decide Whether to Scan, Not Which Rules: A Cost Study of Selective Static
+  Security Analysis and LLM Selectors in CI'
 ---
 # Decide Whether to Scan, Not Which Rules: A Cost Study of Selective Static Security Analysis and LLM Selectors in CI
 > 原文: [https://arxiv.org/abs/2612.17523](https://arxiv.org/abs/2612.17523)

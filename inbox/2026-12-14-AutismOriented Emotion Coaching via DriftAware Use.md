@@ -1,11 +1,13 @@
 ---
-title: "Autism-Oriented Emotion Coaching via Drift-Aware User-Conditional Conformal Risk Control"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.17360
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17360
 next_step: skim
+priority: low
+slack_ts: '1797362193.002329'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: Autism-Oriented Emotion Coaching via Drift-Aware User-Conditional Conformal
+  Risk Control
 ---
 # Autism-Oriented Emotion Coaching via Drift-Aware User-Conditional Conformal Risk Control
 > 原文: [https://arxiv.org/abs/2612.17360](https://arxiv.org/abs/2612.17360)

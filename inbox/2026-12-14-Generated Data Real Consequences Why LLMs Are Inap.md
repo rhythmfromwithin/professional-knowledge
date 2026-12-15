@@ -1,11 +1,13 @@
 ---
-title: "Generated Data, Real Consequences: Why LLMs Are Inappropriate for Development Aid Targeting"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.17356
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17356
 next_step: skim
+priority: medium
+slack_ts: '1797362195.484249'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Generated Data, Real Consequences: Why LLMs Are Inappropriate for Development
+  Aid Targeting'
 ---
 # Generated Data, Real Consequences: Why LLMs Are Inappropriate for Development Aid Targeting
 > 原文: [https://arxiv.org/abs/2612.17356](https://arxiv.org/abs/2612.17356)

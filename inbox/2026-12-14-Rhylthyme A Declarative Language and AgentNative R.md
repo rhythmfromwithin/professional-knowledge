@@ -1,11 +1,13 @@
 ---
-title: "Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.17412
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17412
 next_step: skim
+priority: medium
+slack_ts: '1797362198.896319'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed,
+  Resource-Constrained Schedules'
 ---
 # Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules
 > 原文: [https://arxiv.org/abs/2612.17412](https://arxiv.org/abs/2612.17412)

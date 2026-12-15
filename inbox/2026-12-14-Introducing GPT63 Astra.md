@@ -1,11 +1,12 @@
 ---
-title: "Introducing GPT‑6.3 Astra"
-source: "OpenAI Blog"
-link: https://openai.com/index/introducing-gpt-6-3-astra
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/introducing-gpt-6-3-astra
 next_step: skim
+priority: high
+slack_ts: '1797362196.636819'
+source: OpenAI Blog
+status: unread
+title: Introducing GPT‑6.3 Astra
 ---
 # Introducing GPT‑6.3 Astra
 > 原文: [https://openai.com/index/introducing-gpt-6-3-astra](https://openai.com/index/introducing-gpt-6-3-astra)

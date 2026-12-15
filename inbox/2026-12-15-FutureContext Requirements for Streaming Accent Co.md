@@ -1,0 +1,14 @@
+---
+title: "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation"
+source: "cs.CL - Computation and Language (NLP)"
+link: https://arxiv.org/abs/2612.19050
+priority: high
+status: unread
+interest: medium
+next_step: skim
+---
+# Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation
+> 原文: [https://arxiv.org/abs/2612.19050](https://arxiv.org/abs/2612.19050)
+
+arXiv:2612.19050v1 Announce Type: new
+Abstract: Streaming foreign accent conversion systems choose a lookahead budget and report a single end-to-end latency, but to our knowledge no prior work densely sweeps that budget while reporting algorithmic and computational latency separately. Using a causal phone translator as a controlled probe, we sweep 21 lookahead budgets from 0 to 640 ms with every other factor held fixed, and report five results. First, phone error rate falls smoothly at -0.045 PER per doubling (R^2 = 0.98) with no locatable knee: a piecewise fit is preferred under every axis treatment, yet the breakpoint moves between 40 and 180 ms and the narrowest bootstrap interval spans 2.6 octaves. We instead identify saturation onset near 340 ms against a repeatability floor measured from deliberate fixed-seed repeats, leaving 45.3% relative PER reduction unclaimed at a 40 ms budget. Second, a pre-specified hypothesis that vowels and approximants benefit more from future context than stops, fricatives, affricates and nasals is not supported: bootstrapping over speakers rather than phone tokens, the between-group difference is +0.040 with a 95% interval of [-0.010, +0.101]. Third, canonical-phone prediction benefits more than realized-phone transcription at matched capacity (1.55x), and more still at canonical-deviation positions (1.32x). Fourth, repeating the sweep on a second causalised encoder changes the answer: wav2vec 2.0 starts within 0.011 PER of WavLM at zero lookahead yet gains 3.9% from 640 ms against WavLM's 63.3%, with a weak non-monotonic response (R^2 = 0.10 against 0.99) reproduced at a second seed and unchanged at five times the training budget. Neither the exchange rate nor the curve shape is a universal property of the task. Fifth, per-chunk compute depends only weakly on lookahead, moving at most 7.6% across a 17x change in algorithmic latency. We release the harness and per-condition outputs.

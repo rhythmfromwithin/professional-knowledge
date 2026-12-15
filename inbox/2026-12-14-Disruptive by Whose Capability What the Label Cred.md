@@ -1,11 +1,13 @@
 ---
-title: "Disruptive by Whose Capability? What the Label Credits When a Firm Builds on Another Company's AI Model"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.17512
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17512
 next_step: skim
+priority: low
+slack_ts: '1797362194.703769'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Disruptive by Whose Capability? What the Label Credits When a Firm Builds on
+  Another Company's AI Model
 ---
 # Disruptive by Whose Capability? What the Label Credits When a Firm Builds on Another Company's AI Model
 > 原文: [https://arxiv.org/abs/2612.17512](https://arxiv.org/abs/2612.17512)

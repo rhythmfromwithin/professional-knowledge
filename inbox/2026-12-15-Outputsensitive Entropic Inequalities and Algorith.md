@@ -1,0 +1,16 @@
+---
+title: "Output-sensitive Entropic Inequalities and Algorithms"
+source: "cs.DB - Databases"
+link: https://arxiv.org/abs/2612.19349
+priority: low
+status: unread
+interest: medium
+next_step: skim
+---
+# Output-sensitive Entropic Inequalities and Algorithms
+> 原文: [https://arxiv.org/abs/2612.19349](https://arxiv.org/abs/2612.19349)
+
+arXiv:2612.19349v1 Announce Type: new
+Abstract: Entropic inequalities are a standard tool for bounding the worst-case size of join results and the intermediate results of query execution. For queries with projections, the output size OUT adds an output inequality: the output variables carry at most log OUT bits. However, existing entropic frameworks cannot fully exploit the constraint to obtain output-sensitive evaluation algorithms.
+In this paper, we introduce recoupling, which uses the structure of the join query and given a fixing of the join variables (the separators), makes the two sides of a separation conditionally independent given their shared variables. Combined with tree decompositions, recoupling yields the cut inequalities, which are simple linear constraints that hold for every conjunctive query. By choosing the set of variables and tree decomposition(s) carefully, we obtain a hierarchy of recouplings that give increasingly tight bounds on the output size. We show that cut inequalities give tight bounds for acyclic queries when the input relations have equal cardinalities. More generally, applying the output bound to every way of re-pairing the input tuples determines the exponent of the tightest worst-case bound. We organize the inequalities into a strict hierarchy of five levels, and show that even the strongest level defined by Shannon inequalities can overestimate the worst case, even for an acyclic query.
+Guided by the cut inequalities, we present a novel algorithm for evaluation of acyclic queries where the input can have unequal relation sizes. Our algorithm recovers the output-optimal bounds for acyclic queries with equal relation input sizes up to polylogarithmic factors, and is able to obtain provable improvements for queries (such as the four-cycle query with diagonal variables as the output) over the state-of-the-art.

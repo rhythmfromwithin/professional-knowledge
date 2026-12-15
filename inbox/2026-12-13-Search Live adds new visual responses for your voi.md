@@ -1,11 +1,12 @@
 ---
-title: "Search Live adds new visual responses for your voice conversations."
-source: "Google AI Blog"
-link: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
 next_step: skim
+priority: high
+slack_ts: '1797362191.177269'
+source: Google AI Blog
+status: unread
+title: Search Live adds new visual responses for your voice conversations.
 ---
 # Search Live adds new visual responses for your voice conversations.
 > 原文: [https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/)

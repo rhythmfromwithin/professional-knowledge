@@ -1,11 +1,12 @@
 ---
-title: "Beyond Behavioral Similarity: DecisionCentered Evaluation of Student Simulation"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.17355
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17355
 next_step: skim
+priority: low
+slack_ts: '1797362193.391359'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Beyond Behavioral Similarity: DecisionCentered Evaluation of Student Simulation'
 ---
 # Beyond Behavioral Similarity: DecisionCentered Evaluation of Student Simulation
 > 原文: [https://arxiv.org/abs/2612.17355](https://arxiv.org/abs/2612.17355)

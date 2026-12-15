@@ -1,11 +1,12 @@
 ---
-title: "Introducing Claude Managed Agents for Amazon Bedrock (preview)"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/
 next_step: skim
+priority: high
+slack_ts: '1797362189.827349'
+source: AWS Blog
+status: unread
+title: Introducing Claude Managed Agents for Amazon Bedrock (preview)
 ---
 # Introducing Claude Managed Agents for Amazon Bedrock (preview)
 > 原文: [https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/](https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/)

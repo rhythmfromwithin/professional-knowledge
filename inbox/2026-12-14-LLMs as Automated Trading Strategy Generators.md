@@ -1,11 +1,12 @@
 ---
-title: "LLMs as Automated Trading Strategy Generators"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.17405
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17405
 next_step: skim
+priority: high
+slack_ts: '1797362197.169239'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: LLMs as Automated Trading Strategy Generators
 ---
 # LLMs as Automated Trading Strategy Generators
 > 原文: [https://arxiv.org/abs/2612.17405](https://arxiv.org/abs/2612.17405)

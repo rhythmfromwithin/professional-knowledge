@@ -1,11 +1,12 @@
 ---
-title: "Correctness-Certified Anytime Spatial Joins-Benefits, Limits, and Cache Reuse"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.17368
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17368
 next_step: skim
+priority: low
+slack_ts: '1797362194.063349'
+source: cs.DB - Databases
+status: unread
+title: Correctness-Certified Anytime Spatial Joins-Benefits, Limits, and Cache Reuse
 ---
 # Correctness-Certified Anytime Spatial Joins-Benefits, Limits, and Cache Reuse
 > 原文: [https://arxiv.org/abs/2612.17368](https://arxiv.org/abs/2612.17368)

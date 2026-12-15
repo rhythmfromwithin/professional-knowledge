@@ -1,11 +1,12 @@
 ---
-title: "Investing in San Francisco"
-source: "OpenAI Blog"
-link: https://openai.com/index/investing-in-san-francisco-housing
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/investing-in-san-francisco-housing
 next_step: skim
+priority: high
+slack_ts: '1797362196.919109'
+source: OpenAI Blog
+status: unread
+title: Investing in San Francisco
 ---
 # Investing in San Francisco
 > 原文: [https://openai.com/index/investing-in-san-francisco-housing](https://openai.com/index/investing-in-san-francisco-housing)

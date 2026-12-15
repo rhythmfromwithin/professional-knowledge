@@ -1,11 +1,13 @@
 ---
-title: "Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.18114
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.18114
 next_step: skim
+priority: low
+slack_ts: '1797362194.187249'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers
+  in cognitively unimpaired elderly
 ---
 # Corticospinal excitability is associated with plasma Alzheimer's disease biomarkers in cognitively unimpaired elderly
 > 原文: [https://arxiv.org/abs/2612.18114](https://arxiv.org/abs/2612.18114)
