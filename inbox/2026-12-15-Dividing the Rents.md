@@ -1,11 +1,12 @@
 ---
-title: "Dividing the Rents"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.21356
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.21356
 next_step: skim
+priority: low
+slack_ts: '1797420921.155919'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Dividing the Rents
 ---
 # Dividing the Rents
 > 原文: [https://arxiv.org/abs/2612.21356](https://arxiv.org/abs/2612.21356)

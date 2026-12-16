@@ -1,11 +1,12 @@
 ---
-title: "TinyML: Applications, Algorithms, Co-design and Implementations"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.17399
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17399
 next_step: skim
+priority: medium
+slack_ts: '1797420917.224769'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'TinyML: Applications, Algorithms, Co-design and Implementations'
 ---
 # TinyML: Applications, Algorithms, Co-design and Implementations
 > 原文: [https://arxiv.org/abs/2612.17399](https://arxiv.org/abs/2612.17399)

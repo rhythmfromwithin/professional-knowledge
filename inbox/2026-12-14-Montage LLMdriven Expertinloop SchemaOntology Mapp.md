@@ -1,11 +1,12 @@
 ---
-title: "Montage: LLM-driven Expert-in-loop Schema-Ontology Mapper"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.17369
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17369
 next_step: skim
+priority: low
+slack_ts: '1797420914.940629'
+source: cs.DB - Databases
+status: unread
+title: 'Montage: LLM-driven Expert-in-loop Schema-Ontology Mapper'
 ---
 # Montage: LLM-driven Expert-in-loop Schema-Ontology Mapper
 > 原文: [https://arxiv.org/abs/2612.17369](https://arxiv.org/abs/2612.17369)

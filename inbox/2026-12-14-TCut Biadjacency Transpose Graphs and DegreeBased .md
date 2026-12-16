@@ -1,11 +1,13 @@
 ---
-title: "TCut: Biadjacency Transpose Graphs and Degree-Based Cluster Estimation for Unsupervised Zero-Shot Image Segmentation"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.17616
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17616
 next_step: skim
+priority: medium
+slack_ts: '1797420916.827979'
+source: cs.CV - Computer Vision
+status: unread
+title: 'TCut: Biadjacency Transpose Graphs and Degree-Based Cluster Estimation for
+  Unsupervised Zero-Shot Image Segmentation'
 ---
 # TCut: Biadjacency Transpose Graphs and Degree-Based Cluster Estimation for Unsupervised Zero-Shot Image Segmentation
 > 原文: [https://arxiv.org/abs/2612.17616](https://arxiv.org/abs/2612.17616)

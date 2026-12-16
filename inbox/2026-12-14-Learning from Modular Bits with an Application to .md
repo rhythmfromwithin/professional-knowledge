@@ -1,11 +1,12 @@
 ---
-title: "Learning from Modular Bits with an Application to Post-Quantum Encryption"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.17488
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17488
 next_step: skim
+priority: low
+slack_ts: '1797420914.519549'
+source: cs.CR - Cryptography and Security
+status: unread
+title: Learning from Modular Bits with an Application to Post-Quantum Encryption
 ---
 # Learning from Modular Bits with an Application to Post-Quantum Encryption
 > 原文: [https://arxiv.org/abs/2612.17488](https://arxiv.org/abs/2612.17488)

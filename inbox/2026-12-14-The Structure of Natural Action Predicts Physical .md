@@ -1,11 +1,12 @@
 ---
-title: "The Structure of Natural Action Predicts Physical Perception"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.17641
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17641
 next_step: skim
+priority: low
+slack_ts: '1797420917.091199'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: The Structure of Natural Action Predicts Physical Perception
 ---
 # The Structure of Natural Action Predicts Physical Perception
 > 原文: [https://arxiv.org/abs/2612.17641](https://arxiv.org/abs/2612.17641)

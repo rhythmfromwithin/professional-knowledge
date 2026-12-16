@@ -1,11 +1,12 @@
 ---
-title: "AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.19124
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19124
 next_step: skim
+priority: medium
+slack_ts: '1797420919.710499'
+source: cs.CV - Computer Vision
+status: unread
+title: 'AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration'
 ---
 # AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration
 > 原文: [https://arxiv.org/abs/2612.19124](https://arxiv.org/abs/2612.19124)

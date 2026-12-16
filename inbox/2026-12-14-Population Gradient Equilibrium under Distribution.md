@@ -1,11 +1,12 @@
 ---
-title: "Population Gradient Equilibrium under Distribution Drift"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.17612
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17612
 next_step: skim
+priority: medium
+slack_ts: '1797420915.896199'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Population Gradient Equilibrium under Distribution Drift
 ---
 # Population Gradient Equilibrium under Distribution Drift
 > 原文: [https://arxiv.org/abs/2612.17612](https://arxiv.org/abs/2612.17612)

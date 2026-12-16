@@ -1,11 +1,12 @@
 ---
-title: "What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.17522
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17522
 next_step: skim
+priority: medium
+slack_ts: '1797420917.764069'
+source: cs.RO - Robotics
+status: unread
+title: What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?
 ---
 # What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?
 > 原文: [https://arxiv.org/abs/2612.17522](https://arxiv.org/abs/2612.17522)

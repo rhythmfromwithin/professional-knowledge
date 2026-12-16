@@ -1,0 +1,14 @@
+---
+title: "Temporal Processing with Delays in Spiking Neural Networks for Intracortical Phoneme Decoding"
+source: "cs.NE - Neural and Evolutionary Computing"
+link: https://arxiv.org/abs/2612.23091
+priority: low
+status: unread
+interest: medium
+next_step: skim
+---
+# Temporal Processing with Delays in Spiking Neural Networks for Intracortical Phoneme Decoding
+> 原文: [https://arxiv.org/abs/2612.23091](https://arxiv.org/abs/2612.23091)
+
+arXiv:2612.23091v1 Announce Type: new
+Abstract: Spiking neural networks (SNNs) have recently shown promising results for efficient intracortical phoneme decoding, with connection delays improving performance under constrained model capacity. However, the mechanisms through which these delays contribute to phoneme decoding remain unclear. In this work, we investigate how connection delays affect temporal information processing and phoneme decoding across three independent participants. We examine how much historical neural information is retained in hidden representations and how phoneme decodability evolves relative to estimated emissions under the connectionist temporal classification (CTC) objective. Our results show that delays substantially reduce phoneme error rates across all three participants, with relative reductions ranging from 9.9 % to 27.4 %. Furthermore, delayed SNNs retain more recoverable information about past neural activity and exhibit higher phoneme decodability before the corresponding CTC emission. These findings suggest that synaptic delays help preserve temporally distributed neural information relevant to phoneme discrimination, providing insight into their contribution to intracortical speech decoding.

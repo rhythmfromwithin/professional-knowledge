@@ -1,11 +1,13 @@
 ---
-title: "Eye-Tracking Quality in Retail Marketing Reports: Product Rankings and EEG Evidence"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.19643
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19643
 next_step: skim
+priority: low
+slack_ts: '1797420922.068449'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Eye-Tracking Quality in Retail Marketing Reports: Product Rankings and EEG
+  Evidence'
 ---
 # Eye-Tracking Quality in Retail Marketing Reports: Product Rankings and EEG Evidence
 > 原文: [https://arxiv.org/abs/2612.19643](https://arxiv.org/abs/2612.19643)

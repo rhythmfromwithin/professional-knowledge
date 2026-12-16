@@ -1,11 +1,12 @@
 ---
-title: "Anthropic Economic Index data release: December 2026"
-source: "Anthropic"
-link: https://www.anthropic.com/research/economic-index-data-release-december-2026
-priority: high
-status: unread
 interest: medium
+link: https://www.anthropic.com/research/economic-index-data-release-december-2026
 next_step: skim
+priority: high
+slack_ts: '1797420919.840919'
+source: Anthropic
+status: unread
+title: 'Anthropic Economic Index data release: December 2026'
 ---
 # Anthropic Economic Index data release: December 2026
 > 原文: [https://www.anthropic.com/research/economic-index-data-release-december-2026](https://www.anthropic.com/research/economic-index-data-release-december-2026)

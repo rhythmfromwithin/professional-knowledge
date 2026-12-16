@@ -1,11 +1,13 @@
 ---
-title: "Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.17505
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17505
 next_step: skim
+priority: high
+slack_ts: '1797420916.034199'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor
+  Importance and Input Redundancy'
 ---
 # Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy
 > 原文: [https://arxiv.org/abs/2612.17505](https://arxiv.org/abs/2612.17505)

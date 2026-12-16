@@ -1,11 +1,13 @@
 ---
-title: "Modelling Systemic Effects of Detecting and Reclassifying Under-Triaged Patients in a Pediatric Emergency Department"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.17400
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17400
 next_step: skim
+priority: medium
+slack_ts: '1797420914.803699'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Modelling Systemic Effects of Detecting and Reclassifying Under-Triaged Patients
+  in a Pediatric Emergency Department
 ---
 # Modelling Systemic Effects of Detecting and Reclassifying Under-Triaged Patients in a Pediatric Emergency Department
 > 原文: [https://arxiv.org/abs/2612.17400](https://arxiv.org/abs/2612.17400)

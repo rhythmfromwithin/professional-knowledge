@@ -1,11 +1,12 @@
 ---
-title: "UnsupTissueFlow: Motion-guided Unsupervised Soft Tissue Segmentation"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.17632
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17632
 next_step: skim
+priority: medium
+slack_ts: '1797420917.629639'
+source: cs.CV - Computer Vision
+status: unread
+title: 'UnsupTissueFlow: Motion-guided Unsupervised Soft Tissue Segmentation'
 ---
 # UnsupTissueFlow: Motion-guided Unsupervised Soft Tissue Segmentation
 > 原文: [https://arxiv.org/abs/2612.17632](https://arxiv.org/abs/2612.17632)

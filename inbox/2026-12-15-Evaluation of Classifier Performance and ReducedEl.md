@@ -1,11 +1,13 @@
 ---
-title: "Evaluation of Classifier Performance and Reduced-Electrode Montages for a Pediatric Pictorial P300 BCI"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.19118
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19118
 next_step: skim
+priority: low
+slack_ts: '1797420921.672409'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Evaluation of Classifier Performance and Reduced-Electrode Montages for a Pediatric
+  Pictorial P300 BCI
 ---
 # Evaluation of Classifier Performance and Reduced-Electrode Montages for a Pediatric Pictorial P300 BCI
 > 原文: [https://arxiv.org/abs/2612.19118](https://arxiv.org/abs/2612.19118)

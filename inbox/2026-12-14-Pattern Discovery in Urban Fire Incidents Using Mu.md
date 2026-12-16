@@ -1,11 +1,13 @@
 ---
-title: "Pattern Discovery in Urban Fire Incidents Using Multi-Year Emergency Response Records"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.17353
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17353
 next_step: skim
+priority: medium
+slack_ts: '1797420915.635199'
+source: cs.CY - Computers and Society
+status: unread
+title: Pattern Discovery in Urban Fire Incidents Using Multi-Year Emergency Response
+  Records
 ---
 # Pattern Discovery in Urban Fire Incidents Using Multi-Year Emergency Response Records
 > 原文: [https://arxiv.org/abs/2612.17353](https://arxiv.org/abs/2612.17353)

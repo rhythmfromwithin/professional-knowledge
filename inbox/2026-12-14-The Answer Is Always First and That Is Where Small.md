@@ -1,11 +1,13 @@
 ---
-title: "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.17348
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17348
 next_step: skim
+priority: high
+slack_ts: '1797420916.956509'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'The Answer Is Always First, and That Is Where Small Models Are Weakest: Position
+  Bias in LLM Tool Selection on MetaTool Task2'
 ---
 # The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2
 > 原文: [https://arxiv.org/abs/2612.17348](https://arxiv.org/abs/2612.17348)

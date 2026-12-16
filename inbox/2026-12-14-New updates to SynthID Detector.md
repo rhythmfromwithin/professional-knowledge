@@ -1,11 +1,12 @@
 ---
-title: "New updates to SynthID Detector"
-source: "Google AI Blog"
-link: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
 next_step: skim
+priority: high
+slack_ts: '1797420915.084769'
+source: Google AI Blog
+status: unread
+title: New updates to SynthID Detector
 ---
 # New updates to SynthID Detector
 > 原文: [https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)

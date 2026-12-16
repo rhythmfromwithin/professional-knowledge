@@ -1,11 +1,13 @@
 ---
-title: "Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.19197
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19197
 next_step: skim
+priority: medium
+slack_ts: '1797420923.564559'
+source: cs.RO - Robotics
+status: unread
+title: Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor
+  Models
 ---
 # Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models
 > 原文: [https://arxiv.org/abs/2612.19197](https://arxiv.org/abs/2612.19197)

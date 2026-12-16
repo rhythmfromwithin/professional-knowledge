@@ -1,11 +1,13 @@
 ---
-title: "Conceptualizing the Conditions for Generative AI to Learn Implicit Knowledge -- Using the Example of Vibe Coding and Debugging"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.19055
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19055
 next_step: skim
+priority: low
+slack_ts: '1797420920.888359'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: Conceptualizing the Conditions for Generative AI to Learn Implicit Knowledge
+  -- Using the Example of Vibe Coding and Debugging
 ---
 # Conceptualizing the Conditions for Generative AI to Learn Implicit Knowledge -- Using the Example of Vibe Coding and Debugging
 > 原文: [https://arxiv.org/abs/2612.19055](https://arxiv.org/abs/2612.19055)

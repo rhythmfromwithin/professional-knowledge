@@ -1,11 +1,13 @@
 ---
-title: "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.19050
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19050
 next_step: skim
+priority: high
+slack_ts: '1797420922.469499'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'Future-Context Requirements for Streaming Accent Conversion: A Controlled
+  Study Using Causal Phone Translation'
 ---
 # Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation
 > 原文: [https://arxiv.org/abs/2612.19050](https://arxiv.org/abs/2612.19050)

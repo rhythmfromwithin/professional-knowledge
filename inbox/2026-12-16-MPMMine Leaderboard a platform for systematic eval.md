@@ -1,0 +1,14 @@
+---
+title: "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms"
+source: "cs.LG - Machine Learning"
+link: https://arxiv.org/abs/2612.23039
+priority: high
+status: unread
+interest: medium
+next_step: skim
+---
+# MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms
+> 原文: [https://arxiv.org/abs/2612.23039](https://arxiv.org/abs/2612.23039)
+
+arXiv:2612.23039v1 Announce Type: new
+Abstract: Constraint Acquisition and Mathematical Programming (MP) model mining from domain knowledge artifacts have been reported in ways that are hard to compare and reproduce. This is due to the absence of broadly accepted experimental protocols, the use of bespoke benchmarks, ad-hoc quality measures, incompatible data formats, and differing MP model representations. This paper presents the MPMMine Leaderboard, a benchmarking and reporting platform that supports fair, reproducible, and statistically grounded comparisons of MP model-discovery approaches based on a common experimental basis. It runs each algorithm inside an isolated container, using a lightweight adapter to map standardized training data into implementation-specific input formats and to translate the mined MP models back into MiniZinc. Benchmarks come from the MPMMine dataset and can be executed either locally or on distributed clusters via Slurm. Evaluation uses k-fold cross validation over multiple ground-truth formulations, parameter instances, and training-set sizes, yielding informative measures along with aggregated means and confidence intervals. The platform enables researchers to study how much MP model structure can be recovered from different types of domain knowledge, such as solutions, non-solutions, natural-language descriptions, and combinations of these artifacts. It also provides an evaluation infrastructure for testing new methods against established results, supporting regression testing, ablation studies, and reproducibility. It allows controlled comparisons of otherwise incompatible implementations of entirely different approaches, including symbolic methods, evolutionary search, formal techniques, and generative AI.

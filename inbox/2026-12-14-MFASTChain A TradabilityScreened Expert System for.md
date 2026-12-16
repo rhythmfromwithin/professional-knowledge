@@ -1,11 +1,12 @@
 ---
-title: "MFAST-Chain: A Tradability-Screened Expert System for On-Chain Event Trading"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.17415
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17415
 next_step: skim
+priority: medium
+slack_ts: '1797420914.655059'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'MFAST-Chain: A Tradability-Screened Expert System for On-Chain Event Trading'
 ---
 # MFAST-Chain: A Tradability-Screened Expert System for On-Chain Event Trading
 > 原文: [https://arxiv.org/abs/2612.17415](https://arxiv.org/abs/2612.17415)

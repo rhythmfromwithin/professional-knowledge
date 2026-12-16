@@ -1,11 +1,12 @@
 ---
-title: "Output-sensitive Entropic Inequalities and Algorithms"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.19349
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19349
 next_step: skim
+priority: low
+slack_ts: '1797420925.594179'
+source: cs.DB - Databases
+status: unread
+title: Output-sensitive Entropic Inequalities and Algorithms
 ---
 # Output-sensitive Entropic Inequalities and Algorithms
 > 原文: [https://arxiv.org/abs/2612.19349](https://arxiv.org/abs/2612.19349)

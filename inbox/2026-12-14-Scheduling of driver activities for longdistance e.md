@@ -1,11 +1,13 @@
 ---
-title: "Scheduling of driver activities for long-distance electric truck operations under uncertainty"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.18310
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.18310
 next_step: skim
+priority: low
+slack_ts: '1797420916.557119'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Scheduling of driver activities for long-distance electric truck operations
+  under uncertainty
 ---
 # Scheduling of driver activities for long-distance electric truck operations under uncertainty
 > 原文: [https://arxiv.org/abs/2612.18310](https://arxiv.org/abs/2612.18310)

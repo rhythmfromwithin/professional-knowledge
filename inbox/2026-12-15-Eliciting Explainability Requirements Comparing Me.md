@@ -1,11 +1,13 @@
 ---
-title: "Eliciting Explainability Requirements: Comparing Methods and the Role of Taxonomy Use"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.19366
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19366
 next_step: skim
+priority: low
+slack_ts: '1797420921.538889'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Eliciting Explainability Requirements: Comparing Methods and the Role of Taxonomy
+  Use'
 ---
 # Eliciting Explainability Requirements: Comparing Methods and the Role of Taxonomy Use
 > 原文: [https://arxiv.org/abs/2612.19366](https://arxiv.org/abs/2612.19366)

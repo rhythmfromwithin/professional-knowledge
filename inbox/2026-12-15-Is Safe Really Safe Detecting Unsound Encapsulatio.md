@@ -1,11 +1,13 @@
 ---
-title: "Is Safe Really Safe? Detecting Unsound Encapsulation of Unsafe Function Calls in Rust Library Crates"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.19207
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19207
 next_step: skim
+priority: low
+slack_ts: '1797420924.584579'
+source: cs.CR - Cryptography and Security
+status: unread
+title: Is Safe Really Safe? Detecting Unsound Encapsulation of Unsafe Function Calls
+  in Rust Library Crates
 ---
 # Is Safe Really Safe? Detecting Unsound Encapsulation of Unsafe Function Calls in Rust Library Crates
 > 原文: [https://arxiv.org/abs/2612.19207](https://arxiv.org/abs/2612.19207)

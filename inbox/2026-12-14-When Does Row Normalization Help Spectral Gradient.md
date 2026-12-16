@@ -1,11 +1,12 @@
 ---
-title: "When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.17944
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17944
 next_step: skim
+priority: medium
+slack_ts: '1797420918.013539'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective
 ---
 # When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective
 > 原文: [https://arxiv.org/abs/2612.17944](https://arxiv.org/abs/2612.17944)

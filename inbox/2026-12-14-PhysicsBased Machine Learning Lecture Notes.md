@@ -1,11 +1,12 @@
 ---
-title: "Physics-Based Machine Learning: Lecture Notes"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.17513
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.17513
 next_step: skim
+priority: high
+slack_ts: '1797420915.768339'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Physics-Based Machine Learning: Lecture Notes'
 ---
 # Physics-Based Machine Learning: Lecture Notes
 > 原文: [https://arxiv.org/abs/2612.17513](https://arxiv.org/abs/2612.17513)

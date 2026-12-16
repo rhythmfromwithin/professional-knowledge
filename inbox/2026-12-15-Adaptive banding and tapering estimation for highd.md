@@ -1,11 +1,13 @@
 ---
-title: "Adaptive banding and tapering estimation for high-dimensional covariance matrices under operator norm"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.19313
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19313
 next_step: skim
+priority: medium
+slack_ts: '1797420919.556379'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Adaptive banding and tapering estimation for high-dimensional covariance matrices
+  under operator norm
 ---
 # Adaptive banding and tapering estimation for high-dimensional covariance matrices under operator norm
 > 原文: [https://arxiv.org/abs/2612.19313](https://arxiv.org/abs/2612.19313)

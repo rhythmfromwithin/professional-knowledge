@@ -1,11 +1,12 @@
 ---
-title: "Dynamic Weird Machine Programming"
-source: "OpenAI Blog"
-link: https://openai.com/index/dynamic-weird-machine-programming
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/dynamic-weird-machine-programming
 next_step: skim
+priority: high
+slack_ts: '1797420921.286049'
+source: OpenAI Blog
+status: unread
+title: Dynamic Weird Machine Programming
 ---
 # Dynamic Weird Machine Programming
 > 原文: [https://openai.com/index/dynamic-weird-machine-programming](https://openai.com/index/dynamic-weird-machine-programming)
