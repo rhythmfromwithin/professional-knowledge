@@ -1,11 +1,13 @@
 ---
-title: "Taming Uncertainty in Critical Scenario Generation for Testing Automated Driving Systems"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.19361
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19361
 next_step: skim
+priority: low
+slack_ts: '1797485420.781129'
+source: cs.SE - Software Engineering
+status: unread
+title: Taming Uncertainty in Critical Scenario Generation for Testing Automated Driving
+  Systems
 ---
 # Taming Uncertainty in Critical Scenario Generation for Testing Automated Driving Systems
 > 原文: [https://arxiv.org/abs/2612.19361](https://arxiv.org/abs/2612.19361)

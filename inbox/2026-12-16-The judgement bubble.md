@@ -1,11 +1,12 @@
 ---
-title: "The judgement bubble"
-source: "OpenAI Blog"
-link: https://openai.com/index/the-judgement-bubble
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/the-judgement-bubble
 next_step: skim
+priority: high
+slack_ts: '1797485430.982049'
+source: OpenAI Blog
+status: unread
+title: The judgement bubble
 ---
 # The judgement bubble
 > 原文: [https://openai.com/index/the-judgement-bubble](https://openai.com/index/the-judgement-bubble)

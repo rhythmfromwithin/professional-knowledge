@@ -1,11 +1,12 @@
 ---
-title: "Tree-based transformed gradient boosting"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.19355
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19355
 next_step: skim
+priority: medium
+slack_ts: '1797485421.300309'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Tree-based transformed gradient boosting
 ---
 # Tree-based transformed gradient boosting
 > 原文: [https://arxiv.org/abs/2612.19355](https://arxiv.org/abs/2612.19355)

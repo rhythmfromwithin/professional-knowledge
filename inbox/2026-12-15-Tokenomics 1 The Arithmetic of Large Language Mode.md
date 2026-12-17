@@ -1,11 +1,13 @@
 ---
-title: "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.19087
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19087
 next_step: skim
+priority: high
+slack_ts: '1797485421.173119'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline
+  Limits, KV-Cache Economics, and What API Prices Reveal about Model Size'
 ---
 # Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size
 > 原文: [https://arxiv.org/abs/2612.19087](https://arxiv.org/abs/2612.19087)

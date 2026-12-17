@@ -1,11 +1,12 @@
 ---
-title: "Mean-Field Variational Training of Bayesian Convolutional Neural Networks"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.19337
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19337
 next_step: skim
+priority: medium
+slack_ts: '1797485418.458829'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Mean-Field Variational Training of Bayesian Convolutional Neural Networks
 ---
 # Mean-Field Variational Training of Bayesian Convolutional Neural Networks
 > 原文: [https://arxiv.org/abs/2612.19337](https://arxiv.org/abs/2612.19337)

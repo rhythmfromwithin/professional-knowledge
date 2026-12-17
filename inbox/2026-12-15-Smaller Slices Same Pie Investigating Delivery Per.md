@@ -1,11 +1,13 @@
 ---
-title: "Smaller Slices, Same Pie: Investigating Delivery Performance under a Four-Day Workweek"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.19423
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19423
 next_step: skim
+priority: low
+slack_ts: '1797485420.400629'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Smaller Slices, Same Pie: Investigating Delivery Performance under a Four-Day
+  Workweek'
 ---
 # Smaller Slices, Same Pie: Investigating Delivery Performance under a Four-Day Workweek
 > 原文: [https://arxiv.org/abs/2612.19423](https://arxiv.org/abs/2612.19423)

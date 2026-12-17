@@ -1,11 +1,12 @@
 ---
-title: "A simple origin for diverse scaling laws in neural activity"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.23510
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23510
 next_step: skim
+priority: low
+slack_ts: '1797485422.948179'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: A simple origin for diverse scaling laws in neural activity
 ---
 # A simple origin for diverse scaling laws in neural activity
 > 原文: [https://arxiv.org/abs/2612.23510](https://arxiv.org/abs/2612.23510)

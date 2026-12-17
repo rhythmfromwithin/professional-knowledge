@@ -1,11 +1,13 @@
 ---
-title: "Solar Radio Burst Detection Based on Multi-Prototype Guided Semi-Supervised DETR"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.19127
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19127
 next_step: skim
+priority: medium
+slack_ts: '1797485420.521209'
+source: cs.CV - Computer Vision
+status: unread
+title: Solar Radio Burst Detection Based on Multi-Prototype Guided Semi-Supervised
+  DETR
 ---
 # Solar Radio Burst Detection Based on Multi-Prototype Guided Semi-Supervised DETR
 > 原文: [https://arxiv.org/abs/2612.19127](https://arxiv.org/abs/2612.19127)

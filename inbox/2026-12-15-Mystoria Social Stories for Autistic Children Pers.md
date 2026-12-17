@@ -1,11 +1,13 @@
 ---
-title: "Mystoria: Social Stories for Autistic Children Personalized Using Generative AI"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.19387
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19387
 next_step: skim
+priority: low
+slack_ts: '1797485418.713409'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Mystoria: Social Stories for Autistic Children Personalized Using Generative
+  AI'
 ---
 # Mystoria: Social Stories for Autistic Children Personalized Using Generative AI
 > 原文: [https://arxiv.org/abs/2612.19387](https://arxiv.org/abs/2612.19387)

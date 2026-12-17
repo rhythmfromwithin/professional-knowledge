@@ -1,11 +1,12 @@
 ---
-title: "Revealed Preferences of Language-Model Bidders"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.20659
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.20659
 next_step: skim
+priority: low
+slack_ts: '1797485419.743389'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Revealed Preferences of Language-Model Bidders
 ---
 # Revealed Preferences of Language-Model Bidders
 > 原文: [https://arxiv.org/abs/2612.20659](https://arxiv.org/abs/2612.20659)

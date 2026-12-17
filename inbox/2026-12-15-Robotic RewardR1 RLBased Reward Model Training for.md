@@ -1,11 +1,13 @@
 ---
-title: "Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.19314
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19314
 next_step: skim
+priority: medium
+slack_ts: '1797485419.913609'
+source: cs.RO - Robotics
+status: unread
+title: 'Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA
+  Policy'
 ---
 # Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy
 > 原文: [https://arxiv.org/abs/2612.19314](https://arxiv.org/abs/2612.19314)

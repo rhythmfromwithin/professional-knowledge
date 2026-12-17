@@ -1,11 +1,12 @@
 ---
-title: "Adaptation by design in piezoelectric architected materials"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.23027
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23027
 next_step: skim
+priority: medium
+slack_ts: '1797485423.592089'
+source: cs.RO - Robotics
+status: unread
+title: Adaptation by design in piezoelectric architected materials
 ---
 # Adaptation by design in piezoelectric architected materials
 > 原文: [https://arxiv.org/abs/2612.23027](https://arxiv.org/abs/2612.23027)

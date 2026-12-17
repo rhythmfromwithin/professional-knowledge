@@ -1,11 +1,12 @@
 ---
-title: "Intelligent Feedback for Individualized Introductory Programming Exercises"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.19867
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19867
 next_step: skim
+priority: medium
+slack_ts: '1797485417.333939'
+source: cs.CY - Computers and Society
+status: unread
+title: Intelligent Feedback for Individualized Introductory Programming Exercises
 ---
 # Intelligent Feedback for Individualized Introductory Programming Exercises
 > 原文: [https://arxiv.org/abs/2612.19867](https://arxiv.org/abs/2612.19867)

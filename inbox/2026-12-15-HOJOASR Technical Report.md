@@ -1,11 +1,12 @@
 ---
-title: "HOJO-ASR Technical Report"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.19049
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19049
 next_step: skim
+priority: high
+slack_ts: '1797485416.089059'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: HOJO-ASR Technical Report
 ---
 # HOJO-ASR Technical Report
 > 原文: [https://arxiv.org/abs/2612.19049](https://arxiv.org/abs/2612.19049)

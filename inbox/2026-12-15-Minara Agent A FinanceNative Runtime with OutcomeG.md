@@ -1,11 +1,12 @@
 ---
-title: "Minara Agent: A Finance-Native Runtime with Outcome-Gated Self-Improvement"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.19065
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19065
 next_step: skim
+priority: medium
+slack_ts: '1797485418.589429'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'Minara Agent: A Finance-Native Runtime with Outcome-Gated Self-Improvement'
 ---
 # Minara Agent: A Finance-Native Runtime with Outcome-Gated Self-Improvement
 > 原文: [https://arxiv.org/abs/2612.19065](https://arxiv.org/abs/2612.19065)

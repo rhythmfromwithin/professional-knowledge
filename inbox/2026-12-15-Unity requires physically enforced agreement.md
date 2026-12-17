@@ -1,11 +1,12 @@
 ---
-title: "Unity requires physically enforced agreement"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.19061
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19061
 next_step: skim
+priority: low
+slack_ts: '1797485421.565309'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Unity requires physically enforced agreement
 ---
 # Unity requires physically enforced agreement
 > 原文: [https://arxiv.org/abs/2612.19061](https://arxiv.org/abs/2612.19061)

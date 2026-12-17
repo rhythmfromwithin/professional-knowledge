@@ -1,11 +1,13 @@
 ---
-title: "Pushdown Is Not Free: A Small-Scale Measurement of Storage-Side PII Redaction in Text-Cleaning Pipelines"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.22970
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.22970
 next_step: skim
+priority: medium
+slack_ts: '1797485428.954929'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'Pushdown Is Not Free: A Small-Scale Measurement of Storage-Side PII Redaction
+  in Text-Cleaning Pipelines'
 ---
 # Pushdown Is Not Free: A Small-Scale Measurement of Storage-Side PII Redaction in Text-Cleaning Pipelines
 > 原文: [https://arxiv.org/abs/2612.22970](https://arxiv.org/abs/2612.22970)

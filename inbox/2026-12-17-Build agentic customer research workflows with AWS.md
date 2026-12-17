@@ -1,0 +1,13 @@
+---
+title: "Build agentic customer research workflows with AWS Quick and Listen Labs"
+source: "AWS Blog"
+link: https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/
+priority: high
+status: unread
+interest: medium
+next_step: skim
+---
+# Build agentic customer research workflows with AWS Quick and Listen Labs
+> 原文: [https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/)
+
+Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.

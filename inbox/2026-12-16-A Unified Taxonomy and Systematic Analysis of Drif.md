@@ -1,11 +1,12 @@
 ---
-title: "A Unified Taxonomy and Systematic Analysis of Drift Detection Tools"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.23108
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23108
 next_step: skim
+priority: medium
+slack_ts: '1797485422.686029'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: A Unified Taxonomy and Systematic Analysis of Drift Detection Tools
 ---
 # A Unified Taxonomy and Systematic Analysis of Drift Detection Tools
 > 原文: [https://arxiv.org/abs/2612.23108](https://arxiv.org/abs/2612.23108)

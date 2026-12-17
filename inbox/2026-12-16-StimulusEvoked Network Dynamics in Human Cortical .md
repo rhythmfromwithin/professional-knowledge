@@ -1,11 +1,14 @@
 ---
-title: "Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.24080
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.24080
 next_step: skim
+priority: low
+slack_ts: '1797485430.281189'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant
+  Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility
+  of Organoid Intelligence'
 ---
 # Stimulus-Evoked Network Dynamics in Human Cortical Organoids: An Invariant Synchronous Response, Frequency-Dependent Bidirectional Plasticity, and the Reproducibility of Organoid Intelligence
 > 原文: [https://arxiv.org/abs/2612.24080](https://arxiv.org/abs/2612.24080)

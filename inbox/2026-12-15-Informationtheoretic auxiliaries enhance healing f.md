@@ -1,11 +1,13 @@
 ---
-title: "Information-theoretic auxiliaries enhance healing following damage in self-organizing neural cellular automata"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.19062
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19062
 next_step: skim
+priority: low
+slack_ts: '1797485417.204619'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Information-theoretic auxiliaries enhance healing following damage in self-organizing
+  neural cellular automata
 ---
 # Information-theoretic auxiliaries enhance healing following damage in self-organizing neural cellular automata
 > 原文: [https://arxiv.org/abs/2612.19062](https://arxiv.org/abs/2612.19062)

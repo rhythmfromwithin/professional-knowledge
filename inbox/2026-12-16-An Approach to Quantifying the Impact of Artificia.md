@@ -1,11 +1,13 @@
 ---
-title: "An Approach to Quantifying the Impact of Artificial Intelligence on the Sciences: Perspectives from Biomedicine"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.23016
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23016
 next_step: skim
+priority: medium
+slack_ts: '1797485423.721909'
+source: cs.CY - Computers and Society
+status: unread
+title: 'An Approach to Quantifying the Impact of Artificial Intelligence on the Sciences:
+  Perspectives from Biomedicine'
 ---
 # An Approach to Quantifying the Impact of Artificial Intelligence on the Sciences: Perspectives from Biomedicine
 > 原文: [https://arxiv.org/abs/2612.23016](https://arxiv.org/abs/2612.23016)

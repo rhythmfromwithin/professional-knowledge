@@ -1,11 +1,14 @@
 ---
-title: "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.23052
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23052
 next_step: skim
+priority: high
+slack_ts: '1797485424.101349'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs)
+  Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer
+  Models'
 ---
 # Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models
 > 原文: [https://arxiv.org/abs/2612.23052](https://arxiv.org/abs/2612.23052)

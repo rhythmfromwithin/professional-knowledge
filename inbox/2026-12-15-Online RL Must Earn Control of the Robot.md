@@ -1,11 +1,12 @@
 ---
-title: "Online RL Must Earn Control of the Robot"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.19296
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19296
 next_step: skim
+priority: medium
+slack_ts: '1797485418.973059'
+source: cs.RO - Robotics
+status: unread
+title: Online RL Must Earn Control of the Robot
 ---
 # Online RL Must Earn Control of the Robot
 > 原文: [https://arxiv.org/abs/2612.19296](https://arxiv.org/abs/2612.19296)

@@ -1,11 +1,13 @@
 ---
-title: "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.19047
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19047
 next_step: skim
+priority: high
+slack_ts: '1797485420.913109'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing
+  LLMs'
 ---
 # The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs
 > 原文: [https://arxiv.org/abs/2612.19047](https://arxiv.org/abs/2612.19047)

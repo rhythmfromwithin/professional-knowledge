@@ -1,11 +1,13 @@
 ---
-title: "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.19091
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19091
 next_step: skim
+priority: high
+slack_ts: '1797485420.650689'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full
+  Resolution Heliophysics'
 ---
 # Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics
 > 原文: [https://arxiv.org/abs/2612.19091](https://arxiv.org/abs/2612.19091)

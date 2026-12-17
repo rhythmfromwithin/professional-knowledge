@@ -1,11 +1,13 @@
 ---
-title: "In-Place Weight-Space Surgery for Learned Cardinality Estimators Under Long-Tail Errors and Data Drift"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.19953
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19953
 next_step: skim
+priority: low
+slack_ts: '1797485417.065929'
+source: cs.DB - Databases
+status: unread
+title: In-Place Weight-Space Surgery for Learned Cardinality Estimators Under Long-Tail
+  Errors and Data Drift
 ---
 # In-Place Weight-Space Surgery for Learned Cardinality Estimators Under Long-Tail Errors and Data Drift
 > 原文: [https://arxiv.org/abs/2612.19953](https://arxiv.org/abs/2612.19953)

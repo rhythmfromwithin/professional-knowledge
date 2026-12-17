@@ -1,11 +1,12 @@
 ---
-title: "The Last Mile of Model Safety: Targeted Model Repair"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.19057
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19057
 next_step: skim
+priority: high
+slack_ts: '1797485421.038229'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'The Last Mile of Model Safety: Targeted Model Repair'
 ---
 # The Last Mile of Model Safety: Targeted Model Repair
 > 原文: [https://arxiv.org/abs/2612.19057](https://arxiv.org/abs/2612.19057)

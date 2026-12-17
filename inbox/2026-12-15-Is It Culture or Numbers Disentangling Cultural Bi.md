@@ -1,11 +1,13 @@
 ---
-title: "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.19048
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19048
 next_step: skim
+priority: high
+slack_ts: '1797485417.860539'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility
+  in LLM Mathematical Reasoning
 ---
 # Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning
 > 原文: [https://arxiv.org/abs/2612.19048](https://arxiv.org/abs/2612.19048)

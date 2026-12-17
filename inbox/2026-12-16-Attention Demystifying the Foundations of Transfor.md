@@ -1,11 +1,13 @@
 ---
-title: "Attention: Demystifying the Foundations of Transformers for Statisticians and Data Scientists"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.23450
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23450
 next_step: skim
+priority: medium
+slack_ts: '1797485424.235169'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'Attention: Demystifying the Foundations of Transformers for Statisticians
+  and Data Scientists'
 ---
 # Attention: Demystifying the Foundations of Transformers for Statisticians and Data Scientists
 > 原文: [https://arxiv.org/abs/2612.23450](https://arxiv.org/abs/2612.23450)

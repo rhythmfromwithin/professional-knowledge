@@ -1,11 +1,13 @@
 ---
-title: "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.19084
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19084
 next_step: skim
+priority: high
+slack_ts: '1797485416.932079'
+source: cs.LG - Machine Learning
+status: unread
+title: 'Implementing Equivariant Neural Networks: A Survey of Representations, Operators,
+  and Readouts'
 ---
 # Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts
 > 原文: [https://arxiv.org/abs/2612.19084](https://arxiv.org/abs/2612.19084)

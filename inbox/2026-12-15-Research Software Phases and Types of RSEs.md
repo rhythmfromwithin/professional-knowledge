@@ -1,11 +1,12 @@
 ---
-title: "Research Software Phases and Types of RSEs"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.19074
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19074
 next_step: skim
+priority: medium
+slack_ts: '1797485419.614759'
+source: cs.CY - Computers and Society
+status: unread
+title: Research Software Phases and Types of RSEs
 ---
 # Research Software Phases and Types of RSEs
 > 原文: [https://arxiv.org/abs/2612.19074](https://arxiv.org/abs/2612.19074)

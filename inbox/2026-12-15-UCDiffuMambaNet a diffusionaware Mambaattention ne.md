@@ -1,11 +1,13 @@
 ---
-title: "UC-DiffuMambaNet: a diffusion-aware Mamba--attention network for Mayo endoscopic severity grading in ulcerative colitis"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.19125
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19125
 next_step: skim
+priority: medium
+slack_ts: '1797485421.431689'
+source: cs.CV - Computer Vision
+status: unread
+title: 'UC-DiffuMambaNet: a diffusion-aware Mamba--attention network for Mayo endoscopic
+  severity grading in ulcerative colitis'
 ---
 # UC-DiffuMambaNet: a diffusion-aware Mamba--attention network for Mayo endoscopic severity grading in ulcerative colitis
 > 原文: [https://arxiv.org/abs/2612.19125](https://arxiv.org/abs/2612.19125)

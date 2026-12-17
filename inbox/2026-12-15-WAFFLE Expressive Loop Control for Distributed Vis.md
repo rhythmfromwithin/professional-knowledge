@@ -1,11 +1,12 @@
 ---
-title: "WAFFLE: Expressive Loop Control for Distributed Visual Dataflows"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.19375
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.19375
 next_step: skim
+priority: low
+slack_ts: '1797485421.690349'
+source: cs.DB - Databases
+status: unread
+title: 'WAFFLE: Expressive Loop Control for Distributed Visual Dataflows'
 ---
 # WAFFLE: Expressive Loop Control for Distributed Visual Dataflows
 > 原文: [https://arxiv.org/abs/2612.19375](https://arxiv.org/abs/2612.19375)

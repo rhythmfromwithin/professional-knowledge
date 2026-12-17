@@ -1,11 +1,13 @@
 ---
-title: "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.22966
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.22966
 next_step: skim
+priority: high
+slack_ts: '1797485423.845639'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical
+  Design with Closed-Loop Design-Analysis Verification
 ---
 # An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification
 > 原文: [https://arxiv.org/abs/2612.22966](https://arxiv.org/abs/2612.22966)

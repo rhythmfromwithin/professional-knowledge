@@ -1,11 +1,12 @@
 ---
-title: "MIA: Runtime-Reconfigurable Access to Model Internals in LLM Inference Engines"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.22967
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.22967
 next_step: skim
+priority: medium
+slack_ts: '1797485427.974919'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'MIA: Runtime-Reconfigurable Access to Model Internals in LLM Inference Engines'
 ---
 # MIA: Runtime-Reconfigurable Access to Model Internals in LLM Inference Engines
 > 原文: [https://arxiv.org/abs/2612.22967](https://arxiv.org/abs/2612.22967)
