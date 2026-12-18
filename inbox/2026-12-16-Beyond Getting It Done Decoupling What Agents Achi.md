@@ -1,11 +1,13 @@
 ---
-title: "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.22981
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.22981
 next_step: skim
+priority: high
+slack_ts: '1797569734.995309'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Beyond Getting It Done: Decoupling What Agents Achieve from How They See and
+  Act'
 ---
 # Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act
 > 原文: [https://arxiv.org/abs/2612.22981](https://arxiv.org/abs/2612.22981)

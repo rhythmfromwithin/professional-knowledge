@@ -1,11 +1,12 @@
 ---
-title: "Deep Latent State Propagation for Autoregressive Transformers"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.23076
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23076
 next_step: skim
+priority: high
+slack_ts: '1797569735.296529'
+source: cs.LG - Machine Learning
+status: unread
+title: Deep Latent State Propagation for Autoregressive Transformers
 ---
 # Deep Latent State Propagation for Autoregressive Transformers
 > 原文: [https://arxiv.org/abs/2612.23076](https://arxiv.org/abs/2612.23076)

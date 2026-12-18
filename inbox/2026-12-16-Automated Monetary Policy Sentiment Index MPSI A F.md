@@ -1,11 +1,13 @@
 ---
-title: "Automated Monetary Policy Sentiment Index (MPSI): A FinBERT-Driven Framework for Interpreting Central Bank Communications in the United States"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.23469
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23469
 next_step: skim
+priority: low
+slack_ts: '1797569734.807689'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'Automated Monetary Policy Sentiment Index (MPSI): A FinBERT-Driven Framework
+  for Interpreting Central Bank Communications in the United States'
 ---
 # Automated Monetary Policy Sentiment Index (MPSI): A FinBERT-Driven Framework for Interpreting Central Bank Communications in the United States
 > 原文: [https://arxiv.org/abs/2612.23469](https://arxiv.org/abs/2612.23469)

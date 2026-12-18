@@ -1,11 +1,12 @@
 ---
-title: "FinOps over Heterogeneous Systems: Enabling Agentic Workflows via GraphQL"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.22973
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.22973
 next_step: skim
+priority: low
+slack_ts: '1797569735.775209'
+source: cs.DB - Databases
+status: unread
+title: 'FinOps over Heterogeneous Systems: Enabling Agentic Workflows via GraphQL'
 ---
 # FinOps over Heterogeneous Systems: Enabling Agentic Workflows via GraphQL
 > 原文: [https://arxiv.org/abs/2612.22973](https://arxiv.org/abs/2612.22973)

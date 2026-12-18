@@ -1,11 +1,13 @@
 ---
-title: "Human-LLM Workflows in Knowledge Engineering: Patterns, Design Dimensions and Opportunities"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.23005
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23005
 next_step: skim
+priority: low
+slack_ts: '1797569736.862489'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Human-LLM Workflows in Knowledge Engineering: Patterns, Design Dimensions
+  and Opportunities'
 ---
 # Human-LLM Workflows in Knowledge Engineering: Patterns, Design Dimensions and Opportunities
 > 原文: [https://arxiv.org/abs/2612.23005](https://arxiv.org/abs/2612.23005)

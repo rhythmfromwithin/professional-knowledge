@@ -1,11 +1,13 @@
 ---
-title: "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.25084
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25084
 next_step: skim
+priority: low
+slack_ts: '1797569738.046089'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced
+  Scales
 ---
 # Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales
 > 原文: [https://arxiv.org/abs/2612.25084](https://arxiv.org/abs/2612.25084)

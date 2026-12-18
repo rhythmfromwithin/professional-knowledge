@@ -1,0 +1,14 @@
+---
+title: "Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface"
+source: "cs.CR - Cryptography and Security"
+link: https://arxiv.org/abs/2612.25271
+priority: low
+status: unread
+interest: medium
+next_step: skim
+---
+# Inverse Grounding Under Attack: The Recurrent State of VLMs as a Security Surface
+> 原文: [https://arxiv.org/abs/2612.25271](https://arxiv.org/abs/2612.25271)
+
+arXiv:2612.25271v1 Announce Type: new
+Abstract: A vision-language model reading a document is routinely handed a localisation hint - a bounding box from an OCR or layout model upstream, or from an annotator - and treats it as evidence it did not verify. We call reading such a box inverse grounding and show that it is a security interface: an attacker who controls only those four integers breaks answers a VLM gives correctly without a box: on Qwen3.5-9B its ANLS falls from 0.83 with the correct box to 0.41. A box acts through its authority, which a correct and a random box share and an attack raises, and its content, which decides whether it helps or hurts; no signal we found inside the model tells per item which content to trust, so filtering boxes does little better than dropping them. We therefore defend inside the model. In hybrid backbones, whose linear-attention layers carry an explicit recurrent state, the hint is written at the keys of its own tokens and its influence reaches later reads only through their span, where authority is one direction and content a low-rank rest. A training-free, norm-preserving permutation of the content, drawn afresh per request, keeps the authority and makes the content less informative: the hint is moved rather than erased, and a correct box still helps. Against an adaptive attacker re-run on the defended model, on the same backbone it keeps 62% of the benefit while recovering 73% of the damage.

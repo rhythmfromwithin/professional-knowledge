@@ -1,11 +1,13 @@
 ---
-title: "Same Polls, Different Forecasts: AI Assistants and Prediction Markets before Brazil's 2026 First Round"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.23022
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23022
 next_step: skim
+priority: medium
+slack_ts: '1797569738.641019'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Same Polls, Different Forecasts: AI Assistants and Prediction Markets before
+  Brazil''s 2026 First Round'
 ---
 # Same Polls, Different Forecasts: AI Assistants and Prediction Markets before Brazil's 2026 First Round
 > 原文: [https://arxiv.org/abs/2612.23022](https://arxiv.org/abs/2612.23022)

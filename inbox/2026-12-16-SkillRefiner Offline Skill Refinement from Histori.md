@@ -1,11 +1,12 @@
 ---
-title: "SkillRefiner: Offline Skill Refinement from Historical Agent Traces"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.22969
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.22969
 next_step: skim
+priority: high
+slack_ts: '1797569738.742219'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'SkillRefiner: Offline Skill Refinement from Historical Agent Traces'
 ---
 # SkillRefiner: Offline Skill Refinement from Historical Agent Traces
 > 原文: [https://arxiv.org/abs/2612.22969](https://arxiv.org/abs/2612.22969)

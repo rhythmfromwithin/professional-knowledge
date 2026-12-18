@@ -1,11 +1,12 @@
 ---
-title: "How Gemini 4 is helping scientists accelerate their research"
-source: "Google AI Blog"
-link: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
 next_step: skim
+priority: high
+slack_ts: '1797569736.671659'
+source: Google AI Blog
+status: unread
+title: How Gemini 4 is helping scientists accelerate their research
 ---
 # How Gemini 4 is helping scientists accelerate their research
 > 原文: [https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)

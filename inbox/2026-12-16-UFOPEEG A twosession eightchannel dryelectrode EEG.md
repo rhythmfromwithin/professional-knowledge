@@ -1,11 +1,13 @@
 ---
-title: "UFOP-EEG: A two-session eight-channel dry-electrode EEG dataset for biometric and motor-task analysis"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.23006
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23006
 next_step: skim
+priority: low
+slack_ts: '1797569739.600529'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'UFOP-EEG: A two-session eight-channel dry-electrode EEG dataset for biometric
+  and motor-task analysis'
 ---
 # UFOP-EEG: A two-session eight-channel dry-electrode EEG dataset for biometric and motor-task analysis
 > 原文: [https://arxiv.org/abs/2612.23006](https://arxiv.org/abs/2612.23006)

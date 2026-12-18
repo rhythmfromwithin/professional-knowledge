@@ -1,11 +1,13 @@
 ---
-title: "From dietary data to dietary decisions: building reliable agentic AI systems for precision nutrition"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.22979
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.22979
 next_step: skim
+priority: low
+slack_ts: '1797569736.078599'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'From dietary data to dietary decisions: building reliable agentic AI systems
+  for precision nutrition'
 ---
 # From dietary data to dietary decisions: building reliable agentic AI systems for precision nutrition
 > 原文: [https://arxiv.org/abs/2612.22979](https://arxiv.org/abs/2612.22979)

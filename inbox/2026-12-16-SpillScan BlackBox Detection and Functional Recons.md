@@ -1,11 +1,13 @@
 ---
-title: "SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language Backdoor Triggers in LLMs"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.23082
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23082
 next_step: skim
+priority: low
+slack_ts: '1797569739.037489'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language
+  Backdoor Triggers in LLMs'
 ---
 # SpillScan: Black-Box Detection and Functional Reconstruction of Natural-Language Backdoor Triggers in LLMs
 > 原文: [https://arxiv.org/abs/2612.23082](https://arxiv.org/abs/2612.23082)

@@ -1,11 +1,13 @@
 ---
-title: "Client-Side Measurement of Free-Tier LLM Inference: Server-Side TTFT Tails and Reasoning Overhead across Three Providers"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.22965
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.22965
 next_step: skim
+priority: medium
+slack_ts: '1797569735.195649'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'Client-Side Measurement of Free-Tier LLM Inference: Server-Side TTFT Tails
+  and Reasoning Overhead across Three Providers'
 ---
 # Client-Side Measurement of Free-Tier LLM Inference: Server-Side TTFT Tails and Reasoning Overhead across Three Providers
 > 原文: [https://arxiv.org/abs/2612.22965](https://arxiv.org/abs/2612.22965)

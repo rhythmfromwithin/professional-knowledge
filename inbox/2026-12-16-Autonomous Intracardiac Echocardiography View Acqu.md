@@ -1,11 +1,13 @@
 ---
-title: "Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.23042
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23042
 next_step: skim
+priority: medium
+slack_ts: '1797569734.896789'
+source: cs.RO - Robotics
+status: unread
+title: Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic
+  Control from Catheter-tip Ultrasound
 ---
 # Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound
 > 原文: [https://arxiv.org/abs/2612.23042](https://arxiv.org/abs/2612.23042)

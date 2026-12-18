@@ -1,11 +1,13 @@
 ---
-title: "VI-DFER: A Vietnamese audio-visual dataset for dynamic facial expression recognition with soft labels"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.23063
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23063
 next_step: skim
+priority: medium
+slack_ts: '1797569739.892319'
+source: cs.CV - Computer Vision
+status: unread
+title: 'VI-DFER: A Vietnamese audio-visual dataset for dynamic facial expression recognition
+  with soft labels'
 ---
 # VI-DFER: A Vietnamese audio-visual dataset for dynamic facial expression recognition with soft labels
 > 原文: [https://arxiv.org/abs/2612.23063](https://arxiv.org/abs/2612.23063)

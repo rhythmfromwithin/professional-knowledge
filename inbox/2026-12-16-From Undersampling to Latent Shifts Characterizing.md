@@ -1,11 +1,13 @@
 ---
-title: "From Undersampling to Latent Shifts: Characterizing Spatiotemporal Degradation Sensitivity of a Frozen V-JEPA Encoder in Accelerated Cardiac Cine MRI"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.23060
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23060
 next_step: skim
+priority: medium
+slack_ts: '1797569735.977409'
+source: cs.CV - Computer Vision
+status: unread
+title: 'From Undersampling to Latent Shifts: Characterizing Spatiotemporal Degradation
+  Sensitivity of a Frozen V-JEPA Encoder in Accelerated Cardiac Cine MRI'
 ---
 # From Undersampling to Latent Shifts: Characterizing Spatiotemporal Degradation Sensitivity of a Frozen V-JEPA Encoder in Accelerated Cardiac Cine MRI
 > 原文: [https://arxiv.org/abs/2612.23060](https://arxiv.org/abs/2612.23060)

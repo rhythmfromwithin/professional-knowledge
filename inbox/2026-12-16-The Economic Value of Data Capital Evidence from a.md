@@ -1,11 +1,13 @@
 ---
-title: "The Economic Value of Data Capital: Evidence from an Investment-Based Decomposition of Firm Value"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.23319
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23319
 next_step: skim
+priority: low
+slack_ts: '1797569739.328609'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'The Economic Value of Data Capital: Evidence from an Investment-Based Decomposition
+  of Firm Value'
 ---
 # The Economic Value of Data Capital: Evidence from an Investment-Based Decomposition of Firm Value
 > 原文: [https://arxiv.org/abs/2612.23319](https://arxiv.org/abs/2612.23319)

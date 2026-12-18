@@ -1,11 +1,12 @@
 ---
-title: "Structural Composite Feature Triangulation for Visual Object Search"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.23062
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23062
 next_step: skim
+priority: medium
+slack_ts: '1797569739.138639'
+source: cs.CV - Computer Vision
+status: unread
+title: Structural Composite Feature Triangulation for Visual Object Search
 ---
 # Structural Composite Feature Triangulation for Visual Object Search
 > 原文: [https://arxiv.org/abs/2612.23062](https://arxiv.org/abs/2612.23062)

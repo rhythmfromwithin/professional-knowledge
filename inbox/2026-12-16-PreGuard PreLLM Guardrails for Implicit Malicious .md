@@ -1,11 +1,12 @@
 ---
-title: "PreGuard: Pre-LLM Guardrails for Implicit Malicious Detection"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.23078
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23078
 next_step: skim
+priority: low
+slack_ts: '1797569738.138399'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'PreGuard: Pre-LLM Guardrails for Implicit Malicious Detection'
 ---
 # PreGuard: Pre-LLM Guardrails for Implicit Malicious Detection
 > 原文: [https://arxiv.org/abs/2612.23078](https://arxiv.org/abs/2612.23078)

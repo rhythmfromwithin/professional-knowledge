@@ -1,11 +1,12 @@
 ---
-title: "The brain learns building topology before it knows the building"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.23308
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23308
 next_step: skim
+priority: low
+slack_ts: '1797569739.510689'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: The brain learns building topology before it knows the building
 ---
 # The brain learns building topology before it knows the building
 > 原文: [https://arxiv.org/abs/2612.23308](https://arxiv.org/abs/2612.23308)

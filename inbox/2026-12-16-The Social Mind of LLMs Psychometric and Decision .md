@@ -1,11 +1,13 @@
 ---
-title: "The Social Mind of LLMs: Psychometric and Decision Bias Profiling of Large Language Models"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.23021
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23021
 next_step: skim
+priority: medium
+slack_ts: '1797569739.424519'
+source: cs.CY - Computers and Society
+status: unread
+title: 'The Social Mind of LLMs: Psychometric and Decision Bias Profiling of Large
+  Language Models'
 ---
 # The Social Mind of LLMs: Psychometric and Decision Bias Profiling of Large Language Models
 > 原文: [https://arxiv.org/abs/2612.23021](https://arxiv.org/abs/2612.23021)

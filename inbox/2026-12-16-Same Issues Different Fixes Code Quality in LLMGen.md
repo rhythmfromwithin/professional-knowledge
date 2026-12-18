@@ -1,11 +1,13 @@
 ---
-title: "Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.23351
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23351
 next_step: skim
+priority: low
+slack_ts: '1797569738.517529'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written
+  Patches'
 ---
 # Same Issues, Different Fixes: Code Quality in LLM-Generated and Human-Written Patches
 > 原文: [https://arxiv.org/abs/2612.23351](https://arxiv.org/abs/2612.23351)

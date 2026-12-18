@@ -1,11 +1,13 @@
 ---
-title: "Understand Once, Retrieve Many Times: SAADI for Single-Pass Retrieval of Distributed Evidence in Long Documents"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.23014
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23014
 next_step: skim
+priority: low
+slack_ts: '1797569739.687029'
+source: cs.DB - Databases
+status: unread
+title: 'Understand Once, Retrieve Many Times: SAADI for Single-Pass Retrieval of Distributed
+  Evidence in Long Documents'
 ---
 # Understand Once, Retrieve Many Times: SAADI for Single-Pass Retrieval of Distributed Evidence in Long Documents
 > 原文: [https://arxiv.org/abs/2612.23014](https://arxiv.org/abs/2612.23014)

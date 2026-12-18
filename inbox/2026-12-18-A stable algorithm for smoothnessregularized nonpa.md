@@ -1,0 +1,14 @@
+---
+title: "A stable algorithm for smoothness-regularized non-parametric regression"
+source: "stat.ML - Machine Learning (Statistics)"
+link: https://arxiv.org/abs/2612.25804
+priority: medium
+status: unread
+interest: medium
+next_step: skim
+---
+# A stable algorithm for smoothness-regularized non-parametric regression
+> 原文: [https://arxiv.org/abs/2612.25804](https://arxiv.org/abs/2612.25804)
+
+arXiv:2612.25804v1 Announce Type: new
+Abstract: Smoothing splines are a natural and convenient method for nonparametric regression. Using the representer theorem, the infinite-dimensional optimization problem that penalizes smoothness with respect to integrated squared derivatives, can be reduced to a finite-dimensional problem. Furthermore, the solution is then computable in closed form by solving a linear system. Previous work has suggested using a Kalman-filter-type algorithm as an alternative to the direct solution of the linear system. In this work, we modernize this approach in a few directions. First, we broaden the class of problems that can be solved in this way, encompassing additional data structures beyond simple paths, alternative loss functions beyond squared error, and sparsity-inducing penalties rather than only squared $L^2$. Second, we demonstrate that the standard linear system solvers can be highly unstable on these problems, and that our Kalman filter implementation is much more stable, while still competitive in terms of speed. Finally, we provide a modern implementation of this algorithm, wrapping core C++ code in user-friendly R functions. We demonstrate the effectiveness of our approach through synthetic and real-world datasets.

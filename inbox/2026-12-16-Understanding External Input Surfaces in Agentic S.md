@@ -1,11 +1,13 @@
 ---
-title: "Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.23098
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23098
 next_step: skim
+priority: low
+slack_ts: '1797569739.793799'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study
+  of OpenClaw'
 ---
 # Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw
 > 原文: [https://arxiv.org/abs/2612.23098](https://arxiv.org/abs/2612.23098)

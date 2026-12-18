@@ -1,11 +1,13 @@
 ---
-title: "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.23039
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23039
 next_step: skim
+priority: high
+slack_ts: '1797569737.500979'
+source: cs.LG - Machine Learning
+status: unread
+title: 'MPMMine Leaderboard: a platform for systematic evaluation of Mathematical
+  Programming model mining algorithms'
 ---
 # MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms
 > 原文: [https://arxiv.org/abs/2612.23039](https://arxiv.org/abs/2612.23039)

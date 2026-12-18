@@ -1,11 +1,13 @@
 ---
-title: "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.23090
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23090
 next_step: skim
+priority: high
+slack_ts: '1797569737.772819'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement
+  Learning'
 ---
 # PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning
 > 原文: [https://arxiv.org/abs/2612.23090](https://arxiv.org/abs/2612.23090)
