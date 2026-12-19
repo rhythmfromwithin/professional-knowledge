@@ -1,11 +1,13 @@
 ---
-title: "Benchmarking database-grounded language-model agents for atomistic structure identification"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.25234
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25234
 next_step: skim
+priority: low
+slack_ts: '1797655699.091249'
+source: cs.DB - Databases
+status: unread
+title: Benchmarking database-grounded language-model agents for atomistic structure
+  identification
 ---
 # Benchmarking database-grounded language-model agents for atomistic structure identification
 > 原文: [https://arxiv.org/abs/2612.25234](https://arxiv.org/abs/2612.25234)

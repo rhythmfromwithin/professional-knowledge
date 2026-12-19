@@ -1,11 +1,12 @@
 ---
-title: "AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.25206
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25206
 next_step: skim
+priority: medium
+slack_ts: '1797655698.508809'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?'
 ---
 # AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?
 > 原文: [https://arxiv.org/abs/2612.25206](https://arxiv.org/abs/2612.25206)

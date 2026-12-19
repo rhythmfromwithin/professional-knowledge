@@ -1,11 +1,13 @@
 ---
-title: "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.26359
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.26359
 next_step: skim
+priority: low
+slack_ts: '1797655699.230969'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based
+  Symbolic Regression'
 ---
 # Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression
 > 原文: [https://arxiv.org/abs/2612.26359](https://arxiv.org/abs/2612.26359)

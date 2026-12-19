@@ -1,11 +1,12 @@
 ---
-title: "Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.25262
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25262
 next_step: skim
+priority: low
+slack_ts: '1797655700.779859'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting'
 ---
 # Decodable Is Not Clusterable: Lessons from Self-Supervised Spike Sorting
 > 原文: [https://arxiv.org/abs/2612.25262](https://arxiv.org/abs/2612.25262)

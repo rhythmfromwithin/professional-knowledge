@@ -1,11 +1,13 @@
 ---
-title: "Are We Really Outperforming Analytical Control with Reinforcement Learning? A Simple Nonlinear Holding Law for Single-Line Bus Bunching"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.25156
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25156
 next_step: skim
+priority: low
+slack_ts: '1797655698.371179'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Are We Really Outperforming Analytical Control with Reinforcement Learning?
+  A Simple Nonlinear Holding Law for Single-Line Bus Bunching
 ---
 # Are We Really Outperforming Analytical Control with Reinforcement Learning? A Simple Nonlinear Holding Law for Single-Line Bus Bunching
 > 原文: [https://arxiv.org/abs/2612.25156](https://arxiv.org/abs/2612.25156)

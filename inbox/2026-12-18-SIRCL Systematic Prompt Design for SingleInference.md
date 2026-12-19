@@ -1,11 +1,13 @@
 ---
-title: "SIRCL: Systematic Prompt Design for Single-Inference Root Cause Localization in Microservices"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.25183
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25183
 next_step: skim
+priority: medium
+slack_ts: '1797655704.794029'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'SIRCL: Systematic Prompt Design for Single-Inference Root Cause Localization
+  in Microservices'
 ---
 # SIRCL: Systematic Prompt Design for Single-Inference Root Cause Localization in Microservices
 > 原文: [https://arxiv.org/abs/2612.25183](https://arxiv.org/abs/2612.25183)

@@ -1,0 +1,14 @@
+---
+title: "LeShell: Planning on the Gaussian Shell of LeWorldModel"
+source: "cs.LG - Machine Learning"
+link: https://arxiv.org/abs/2612.27309
+priority: high
+status: unread
+interest: medium
+next_step: skim
+---
+# LeShell: Planning on the Gaussian Shell of LeWorldModel
+> 原文: [https://arxiv.org/abs/2612.27309](https://arxiv.org/abs/2612.27309)
+
+arXiv:2612.27309v1 Announce Type: new
+Abstract: LeWorldModel (LeWM) uses SIGReg to regularize visual embeddings toward a standard isotropic Gaussian, stabilizing latent dynamics. In high dimensions, embeddings concentrate on a thin Gaussian shell of radius $\sqrt{d\_z}$. Distant states are nearly orthogonal, so ambient $\ell\_2$ distances plateau near $\sqrt{2d\_z}$ and static angular distances saturate. We find that temporal progress remains recoverable from frozen embeddings even on this plateau. Building on this finding, we introduce LeShell, an offline latent planner for frozen single-step LeWM that requires no world-model retraining, rewards, or online interaction. LeShell leverages the goal-directed information retained in frozen embeddings to learn both action proposals and progress estimates from the same offline trajectories. Action-Proposal Beam Search uses a goal-conditioned Gaussian mixture $\pi\_\theta$ to expand candidate trajectories in groups under a fixed budget. Progress-Aware Guidance uses a remaining-step estimator $V\_\phi$ for far-field pruning and ambient $\ell\_2$ distance for terminal alignment. Across all four LeWM benchmarks, LeShell improves mean closed-loop success over LeWM + CEM by 14.6-38.3 percentage points and achieves a $49.3\times$ planning speedup (7.0 ms). As goal offsets increase, LeShell maintains high success rates and widens its lead over recent learned planners.

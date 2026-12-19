@@ -1,11 +1,12 @@
 ---
-title: "Attention-based Routing for Interpretable Multimodal Brain Encoding"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.25194
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25194
 next_step: skim
+priority: low
+slack_ts: '1797655698.672619'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Attention-based Routing for Interpretable Multimodal Brain Encoding
 ---
 # Attention-based Routing for Interpretable Multimodal Brain Encoding
 > 原文: [https://arxiv.org/abs/2612.25194](https://arxiv.org/abs/2612.25194)

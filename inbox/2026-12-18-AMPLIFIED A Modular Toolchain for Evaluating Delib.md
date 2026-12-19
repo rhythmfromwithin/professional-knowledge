@@ -1,11 +1,13 @@
 ---
-title: "AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.25167
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25167
 next_step: skim
+priority: medium
+slack_ts: '1797655696.824609'
+source: cs.RO - Robotics
+status: unread
+title: 'AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable
+  Execution in Robotics'
 ---
 # AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics
 > 原文: [https://arxiv.org/abs/2612.25167](https://arxiv.org/abs/2612.25167)

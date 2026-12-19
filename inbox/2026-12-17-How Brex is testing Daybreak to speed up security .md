@@ -1,11 +1,12 @@
 ---
-title: "How Brex is testing Daybreak to speed up security reviews"
-source: "OpenAI Blog"
-link: https://openai.com/business/customer-stories/brex-daybreak-security-reviews
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/business/customer-stories/brex-daybreak-security-reviews
 next_step: skim
+priority: high
+slack_ts: '1797655692.654989'
+source: OpenAI Blog
+status: unread
+title: How Brex is testing Daybreak to speed up security reviews
 ---
 # How Brex is testing Daybreak to speed up security reviews
 > 原文: [https://openai.com/business/customer-stories/brex-daybreak-security-reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)

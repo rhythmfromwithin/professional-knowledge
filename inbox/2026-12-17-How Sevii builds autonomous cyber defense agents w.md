@@ -1,11 +1,12 @@
 ---
-title: "How Sevii builds autonomous cyber defense agents with Amazon Bedrock"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/
 next_step: skim
+priority: high
+slack_ts: '1797655693.104619'
+source: AWS Blog
+status: unread
+title: How Sevii builds autonomous cyber defense agents with Amazon Bedrock
 ---
 # How Sevii builds autonomous cyber defense agents with Amazon Bedrock
 > 原文: [https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/](https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/)

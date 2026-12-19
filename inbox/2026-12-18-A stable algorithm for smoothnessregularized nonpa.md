@@ -1,11 +1,12 @@
 ---
-title: "A stable algorithm for smoothness-regularized non-parametric regression"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.25804
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25804
 next_step: skim
+priority: medium
+slack_ts: '1797655696.658189'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: A stable algorithm for smoothness-regularized non-parametric regression
 ---
 # A stable algorithm for smoothness-regularized non-parametric regression
 > 原文: [https://arxiv.org/abs/2612.25804](https://arxiv.org/abs/2612.25804)

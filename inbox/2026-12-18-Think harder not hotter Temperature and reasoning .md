@@ -1,11 +1,13 @@
 ---
-title: "Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.25263
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25263
 next_step: skim
+priority: low
+slack_ts: '1797655705.784769'
+source: cs.SE - Software Engineering
+status: unread
+title: Think harder, not hotter? Temperature and reasoning effort in LLM unit test
+  generation
 ---
 # Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation
 > 原文: [https://arxiv.org/abs/2612.25263](https://arxiv.org/abs/2612.25263)

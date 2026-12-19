@@ -1,11 +1,13 @@
 ---
-title: "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.23275
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.23275
 next_step: skim
+priority: high
+slack_ts: '1797655689.684179'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification
+  for Accessible Psychosocial Counselling'
 ---
 # Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling
 > 原文: [https://arxiv.org/abs/2612.23275](https://arxiv.org/abs/2612.23275)

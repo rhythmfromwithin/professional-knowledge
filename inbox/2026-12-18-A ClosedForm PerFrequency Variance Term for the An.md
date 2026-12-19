@@ -1,11 +1,13 @@
 ---
-title: "A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.25401
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25401
 next_step: skim
+priority: high
+slack_ts: '1797655695.985439'
+source: cs.LG - Machine Learning
+status: unread
+title: A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring
+  Diffusion
 ---
 # A Closed-Form Per-Frequency Variance Term for the Ancestral Sampler of Blurring Diffusion
 > 原文: [https://arxiv.org/abs/2612.25401](https://arxiv.org/abs/2612.25401)

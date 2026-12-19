@@ -1,11 +1,13 @@
 ---
-title: "AlignDiag: Stage-Aware Multi-Source Diagnosis for Cross-Hardware Training Migration"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.25179
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25179
 next_step: skim
+priority: medium
+slack_ts: '1797655697.630719'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'AlignDiag: Stage-Aware Multi-Source Diagnosis for Cross-Hardware Training
+  Migration'
 ---
 # AlignDiag: Stage-Aware Multi-Source Diagnosis for Cross-Hardware Training Migration
 > 原文: [https://arxiv.org/abs/2612.25179](https://arxiv.org/abs/2612.25179)

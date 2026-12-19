@@ -1,11 +1,12 @@
 ---
-title: "AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.25372
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25372
 next_step: skim
+priority: medium
+slack_ts: '1797655698.954009'
+source: cs.CV - Computer Vision
+status: unread
+title: 'AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting'
 ---
 # AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting
 > 原文: [https://arxiv.org/abs/2612.25372](https://arxiv.org/abs/2612.25372)

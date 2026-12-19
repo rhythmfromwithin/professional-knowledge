@@ -1,11 +1,12 @@
 ---
-title: "Build agentic customer research workflows with AWS Quick and Listen Labs"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/
 next_step: skim
+priority: high
+slack_ts: '1797655691.257359'
+source: AWS Blog
+status: unread
+title: Build agentic customer research workflows with AWS Quick and Listen Labs
 ---
 # Build agentic customer research workflows with AWS Quick and Listen Labs
 > 原文: [https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/)

@@ -1,0 +1,14 @@
+---
+title: "Offline Abstract World Model for Autonomous Racing from LiDAR"
+source: "cs.RO - Robotics"
+link: https://arxiv.org/abs/2612.27239
+priority: medium
+status: unread
+interest: medium
+next_step: skim
+---
+# Offline Abstract World Model for Autonomous Racing from LiDAR
+> 原文: [https://arxiv.org/abs/2612.27239](https://arxiv.org/abs/2612.27239)
+
+arXiv:2612.27239v1 Announce Type: new
+Abstract: Autonomous racing remains challenging due to the difficulty of generalizing learned driving policies to unseen tracks. Conventional approaches often rely on explicit state estimation, which can introduce computational overhead and sensitivity to estimation errors. Although deep reinforcement learning (RL) has shown promising results in autonomous racing, particularly in F1TENTH, online training requires extensive environment interactions and can lead to collisions and vehicle damage. Offline learning offers an alternative by reducing the need for online experimentation. Recent advances in world models have demonstrated their potential for model-based planning and control in robotics. Inspired by recent developments in offline world modeling, this work investigates the application of Online Planning with Offline Skill Models (OPOSM) to autonomous racing. The OPOSM framework is adapted to F1TENTH by modifying its planning procedure and relying exclusively on LiDAR observations, without requiring explicit state estimates. During inference, the learned world model is used to evaluate candidate skill sequences, while the Cross-Entropy Method (CEM) iteratively optimizes them to maximize the predicted driving reward, enabling planning without further online training. Experimental results show that the proposed approach achieves an 82% lap-completion rate on unseen tracks, compared with 67% for the offline baseline IQL and 42% for the online baseline PPO-LSTM.

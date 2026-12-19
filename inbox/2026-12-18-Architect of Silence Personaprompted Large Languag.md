@@ -1,11 +1,13 @@
 ---
-title: "Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.25166
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25166
 next_step: skim
+priority: medium
+slack_ts: '1797655698.232859'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Architect of Silence: Persona-prompted Large Language Models Make Minority
+  Population and Social Suffering Invisible'
 ---
 # Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible
 > 原文: [https://arxiv.org/abs/2612.25166](https://arxiv.org/abs/2612.25166)
