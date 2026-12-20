@@ -1,11 +1,12 @@
 ---
-title: "Optimal Optimization of Optimal Joins"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.27524
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27524
 next_step: skim
+priority: low
+slack_ts: '1797741481.674589'
+source: cs.DB - Databases
+status: unread
+title: Optimal Optimization of Optimal Joins
 ---
 # Optimal Optimization of Optimal Joins
 > 原文: [https://arxiv.org/abs/2612.27524](https://arxiv.org/abs/2612.27524)

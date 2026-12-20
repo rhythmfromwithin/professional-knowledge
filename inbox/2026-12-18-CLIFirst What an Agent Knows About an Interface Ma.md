@@ -1,11 +1,12 @@
 ---
-title: "CLI-First: What an Agent Knows About an Interface Matters More Than Its Protocol"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.25155
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25155
 next_step: skim
+priority: low
+slack_ts: '1797741469.130069'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'CLI-First: What an Agent Knows About an Interface Matters More Than Its Protocol'
 ---
 # CLI-First: What an Agent Knows About an Interface Matters More Than Its Protocol
 > 原文: [https://arxiv.org/abs/2612.25155](https://arxiv.org/abs/2612.25155)

@@ -1,11 +1,12 @@
 ---
-title: "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.25152
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25152
 next_step: skim
+priority: high
+slack_ts: '1797741472.845179'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning'
 ---
 # RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning
 > 原文: [https://arxiv.org/abs/2612.25152](https://arxiv.org/abs/2612.25152)

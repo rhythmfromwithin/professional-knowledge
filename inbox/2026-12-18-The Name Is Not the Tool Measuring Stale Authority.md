@@ -1,11 +1,12 @@
 ---
-title: "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.25397
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25397
 next_step: skim
+priority: low
+slack_ts: '1797741474.418819'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol'
 ---
 # The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol
 > 原文: [https://arxiv.org/abs/2612.25397](https://arxiv.org/abs/2612.25397)

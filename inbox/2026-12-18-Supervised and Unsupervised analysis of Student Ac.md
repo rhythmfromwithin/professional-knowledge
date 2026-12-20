@@ -1,11 +1,13 @@
 ---
-title: "Supervised and Unsupervised analysis of Student Academic Performance from Moodle Activity Logs"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.25161
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25161
 next_step: skim
+priority: medium
+slack_ts: '1797741473.918829'
+source: cs.CY - Computers and Society
+status: unread
+title: Supervised and Unsupervised analysis of Student Academic Performance from Moodle
+  Activity Logs
 ---
 # Supervised and Unsupervised analysis of Student Academic Performance from Moodle Activity Logs
 > 原文: [https://arxiv.org/abs/2612.25161](https://arxiv.org/abs/2612.25161)

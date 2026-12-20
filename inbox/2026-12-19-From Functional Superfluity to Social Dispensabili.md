@@ -1,11 +1,13 @@
 ---
-title: "From Functional Superfluity to Social Dispensability: On the Bounded Authority of Technical Success"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.27270
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27270
 next_step: skim
+priority: medium
+slack_ts: '1797741478.643459'
+source: cs.CY - Computers and Society
+status: unread
+title: 'From Functional Superfluity to Social Dispensability: On the Bounded Authority
+  of Technical Success'
 ---
 # From Functional Superfluity to Social Dispensability: On the Bounded Authority of Technical Success
 > 原文: [https://arxiv.org/abs/2612.27270](https://arxiv.org/abs/2612.27270)

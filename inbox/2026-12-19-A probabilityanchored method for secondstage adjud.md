@@ -1,11 +1,13 @@
 ---
-title: "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.27260
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27260
 next_step: skim
+priority: high
+slack_ts: '1797741475.769499'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'A probability-anchored method for second-stage adjudication of suspected duplicate
+  reports in pharmacovigilance: algorithm development and validation'
 ---
 # A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation
 > 原文: [https://arxiv.org/abs/2612.27260](https://arxiv.org/abs/2612.27260)

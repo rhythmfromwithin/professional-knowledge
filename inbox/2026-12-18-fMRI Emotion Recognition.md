@@ -1,11 +1,12 @@
 ---
-title: "fMRI Emotion Recognition"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.25214
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25214
 next_step: skim
+priority: low
+slack_ts: '1797741475.380559'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: fMRI Emotion Recognition
 ---
 # fMRI Emotion Recognition
 > 原文: [https://arxiv.org/abs/2612.25214](https://arxiv.org/abs/2612.25214)

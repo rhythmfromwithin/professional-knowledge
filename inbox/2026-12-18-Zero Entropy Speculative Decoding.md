@@ -1,11 +1,12 @@
 ---
-title: "Zero Entropy Speculative Decoding"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.25280
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25280
 next_step: skim
+priority: high
+slack_ts: '1797741475.249699'
+source: cs.LG - Machine Learning
+status: unread
+title: Zero Entropy Speculative Decoding
 ---
 # Zero Entropy Speculative Decoding
 > 原文: [https://arxiv.org/abs/2612.25280](https://arxiv.org/abs/2612.25280)

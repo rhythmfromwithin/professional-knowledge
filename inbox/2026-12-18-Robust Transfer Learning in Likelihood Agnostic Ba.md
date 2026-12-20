@@ -1,11 +1,12 @@
 ---
-title: "Robust Transfer Learning in Likelihood Agnostic Bayesian Regression Models"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.25706
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25706
 next_step: skim
+priority: medium
+slack_ts: '1797741473.350569'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Robust Transfer Learning in Likelihood Agnostic Bayesian Regression Models
 ---
 # Robust Transfer Learning in Likelihood Agnostic Bayesian Regression Models
 > 原文: [https://arxiv.org/abs/2612.25706](https://arxiv.org/abs/2612.25706)

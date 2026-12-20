@@ -1,11 +1,12 @@
 ---
-title: "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.25438
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25438
 next_step: skim
+priority: high
+slack_ts: '1797741474.165739'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers
 ---
 # Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers
 > 原文: [https://arxiv.org/abs/2612.25438](https://arxiv.org/abs/2612.25438)

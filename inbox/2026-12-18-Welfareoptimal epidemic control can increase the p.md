@@ -1,11 +1,12 @@
 ---
-title: "Welfare-optimal epidemic control can increase the private burden of distancing"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.25181
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25181
 next_step: skim
+priority: low
+slack_ts: '1797741474.936379'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Welfare-optimal epidemic control can increase the private burden of distancing
 ---
 # Welfare-optimal epidemic control can increase the private burden of distancing
 > 原文: [https://arxiv.org/abs/2612.25181](https://arxiv.org/abs/2612.25181)

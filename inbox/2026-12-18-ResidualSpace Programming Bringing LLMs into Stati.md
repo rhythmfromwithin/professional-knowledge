@@ -1,11 +1,12 @@
 ---
-title: "Residual-Space Programming: Bringing LLMs into Statistical Model Revision"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.25608
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25608
 next_step: skim
+priority: medium
+slack_ts: '1797741473.224229'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'Residual-Space Programming: Bringing LLMs into Statistical Model Revision'
 ---
 # Residual-Space Programming: Bringing LLMs into Statistical Model Revision
 > 原文: [https://arxiv.org/abs/2612.25608](https://arxiv.org/abs/2612.25608)

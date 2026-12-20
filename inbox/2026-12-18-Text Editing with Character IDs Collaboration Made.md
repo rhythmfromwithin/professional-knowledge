@@ -1,11 +1,12 @@
 ---
-title: "Text Editing with Character IDs: Collaboration Made Simple"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.25200
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25200
 next_step: skim
+priority: low
+slack_ts: '1797741474.293519'
+source: cs.DB - Databases
+status: unread
+title: 'Text Editing with Character IDs: Collaboration Made Simple'
 ---
 # Text Editing with Character IDs: Collaboration Made Simple
 > 原文: [https://arxiv.org/abs/2612.25200](https://arxiv.org/abs/2612.25200)

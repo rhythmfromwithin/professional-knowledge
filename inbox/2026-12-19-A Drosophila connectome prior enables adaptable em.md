@@ -1,11 +1,12 @@
 ---
-title: "A Drosophila connectome prior enables adaptable embodied control"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.27285
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27285
 next_step: skim
+priority: low
+slack_ts: '1797741475.516269'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: A Drosophila connectome prior enables adaptable embodied control
 ---
 # A Drosophila connectome prior enables adaptable embodied control
 > 原文: [https://arxiv.org/abs/2612.27285](https://arxiv.org/abs/2612.27285)

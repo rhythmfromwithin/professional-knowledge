@@ -1,11 +1,13 @@
 ---
-title: "Waking a Harness-Invoked Agent: A Blocking Receive in a Child Process and the Token Cost of Polling Instead"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.25264
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25264
 next_step: skim
+priority: low
+slack_ts: '1797741474.808129'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Waking a Harness-Invoked Agent: A Blocking Receive in a Child Process and
+  the Token Cost of Polling Instead'
 ---
 # Waking a Harness-Invoked Agent: A Blocking Receive in a Child Process and the Token Cost of Polling Instead
 > 原文: [https://arxiv.org/abs/2612.25264](https://arxiv.org/abs/2612.25264)

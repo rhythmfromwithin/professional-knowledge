@@ -1,11 +1,13 @@
 ---
-title: "Complementary Internal Responses for Input-Level Backdoor Detection in Text-to-Image Diffusion Models"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.25377
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25377
 next_step: skim
+priority: low
+slack_ts: '1797741469.524879'
+source: cs.CR - Cryptography and Security
+status: unread
+title: Complementary Internal Responses for Input-Level Backdoor Detection in Text-to-Image
+  Diffusion Models
 ---
 # Complementary Internal Responses for Input-Level Backdoor Detection in Text-to-Image Diffusion Models
 > 原文: [https://arxiv.org/abs/2612.25377](https://arxiv.org/abs/2612.25377)

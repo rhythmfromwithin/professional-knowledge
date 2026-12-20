@@ -1,11 +1,12 @@
 ---
-title: "Legate: Trust-Boundary Conformance Testing for AI-Integrated Software"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.25269
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25269
 next_step: skim
+priority: low
+slack_ts: '1797741471.953889'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Legate: Trust-Boundary Conformance Testing for AI-Integrated Software'
 ---
 # Legate: Trust-Boundary Conformance Testing for AI-Integrated Software
 > 原文: [https://arxiv.org/abs/2612.25269](https://arxiv.org/abs/2612.25269)

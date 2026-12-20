@@ -1,11 +1,12 @@
 ---
-title: "PerfectTed is making AI everyone’s advantage"
-source: "OpenAI Blog"
-link: https://openai.com/business/customer-stories/perfectted
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/business/customer-stories/perfectted
 next_step: skim
+priority: high
+slack_ts: '1797741472.592189'
+source: OpenAI Blog
+status: unread
+title: PerfectTed is making AI everyone’s advantage
 ---
 # PerfectTed is making AI everyone’s advantage
 > 原文: [https://openai.com/business/customer-stories/perfectted](https://openai.com/business/customer-stories/perfectted)

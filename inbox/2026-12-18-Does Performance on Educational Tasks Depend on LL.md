@@ -1,11 +1,12 @@
 ---
-title: "Does Performance on Educational Tasks Depend on LLMs' Math Ability?"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.25177
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25177
 next_step: skim
+priority: high
+slack_ts: '1797741470.047699'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: Does Performance on Educational Tasks Depend on LLMs' Math Ability?
 ---
 # Does Performance on Educational Tasks Depend on LLMs' Math Ability?
 > 原文: [https://arxiv.org/abs/2612.25177](https://arxiv.org/abs/2612.25177)

@@ -1,11 +1,13 @@
 ---
-title: "Closed-Loop Observability and Reasoning for Layout Optimization in Enterprise Web Journeys"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.25175
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25175
 next_step: skim
+priority: low
+slack_ts: '1797741469.397719'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: Closed-Loop Observability and Reasoning for Layout Optimization in Enterprise
+  Web Journeys
 ---
 # Closed-Loop Observability and Reasoning for Layout Optimization in Enterprise Web Journeys
 > 原文: [https://arxiv.org/abs/2612.25175](https://arxiv.org/abs/2612.25175)

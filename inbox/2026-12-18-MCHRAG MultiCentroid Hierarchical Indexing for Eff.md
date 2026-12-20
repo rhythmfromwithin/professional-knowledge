@@ -1,11 +1,12 @@
 ---
-title: "MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.25238
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25238
 next_step: skim
+priority: low
+slack_ts: '1797741472.213529'
+source: cs.DB - Databases
+status: unread
+title: 'MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG'
 ---
 # MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG
 > 原文: [https://arxiv.org/abs/2612.25238](https://arxiv.org/abs/2612.25238)

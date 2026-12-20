@@ -1,11 +1,12 @@
 ---
-title: "Neural Posterior Inference by Bayesian-Informed Losses"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.25367
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25367
 next_step: skim
+priority: high
+slack_ts: '1797741472.340519'
+source: cs.LG - Machine Learning
+status: unread
+title: Neural Posterior Inference by Bayesian-Informed Losses
 ---
 # Neural Posterior Inference by Bayesian-Informed Losses
 > 原文: [https://arxiv.org/abs/2612.25367](https://arxiv.org/abs/2612.25367)

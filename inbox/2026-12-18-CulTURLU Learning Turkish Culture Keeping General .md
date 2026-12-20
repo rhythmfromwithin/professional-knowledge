@@ -1,11 +1,12 @@
 ---
-title: "CulTURLU: Learning Turkish Culture, Keeping General Skills"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.25428
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25428
 next_step: skim
+priority: high
+slack_ts: '1797741469.787339'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'CulTURLU: Learning Turkish Culture, Keeping General Skills'
 ---
 # CulTURLU: Learning Turkish Culture, Keeping General Skills
 > 原文: [https://arxiv.org/abs/2612.25428](https://arxiv.org/abs/2612.25428)

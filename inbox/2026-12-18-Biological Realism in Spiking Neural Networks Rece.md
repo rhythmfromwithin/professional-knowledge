@@ -1,11 +1,13 @@
 ---
-title: "Biological Realism in Spiking Neural Networks: Receptive Fields, Reward-Modulated Plasticity, and Prediction Reliability"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.25274
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25274
 next_step: skim
+priority: low
+slack_ts: '1797741468.607129'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'Biological Realism in Spiking Neural Networks: Receptive Fields, Reward-Modulated
+  Plasticity, and Prediction Reliability'
 ---
 # Biological Realism in Spiking Neural Networks: Receptive Fields, Reward-Modulated Plasticity, and Prediction Reliability
 > 原文: [https://arxiv.org/abs/2612.25274](https://arxiv.org/abs/2612.25274)

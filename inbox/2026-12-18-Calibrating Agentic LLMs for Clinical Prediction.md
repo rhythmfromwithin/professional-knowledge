@@ -1,11 +1,12 @@
 ---
-title: "Calibrating Agentic LLMs for Clinical Prediction"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.25160
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25160
 next_step: skim
+priority: high
+slack_ts: '1797741469.256059'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: Calibrating Agentic LLMs for Clinical Prediction
 ---
 # Calibrating Agentic LLMs for Clinical Prediction
 > 原文: [https://arxiv.org/abs/2612.25160](https://arxiv.org/abs/2612.25160)

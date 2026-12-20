@@ -1,11 +1,12 @@
 ---
-title: "TMSWarp: An Accelerated Implementation for Brain Stimulation Analysis"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.25205
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25205
 next_step: skim
+priority: low
+slack_ts: '1797741474.044149'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'TMSWarp: An Accelerated Implementation for Brain Stimulation Analysis'
 ---
 # TMSWarp: An Accelerated Implementation for Brain Stimulation Analysis
 > 原文: [https://arxiv.org/abs/2612.25205](https://arxiv.org/abs/2612.25205)

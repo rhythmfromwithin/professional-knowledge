@@ -1,11 +1,13 @@
 ---
-title: "Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.25164
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.25164
 next_step: skim
+priority: medium
+slack_ts: '1797741474.545219'
+source: cs.RO - Robotics
+status: unread
+title: Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum
+  World Action Modeling Framework
 ---
 # Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework
 > 原文: [https://arxiv.org/abs/2612.25164](https://arxiv.org/abs/2612.25164)

@@ -1,11 +1,13 @@
 ---
-title: "Policy-Tree Descendant Algorithm for Solving Consumption-Saving Problems with a Safety Net"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.26923
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.26923
 next_step: skim
+priority: low
+slack_ts: '1797741472.715099'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Policy-Tree Descendant Algorithm for Solving Consumption-Saving Problems with
+  a Safety Net
 ---
 # Policy-Tree Descendant Algorithm for Solving Consumption-Saving Problems with a Safety Net
 > 原文: [https://arxiv.org/abs/2612.26923](https://arxiv.org/abs/2612.26923)
