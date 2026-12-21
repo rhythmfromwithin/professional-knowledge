@@ -1,11 +1,13 @@
 ---
-title: "Assessing and Tracing PFAS Contamination in Water and Agricultural Resources: the SAWGraph"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.27278
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27278
 next_step: skim
+priority: medium
+slack_ts: '1797829395.469869'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Assessing and Tracing PFAS Contamination in Water and Agricultural Resources:
+  the SAWGraph'
 ---
 # Assessing and Tracing PFAS Contamination in Water and Agricultural Resources: the SAWGraph
 > 原文: [https://arxiv.org/abs/2612.27278](https://arxiv.org/abs/2612.27278)

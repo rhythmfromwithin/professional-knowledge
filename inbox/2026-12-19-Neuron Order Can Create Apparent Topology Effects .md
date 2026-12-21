@@ -1,11 +1,13 @@
 ---
-title: "Neuron Order Can Create Apparent Topology Effects in Lempel-Ziv Perturbational Complexity"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.27438
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27438
 next_step: skim
+priority: low
+slack_ts: '1797829400.662689'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Neuron Order Can Create Apparent Topology Effects in Lempel-Ziv Perturbational
+  Complexity
 ---
 # Neuron Order Can Create Apparent Topology Effects in Lempel-Ziv Perturbational Complexity
 > 原文: [https://arxiv.org/abs/2612.27438](https://arxiv.org/abs/2612.27438)

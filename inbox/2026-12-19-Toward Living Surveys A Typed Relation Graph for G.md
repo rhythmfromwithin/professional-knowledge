@@ -1,11 +1,13 @@
 ---
-title: "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.27329
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27329
 next_step: skim
+priority: high
+slack_ts: '1797829403.205189'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'Toward Living Surveys: A Typed Relation Graph for Generating and Updating
+  Literature Reviews'
 ---
 # Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews
 > 原文: [https://arxiv.org/abs/2612.27329](https://arxiv.org/abs/2612.27329)

@@ -1,11 +1,12 @@
 ---
-title: "Reliable Activation Steering under Sampling"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.27282
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27282
 next_step: skim
+priority: high
+slack_ts: '1797829402.175309'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: Reliable Activation Steering under Sampling
 ---
 # Reliable Activation Steering under Sampling
 > 原文: [https://arxiv.org/abs/2612.27282](https://arxiv.org/abs/2612.27282)

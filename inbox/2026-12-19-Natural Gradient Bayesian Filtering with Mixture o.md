@@ -1,11 +1,12 @@
 ---
-title: "Natural Gradient Bayesian Filtering with Mixture of Gaussian Representation"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.27791
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27791
 next_step: skim
+priority: medium
+slack_ts: '1797829400.532229'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Natural Gradient Bayesian Filtering with Mixture of Gaussian Representation
 ---
 # Natural Gradient Bayesian Filtering with Mixture of Gaussian Representation
 > 原文: [https://arxiv.org/abs/2612.27791](https://arxiv.org/abs/2612.27791)

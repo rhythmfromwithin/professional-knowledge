@@ -1,11 +1,13 @@
 ---
-title: "Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.27307
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27307
 next_step: skim
+priority: high
+slack_ts: '1797829397.963469'
+source: cs.LG - Machine Learning
+status: unread
+title: Gated multi-view prototype learning with an implicit graph representation for
+  seizure onset zone localization
 ---
 # Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization
 > 原文: [https://arxiv.org/abs/2612.27307](https://arxiv.org/abs/2612.27307)

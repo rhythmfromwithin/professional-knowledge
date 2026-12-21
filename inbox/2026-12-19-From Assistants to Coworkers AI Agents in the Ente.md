@@ -1,11 +1,12 @@
 ---
-title: "From Assistants to Coworkers: AI Agents in the Enterprise"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.27320
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27320
 next_step: skim
+priority: high
+slack_ts: '1797829397.432389'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'From Assistants to Coworkers: AI Agents in the Enterprise'
 ---
 # From Assistants to Coworkers: AI Agents in the Enterprise
 > 原文: [https://arxiv.org/abs/2612.27320](https://arxiv.org/abs/2612.27320)

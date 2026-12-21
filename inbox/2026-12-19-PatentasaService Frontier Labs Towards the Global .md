@@ -1,11 +1,14 @@
 ---
-title: "Patent-as-a-Service: Frontier Labs Towards the Global Economy. When Does an Intellectual-Property Line Add to Tokens? A Conditional Analysis of Frontier AI Business Models"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.28442
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.28442
 next_step: skim
+priority: low
+slack_ts: '1797829401.609049'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'Patent-as-a-Service: Frontier Labs Towards the Global Economy. When Does an
+  Intellectual-Property Line Add to Tokens? A Conditional Analysis of Frontier AI
+  Business Models'
 ---
 # Patent-as-a-Service: Frontier Labs Towards the Global Economy. When Does an Intellectual-Property Line Add to Tokens? A Conditional Analysis of Frontier AI Business Models
 > 原文: [https://arxiv.org/abs/2612.28442](https://arxiv.org/abs/2612.28442)

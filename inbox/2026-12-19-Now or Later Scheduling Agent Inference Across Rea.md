@@ -1,11 +1,13 @@
 ---
-title: "Now or Later: Scheduling Agent Inference Across Real-Time and Batch to Meet SLOs at Lower Cost"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.27277
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27277
 next_step: skim
+priority: medium
+slack_ts: '1797829400.798469'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'Now or Later: Scheduling Agent Inference Across Real-Time and Batch to Meet
+  SLOs at Lower Cost'
 ---
 # Now or Later: Scheduling Agent Inference Across Real-Time and Batch to Meet SLOs at Lower Cost
 > 原文: [https://arxiv.org/abs/2612.27277](https://arxiv.org/abs/2612.27277)

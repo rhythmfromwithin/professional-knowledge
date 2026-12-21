@@ -1,11 +1,13 @@
 ---
-title: "SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.27330
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27330
 next_step: skim
+priority: medium
+slack_ts: '1797829402.584019'
+source: cs.CV - Computer Vision
+status: unread
+title: 'SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM
+  Agents'
 ---
 # SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents
 > 原文: [https://arxiv.org/abs/2612.27330](https://arxiv.org/abs/2612.27330)

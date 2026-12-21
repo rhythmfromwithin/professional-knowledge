@@ -1,11 +1,12 @@
 ---
-title: "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.27273
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27273
 next_step: skim
+priority: high
+slack_ts: '1797829396.485079'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG'
 ---
 # CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG
 > 原文: [https://arxiv.org/abs/2612.27273](https://arxiv.org/abs/2612.27273)

@@ -1,11 +1,12 @@
 ---
-title: "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.27322
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27322
 next_step: skim
+priority: high
+slack_ts: '1797829400.268929'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages'
 ---
 # MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages
 > 原文: [https://arxiv.org/abs/2612.27322](https://arxiv.org/abs/2612.27322)

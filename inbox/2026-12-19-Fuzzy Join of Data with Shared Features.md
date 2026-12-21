@@ -1,11 +1,12 @@
 ---
-title: "Fuzzy Join of Data with Shared Features"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.27291
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27291
 next_step: skim
+priority: low
+slack_ts: '1797829397.678449'
+source: cs.DB - Databases
+status: unread
+title: Fuzzy Join of Data with Shared Features
 ---
 # Fuzzy Join of Data with Shared Features
 > 原文: [https://arxiv.org/abs/2612.27291](https://arxiv.org/abs/2612.27291)

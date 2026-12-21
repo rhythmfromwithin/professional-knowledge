@@ -1,11 +1,12 @@
 ---
-title: "Offline Abstract World Model for Autonomous Racing from LiDAR"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.27239
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27239
 next_step: skim
+priority: medium
+slack_ts: '1797829400.982729'
+source: cs.RO - Robotics
+status: unread
+title: Offline Abstract World Model for Autonomous Racing from LiDAR
 ---
 # Offline Abstract World Model for Autonomous Racing from LiDAR
 > 原文: [https://arxiv.org/abs/2612.27239](https://arxiv.org/abs/2612.27239)

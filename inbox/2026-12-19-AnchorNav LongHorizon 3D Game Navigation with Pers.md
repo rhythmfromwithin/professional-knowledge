@@ -1,11 +1,13 @@
 ---
-title: "AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.27251
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27251
 next_step: skim
+priority: medium
+slack_ts: '1797829395.057659'
+source: cs.RO - Robotics
+status: unread
+title: 'AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned
+  Control'
 ---
 # AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control
 > 原文: [https://arxiv.org/abs/2612.27251](https://arxiv.org/abs/2612.27251)

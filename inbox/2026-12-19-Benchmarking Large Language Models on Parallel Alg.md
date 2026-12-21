@@ -1,11 +1,12 @@
 ---
-title: "Benchmarking Large Language Models on Parallel Algorithmic Reasoning"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.27238
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27238
 next_step: skim
+priority: medium
+slack_ts: '1797829395.599979'
+source: cs.DC - Distributed Computing
+status: unread
+title: Benchmarking Large Language Models on Parallel Algorithmic Reasoning
 ---
 # Benchmarking Large Language Models on Parallel Algorithmic Reasoning
 > 原文: [https://arxiv.org/abs/2612.27238](https://arxiv.org/abs/2612.27238)

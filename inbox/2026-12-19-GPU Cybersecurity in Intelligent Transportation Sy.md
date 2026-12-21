@@ -1,11 +1,13 @@
 ---
-title: "GPU Cybersecurity in Intelligent Transportation Systems and Beyond: An Overlooked Critical Concern"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.27493
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27493
 next_step: skim
+priority: low
+slack_ts: '1797829397.817359'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'GPU Cybersecurity in Intelligent Transportation Systems and Beyond: An Overlooked
+  Critical Concern'
 ---
 # GPU Cybersecurity in Intelligent Transportation Systems and Beyond: An Overlooked Critical Concern
 > 原文: [https://arxiv.org/abs/2612.27493](https://arxiv.org/abs/2612.27493)

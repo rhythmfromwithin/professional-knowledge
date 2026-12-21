@@ -1,11 +1,13 @@
 ---
-title: "In STeP: Speculative Tensor Parallelism for Concurrent Heterogeneous Inference of LLMs"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.27245
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27245
 next_step: skim
+priority: medium
+slack_ts: '1797829398.647149'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'In STeP: Speculative Tensor Parallelism for Concurrent Heterogeneous Inference
+  of LLMs'
 ---
 # In STeP: Speculative Tensor Parallelism for Concurrent Heterogeneous Inference of LLMs
 > 原文: [https://arxiv.org/abs/2612.27245](https://arxiv.org/abs/2612.27245)

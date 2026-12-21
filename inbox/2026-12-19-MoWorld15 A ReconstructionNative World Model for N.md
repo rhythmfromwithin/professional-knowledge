@@ -1,11 +1,12 @@
 ---
-title: "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.27264
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27264
 next_step: skim
+priority: medium
+slack_ts: '1797829400.400229'
+source: cs.CV - Computer Vision
+status: unread
+title: 'MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds'
 ---
 # MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds
 > 原文: [https://arxiv.org/abs/2612.27264](https://arxiv.org/abs/2612.27264)

@@ -1,11 +1,12 @@
 ---
-title: "Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.28138
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.28138
 next_step: skim
+priority: medium
+slack_ts: '1797829397.156809'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks
 ---
 # Finite-Sample Inference for Pass@k Differences on Fixed Language Model Benchmarks
 > 原文: [https://arxiv.org/abs/2612.28138](https://arxiv.org/abs/2612.28138)

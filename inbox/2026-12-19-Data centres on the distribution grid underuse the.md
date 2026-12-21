@@ -1,11 +1,12 @@
 ---
-title: "Data centres on the distribution grid underuse their connection capacity"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.28439
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.28439
 next_step: skim
+priority: low
+slack_ts: '1797829396.615759'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Data centres on the distribution grid underuse their connection capacity
 ---
 # Data centres on the distribution grid underuse their connection capacity
 > 原文: [https://arxiv.org/abs/2612.28439](https://arxiv.org/abs/2612.28439)

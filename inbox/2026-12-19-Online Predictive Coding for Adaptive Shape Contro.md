@@ -1,11 +1,12 @@
 ---
-title: "Online Predictive Coding for Adaptive Shape Control of Soft Robots"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.27250
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27250
 next_step: skim
+priority: medium
+slack_ts: '1797829401.205399'
+source: cs.RO - Robotics
+status: unread
+title: Online Predictive Coding for Adaptive Shape Control of Soft Robots
 ---
 # Online Predictive Coding for Adaptive Shape Control of Soft Robots
 > 原文: [https://arxiv.org/abs/2612.27250](https://arxiv.org/abs/2612.27250)

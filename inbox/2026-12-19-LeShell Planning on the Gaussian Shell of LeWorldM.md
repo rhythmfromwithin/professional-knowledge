@@ -1,11 +1,12 @@
 ---
-title: "LeShell: Planning on the Gaussian Shell of LeWorldModel"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.27309
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27309
 next_step: skim
+priority: high
+slack_ts: '1797829400.017439'
+source: cs.LG - Machine Learning
+status: unread
+title: 'LeShell: Planning on the Gaussian Shell of LeWorldModel'
 ---
 # LeShell: Planning on the Gaussian Shell of LeWorldModel
 > 原文: [https://arxiv.org/abs/2612.27309](https://arxiv.org/abs/2612.27309)

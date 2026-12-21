@@ -1,11 +1,12 @@
 ---
-title: "Set numeric targets in Amazon SageMaker AI inference recommendations"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/
 next_step: skim
+priority: high
+slack_ts: '1797829402.707219'
+source: AWS Blog
+status: unread
+title: Set numeric targets in Amazon SageMaker AI inference recommendations
 ---
 # Set numeric targets in Amazon SageMaker AI inference recommendations
 > 原文: [https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/](https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/)

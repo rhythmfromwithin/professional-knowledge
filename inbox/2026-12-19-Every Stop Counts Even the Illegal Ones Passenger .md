@@ -1,11 +1,13 @@
 ---
-title: "Every Stop Counts, Even the Illegal Ones: Passenger Demand from Bus CCTV and Telematics in Nairobi and Kigali"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.27241
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27241
 next_step: skim
+priority: medium
+slack_ts: '1797829396.886569'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Every Stop Counts, Even the Illegal Ones: Passenger Demand from Bus CCTV and
+  Telematics in Nairobi and Kigali'
 ---
 # Every Stop Counts, Even the Illegal Ones: Passenger Demand from Bus CCTV and Telematics in Nairobi and Kigali
 > 原文: [https://arxiv.org/abs/2612.27241](https://arxiv.org/abs/2612.27241)

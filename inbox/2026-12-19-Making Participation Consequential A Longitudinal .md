@@ -1,11 +1,13 @@
 ---
-title: "Making Participation Consequential: A Longitudinal Case Study of Traceable Responsible-AI Governance in a Mobility SME"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.27247
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27247
 next_step: skim
+priority: low
+slack_ts: '1797829400.144319'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Making Participation Consequential: A Longitudinal Case Study of Traceable
+  Responsible-AI Governance in a Mobility SME'
 ---
 # Making Participation Consequential: A Longitudinal Case Study of Traceable Responsible-AI Governance in a Mobility SME
 > 原文: [https://arxiv.org/abs/2612.27247](https://arxiv.org/abs/2612.27247)

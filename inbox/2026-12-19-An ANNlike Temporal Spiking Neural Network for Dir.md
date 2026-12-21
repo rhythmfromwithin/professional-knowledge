@@ -1,11 +1,13 @@
 ---
-title: "An ANN-like Temporal Spiking Neural Network for Direct Learning With Sparse Firing and Reduced Operator Complexity"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.27665
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27665
 next_step: skim
+priority: low
+slack_ts: '1797829394.919749'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: An ANN-like Temporal Spiking Neural Network for Direct Learning With Sparse
+  Firing and Reduced Operator Complexity
 ---
 # An ANN-like Temporal Spiking Neural Network for Direct Learning With Sparse Firing and Reduced Operator Complexity
 > 原文: [https://arxiv.org/abs/2612.27665](https://arxiv.org/abs/2612.27665)
