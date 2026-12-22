@@ -1,11 +1,13 @@
 ---
-title: "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.28958
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.28958
 next_step: skim
+priority: low
+slack_ts: '1797920538.202189'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: 'When Money Cannot Buy Compute: Model Design, Competition and Subsidies in
+  the LLM Market'
 ---
 # When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market
 > 原文: [https://arxiv.org/abs/2612.28958](https://arxiv.org/abs/2612.28958)

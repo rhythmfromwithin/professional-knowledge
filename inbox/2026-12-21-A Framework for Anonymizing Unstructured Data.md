@@ -1,11 +1,12 @@
 ---
-title: "A Framework for Anonymizing Unstructured Data"
-source: "Meta Engineering"
-link: https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
-priority: medium
-status: unread
 interest: medium
+link: https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
 next_step: skim
+priority: medium
+slack_ts: '1797920543.071169'
+source: Meta Engineering
+status: unread
+title: A Framework for Anonymizing Unstructured Data
 ---
 # A Framework for Anonymizing Unstructured Data
 > 原文: [https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/](https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/)

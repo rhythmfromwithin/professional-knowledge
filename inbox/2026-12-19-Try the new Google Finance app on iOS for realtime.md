@@ -1,11 +1,13 @@
 ---
-title: "Try the new Google Finance app on iOS for real-time market data and instant insights."
-source: "Google AI Blog"
-link: https://blog.google/products-and-platforms/products/search/google-finance-ios-app/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/products-and-platforms/products/search/google-finance-ios-app/
 next_step: skim
+priority: high
+slack_ts: '1797920537.658389'
+source: Google AI Blog
+status: unread
+title: Try the new Google Finance app on iOS for real-time market data and instant
+  insights.
 ---
 # Try the new Google Finance app on iOS for real-time market data and instant insights.
 > 原文: [https://blog.google/products-and-platforms/products/search/google-finance-ios-app/](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/)

@@ -1,11 +1,13 @@
 ---
-title: "User-Intent Alignment in Text-to-SQL: Comparing Business-Intent and SQL-Realisation Clarification"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.27249
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27249
 next_step: skim
+priority: low
+slack_ts: '1797920538.066689'
+source: cs.DB - Databases
+status: unread
+title: 'User-Intent Alignment in Text-to-SQL: Comparing Business-Intent and SQL-Realisation
+  Clarification'
 ---
 # User-Intent Alignment in Text-to-SQL: Comparing Business-Intent and SQL-Realisation Clarification
 > 原文: [https://arxiv.org/abs/2612.27249](https://arxiv.org/abs/2612.27249)

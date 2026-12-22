@@ -1,11 +1,12 @@
 ---
-title: "Anthropic Economic Index report: Undercurrents"
-source: "Anthropic"
-link: https://www.anthropic.com/research/economic-index-december-2026-report
-priority: high
-status: unread
 interest: medium
+link: https://www.anthropic.com/research/economic-index-december-2026-report
 next_step: skim
+priority: high
+slack_ts: '1797920538.848399'
+source: Anthropic
+status: unread
+title: 'Anthropic Economic Index report: Undercurrents'
 ---
 # Anthropic Economic Index report: Undercurrents
 > 原文: [https://www.anthropic.com/research/economic-index-december-2026-report](https://www.anthropic.com/research/economic-index-december-2026-report)

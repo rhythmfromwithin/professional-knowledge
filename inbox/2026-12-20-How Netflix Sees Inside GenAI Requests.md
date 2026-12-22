@@ -1,7 +1,9 @@
 ---
-title: "How Netflix Sees Inside GenAI Requests"
-source: "Netflix Tech Blog"
-link: https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4
+link: https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss
+slack_ts: '1797920540.190109'
+source: Netflix Tech Blog
+title: How Netflix Sees Inside GenAI Requests
+----2615bd06b42e---4
 priority: high
 status: unread
 interest: medium

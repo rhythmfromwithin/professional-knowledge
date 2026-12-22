@@ -1,11 +1,13 @@
 ---
-title: "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/
 next_step: skim
+priority: high
+slack_ts: '1797920542.812469'
+source: AWS Blog
+status: unread
+title: 'Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock
+  AgentCore'
 ---
 # Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore
 > 原文: [https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)

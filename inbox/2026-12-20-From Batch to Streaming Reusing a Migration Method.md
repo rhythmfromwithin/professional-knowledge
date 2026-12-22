@@ -1,11 +1,12 @@
 ---
-title: "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale"
-source: "Meta Engineering"
-link: https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/
-priority: medium
-status: unread
 interest: medium
+link: https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/
 next_step: skim
+priority: medium
+slack_ts: '1797920539.786189'
+source: Meta Engineering
+status: unread
+title: 'From Batch to Streaming: Reusing a Migration Methodology at Meta Scale'
 ---
 # From Batch to Streaming: Reusing a Migration Methodology at Meta Scale
 > 原文: [https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/](https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/)

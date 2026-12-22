@@ -1,11 +1,12 @@
 ---
-title: "How we built Intelligent UI in ChatGPT"
-source: "OpenAI Blog"
-link: https://openai.com/index/how-we-built-intelligent-ui
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/how-we-built-intelligent-ui
 next_step: skim
+priority: high
+slack_ts: '1797920540.460999'
+source: OpenAI Blog
+status: unread
+title: How we built Intelligent UI in ChatGPT
 ---
 # How we built Intelligent UI in ChatGPT
 > 原文: [https://openai.com/index/how-we-built-intelligent-ui](https://openai.com/index/how-we-built-intelligent-ui)

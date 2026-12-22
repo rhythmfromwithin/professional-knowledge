@@ -1,11 +1,12 @@
 ---
-title: "Introducing Claude Conjectures"
-source: "Anthropic"
-link: https://www.anthropic.com/conjectures
-priority: high
-status: unread
 interest: medium
+link: https://www.anthropic.com/conjectures
 next_step: skim
+priority: high
+slack_ts: '1797920540.592259'
+source: Anthropic
+status: unread
+title: Introducing Claude Conjectures
 ---
 # Introducing Claude Conjectures
 > 原文: [https://www.anthropic.com/conjectures](https://www.anthropic.com/conjectures)

@@ -1,11 +1,13 @@
 ---
-title: "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.27258
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.27258
 next_step: skim
+priority: medium
+slack_ts: '1797920537.928229'
+source: cs.CV - Computer Vision
+status: unread
+title: 'Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based
+  Early Audit and Escalating Repair'
 ---
 # Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair
 > 原文: [https://arxiv.org/abs/2612.27258](https://arxiv.org/abs/2612.27258)
