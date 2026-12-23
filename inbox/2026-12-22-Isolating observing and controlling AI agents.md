@@ -1,7 +1,9 @@
 ---
-title: "Isolating, observing and controlling AI agents"
-source: "Netflix Tech Blog"
-link: https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4
+link: https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss
+slack_ts: '1798004528.047859'
+source: Netflix Tech Blog
+title: Isolating, observing and controlling AI agents
+----2615bd06b42e---4
 priority: high
 status: unread
 interest: medium

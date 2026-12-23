@@ -1,11 +1,12 @@
 ---
-title: "GPT-Ada helps physicists make progress on decades-old problems"
-source: "OpenAI Blog"
-link: https://openai.com/index/gpt-ada-physics
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/gpt-ada-physics
 next_step: skim
+priority: high
+slack_ts: '1798004526.684219'
+source: OpenAI Blog
+status: unread
+title: GPT-Ada helps physicists make progress on decades-old problems
 ---
 # GPT-Ada helps physicists make progress on decades-old problems
 > 原文: [https://openai.com/index/gpt-ada-physics](https://openai.com/index/gpt-ada-physics)

@@ -1,11 +1,13 @@
 ---
-title: "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/
 next_step: skim
+priority: high
+slack_ts: '1798004526.187659'
+source: AWS Blog
+status: unread
+title: Calibrate LLM judges with human experts using dataset generation in Amazon
+  Bedrock AgentCore evaluation
 ---
 # Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation
 > 原文: [https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/](https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/)

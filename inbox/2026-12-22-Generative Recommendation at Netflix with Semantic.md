@@ -1,7 +1,9 @@
 ---
-title: "Generative Recommendation at Netflix with Semantic IDs"
-source: "Netflix Tech Blog"
-link: https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4
+link: https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss
+slack_ts: '1798004526.928099'
+source: Netflix Tech Blog
+title: Generative Recommendation at Netflix with Semantic IDs
+----2615bd06b42e---4
 priority: high
 status: unread
 interest: medium

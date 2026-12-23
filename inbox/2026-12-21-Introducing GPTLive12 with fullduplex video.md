@@ -1,11 +1,12 @@
 ---
-title: "Introducing GPT-Live-1.2 with full-duplex video"
-source: "OpenAI Blog"
-link: https://openai.com/index/introducing-gpt-live-1-2
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/introducing-gpt-live-1-2
 next_step: skim
+priority: high
+slack_ts: '1798004522.955429'
+source: OpenAI Blog
+status: unread
+title: Introducing GPT-Live-1.2 with full-duplex video
 ---
 # Introducing GPT-Live-1.2 with full-duplex video
 > 原文: [https://openai.com/index/introducing-gpt-live-1-2](https://openai.com/index/introducing-gpt-live-1-2)

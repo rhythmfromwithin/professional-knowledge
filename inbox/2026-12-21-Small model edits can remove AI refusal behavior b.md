@@ -1,11 +1,13 @@
 ---
-title: "Small model edits can remove AI refusal behavior, but a training-based defense persists"
-source: "Microsoft Research"
-link: https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/
-priority: high
-status: unread
 interest: medium
+link: https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/
 next_step: skim
+priority: high
+slack_ts: '1798004524.205369'
+source: Microsoft Research
+status: unread
+title: Small model edits can remove AI refusal behavior, but a training-based defense
+  persists
 ---
 # Small model edits can remove AI refusal behavior, but a training-based defense persists
 > 原文: [https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/](https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/)

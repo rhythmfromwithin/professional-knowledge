@@ -1,11 +1,12 @@
 ---
-title: "How AI is changing AI research"
-source: "Anthropic"
-link: https://www.anthropic.com/research/ai-changing-ai-research
-priority: high
-status: unread
 interest: medium
+link: https://www.anthropic.com/research/ai-changing-ai-research
 next_step: skim
+priority: high
+slack_ts: '1798004527.179779'
+source: Anthropic
+status: unread
+title: How AI is changing AI research
 ---
 # How AI is changing AI research
 > 原文: [https://www.anthropic.com/research/ai-changing-ai-research](https://www.anthropic.com/research/ai-changing-ai-research)

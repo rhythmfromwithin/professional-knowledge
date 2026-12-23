@@ -1,11 +1,12 @@
 ---
-title: "Announcing YC Top Companies 2026"
-source: "Y Combinator"
-link: https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/
-priority: high
-status: unread
 interest: medium
+link: https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/
 next_step: skim
+priority: high
+slack_ts: '1798004525.445599'
+source: Y Combinator
+status: unread
+title: Announcing YC Top Companies 2026
 ---
 # Announcing YC Top Companies 2026
 > 原文: [https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/](https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/)
