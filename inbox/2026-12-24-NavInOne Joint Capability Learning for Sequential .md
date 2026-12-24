@@ -1,0 +1,14 @@
+---
+title: "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation"
+source: "cs.RO - Robotics"
+link: https://arxiv.org/abs/2612.37792
+priority: medium
+status: unread
+interest: medium
+next_step: skim
+---
+# NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation
+> 原文: [https://arxiv.org/abs/2612.37792](https://arxiv.org/abs/2612.37792)
+
+arXiv:2612.37792v1 Announce Type: new
+Abstract: Completing a sequence of object searches requires more than choosing the next movement: an agent must carry useful experience from one search to the next and decide whether each target has been reached. Learning these decisions separately can overlook their dependence on the same evolving observations and task context. We present NavInOne, an all-in-one agentic navigation framework built around joint supervision of action selection, spatial understanding, goal organization, and completion assessment. These capabilities share a single multimodal model, whose predictions guide subsequent searches through persistent spatial memory and a visual check before each proposed stop is accepted. A runtime harness maintains this memory and task state and executes the model's decisions. For training, we develop NavInOne-Spatial: 19,977 exploration trajectories spanning 212 spatially annotated indoor scenes, paired with five question-answer tasks that connect exploratory behavior with spatial and task-level judgments. On LHPR-VLN, joint training yields 11.40% full-episode success versus 4.39% for separately trained capability-specific models operating within the same harness, a 2.6$\times$ success rate. NavInOne outperforms the strongest evaluated LHPR-VLN baseline by 6.14% and MOPA by 7.81%-12.57% across four MultiON 2.0 settings. Experiments with larger models and additional training data also yield higher full-episode success. These findings highlight the potential of joint capability learning for long-horizon, multi-goal navigation. Code and data will be released.

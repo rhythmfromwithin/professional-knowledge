@@ -1,11 +1,12 @@
 ---
-title: "Building at Cyera Speed"
-source: "Sequoia Capital"
-link: https://www.sequoiacap.com/article/building-at-cyera-speed
-priority: high
-status: unread
 interest: medium
+link: https://www.sequoiacap.com/article/building-at-cyera-speed
 next_step: skim
+priority: high
+slack_ts: '1798091087.114199'
+source: Sequoia Capital
+status: unread
+title: Building at Cyera Speed
 ---
 # Building at Cyera Speed
 > 原文: [https://www.sequoiacap.com/article/building-at-cyera-speed](https://www.sequoiacap.com/article/building-at-cyera-speed)

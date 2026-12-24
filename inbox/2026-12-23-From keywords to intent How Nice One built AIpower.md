@@ -1,11 +1,13 @@
 ---
-title: "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/
 next_step: skim
+priority: high
+slack_ts: '1798091087.828909'
+source: AWS Blog
+status: unread
+title: 'From keywords to intent: How Nice One built AI-powered Arabic product search
+  on Amazon Bedrock'
 ---
 # From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock
 > 原文: [https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/](https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/)

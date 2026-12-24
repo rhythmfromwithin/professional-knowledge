@@ -1,11 +1,12 @@
 ---
-title: "70 of our most helpful tips and prompts of 2026"
-source: "Google AI Blog"
-link: https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/
-priority: high
-status: unread
 interest: medium
+link: https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/
 next_step: skim
+priority: high
+slack_ts: '1798091085.499989'
+source: Google AI Blog
+status: unread
+title: 70 of our most helpful tips and prompts of 2026
 ---
 # 70 of our most helpful tips and prompts of 2026
 > 原文: [https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/)

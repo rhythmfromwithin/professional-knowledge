@@ -1,11 +1,12 @@
 ---
-title: "Sharing our current approach to aligning Claude"
-source: "Anthropic"
-link: https://www.anthropic.com/research/aligning-claude
-priority: high
-status: unread
 interest: medium
+link: https://www.anthropic.com/research/aligning-claude
 next_step: skim
+priority: high
+slack_ts: '1798091090.027129'
+source: Anthropic
+status: unread
+title: Sharing our current approach to aligning Claude
 ---
 # Sharing our current approach to aligning Claude
 > 原文: [https://www.anthropic.com/research/aligning-claude](https://www.anthropic.com/research/aligning-claude)

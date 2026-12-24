@@ -1,0 +1,14 @@
+---
+title: "Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few labelled images: a controlled comparison on six datasets"
+source: "cs.CV - Computer Vision"
+link: https://arxiv.org/abs/2612.37845
+priority: medium
+status: unread
+interest: medium
+next_step: skim
+---
+# Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few labelled images: a controlled comparison on six datasets
+> 原文: [https://arxiv.org/abs/2612.37845](https://arxiv.org/abs/2612.37845)
+
+arXiv:2612.37845v1 Announce Type: new
+Abstract: A segmentation model for a new crop often has few labelled images. With SAM 3, a foundation model that segments concepts from text prompts, two routes are open: fine-tune SAM 3 on the labelled images, or keep it frozen and average its output with the output of a small network trained on them. We compared the two routes on five public datasets of crops, vegetation and flowers, on which the fusion was developed, and on a new top-view greenhouse dataset of ranunculus, labelled by correcting automatically generated masks, with 1 to 50 labelled images and five random draws each. Accuracy was the intersection over union (IoU) on held-out images. Fine-tuning was repeated three times, and a difference counted as robust only if it held in every run. Neither route was better everywhere: of 28 dataset and support-size combinations, 13 robustly favoured fine-tuning and 9 favoured fusion, including all support sizes on the greenhouse data (without a post-hoc safeguard, 14 and 8; resampling draws too, 12 and 7). Fusion gained over its two parts mainly when the small network was about as accurate as zero-shot SAM 3. Combining the fine-tuned SAM 3 with the small network was often better than either route (secondary, single run). A rule that picks a route by cross-validation on the labelled images was, on average, not worse than always fine-tuning and better than always fusing, but not better than fine-tuning. The findings concern binary plant and flower segmentation. The dataset, code and per-image IoU values are released.

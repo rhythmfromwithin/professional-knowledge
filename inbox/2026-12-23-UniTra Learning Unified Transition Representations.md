@@ -1,11 +1,12 @@
 ---
-title: "UniTra: Learning Unified Transition Representations for Latent World Models"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.31430
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.31430
 next_step: skim
+priority: high
+slack_ts: '1798091090.377709'
+source: cs.LG - Machine Learning
+status: unread
+title: 'UniTra: Learning Unified Transition Representations for Latent World Models'
 ---
 # UniTra: Learning Unified Transition Representations for Latent World Models
 > 原文: [https://arxiv.org/abs/2612.31430](https://arxiv.org/abs/2612.31430)

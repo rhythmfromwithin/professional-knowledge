@@ -1,11 +1,12 @@
 ---
-title: "Is Human Mathematics Learnable Because It Is Compressible?"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.31380
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.31380
 next_step: skim
+priority: high
+slack_ts: '1798091088.919779'
+source: cs.LG - Machine Learning
+status: unread
+title: Is Human Mathematics Learnable Because It Is Compressible?
 ---
 # Is Human Mathematics Learnable Because It Is Compressible?
 > 原文: [https://arxiv.org/abs/2612.31380](https://arxiv.org/abs/2612.31380)

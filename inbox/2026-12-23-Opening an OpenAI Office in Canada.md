@@ -1,11 +1,12 @@
 ---
-title: "Opening an OpenAI Office in Canada"
-source: "OpenAI Blog"
-link: https://openai.com/index/opening-an-openai-office-in-canada
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/opening-an-openai-office-in-canada
 next_step: skim
+priority: high
+slack_ts: '1798091089.173729'
+source: OpenAI Blog
+status: unread
+title: Opening an OpenAI Office in Canada
 ---
 # Opening an OpenAI Office in Canada
 > 原文: [https://openai.com/index/opening-an-openai-office-in-canada](https://openai.com/index/opening-an-openai-office-in-canada)

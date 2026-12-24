@@ -1,0 +1,14 @@
+---
+title: "Distribution-Free Regularity Bounds for Diffusion Models"
+source: "stat.ML - Machine Learning (Statistics)"
+link: https://arxiv.org/abs/2612.37978
+priority: medium
+status: unread
+interest: medium
+next_step: skim
+---
+# Distribution-Free Regularity Bounds for Diffusion Models
+> 原文: [https://arxiv.org/abs/2612.37978](https://arxiv.org/abs/2612.37978)
+
+arXiv:2612.37978v1 Announce Type: new
+Abstract: Gaussian smoothing makes the optimal noise predictor in diffusion models infinitely differentiable for any target distribution. Yet small changes in the noisy observation can shift posterior mass between widely separated regions of data space. We study how this competition affects the regularity of the predictor and the local discretization error of diffusion samplers. By analyzing how Gaussian likelihoods cancel under complex perturbations, we characterize the sharp trade-off between the radii of analyticity in space and noise scale. In fixed dimension, we consider the worst-case probability that analytic extension fails on a prescribed complex neighborhood. We determine its exponential decay rate exactly and its polynomial prefactor up to constant factors. At fixed confidence and noise level $\sigma$, the optimal Euclidean spatial radius scales as $\sigma(\log d)/\sqrt{d}$ with dimension $d$, compared with $\sigma/\sqrt{d}$ for the noise scale. We then consider the exact reverse-time SDE and the probability flow ODE over a fixed interval of positive noise levels. Along either trajectory, the worst-case failure probability retains the single-scale exponential rate, but the logarithmic gain in the spatial radius disappears. We construct target distributions for which each process visits regions of strong posterior competition with probability tending to one as $d$ grows, even though the expected time spent there vanishes. We bound the local Taylor approximation error of the predictor uniformly along either trajectory with high probability. For the probability flow ODE parametrized by $\sigma$, we answer a question raised by Brosse and Dalalyan by establishing the sharp order $d^{5/4}/\sigma$ of the worst-case root mean square acceleration. For a step size equal to a fixed fraction of $\sigma$, the worst-case root mean square local Euler error is of order $\sigma\sqrt{d}$.
