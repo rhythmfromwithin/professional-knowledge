@@ -1,11 +1,12 @@
 ---
-title: "Decision Assistants"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.37771
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37771
 next_step: skim
+priority: high
+slack_ts: '1798176864.745059'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: Decision Assistants
 ---
 # Decision Assistants
 > 原文: [https://arxiv.org/abs/2612.37771](https://arxiv.org/abs/2612.37771)

@@ -1,0 +1,14 @@
+---
+title: "Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts"
+source: "stat.ML - Machine Learning (Statistics)"
+link: https://arxiv.org/abs/2612.40461
+priority: medium
+status: unread
+interest: medium
+next_step: skim
+---
+# Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts
+> 原文: [https://arxiv.org/abs/2612.40461](https://arxiv.org/abs/2612.40461)
+
+arXiv:2612.40461v1 Announce Type: new
+Abstract: Conformal prediction provides distribution-free uncertainty quantification under exchangeability, but adapting to covariate shift introduces additional assumptions and estimation challenges. Existing methods are typically evaluated in isolated, favorable regimes and rely on distinct theoretical guarantees, making it difficult for practitioners to identify appropriate strategies without a systematic comparison. Accordingly, we benchmark several methods for conformal prediction under covariate shift against standard split conformal prediction (SCP) as a baseline. The methods generally fall into four major classes: weight-based methods (WCP and entropy balancing), estimating-equation calibration (DRP), conditional and shift-class guarantee methods (CPCG), and distributionally robust methods (DRO-CP, iso-DRL, and WRCP). We compare these methods across four low-dimensional and three high-dimensional simulation settings and one real-world dataset, evaluating target coverage, predictive efficiency, and computational cost using ridge regression predictors and absolute residuals as nonconformity scores. We further examine sensitivity to the choice of propensity score models for density-ratio methods and to radii for distributionally robust methods. In the low-dimensional settings, entropy balancing and WCP under a correctly specified propensity score model achieve near-nominal coverage with finite intervals throughout, whereas propensity score model choice and radius selection substantially affect coverage and interval width. Across the high-dimensional and real-data settings, no method consistently combines near-nominal coverage with informative intervals, highlighting persistent challenges under high dimensionality and poor overlap. We release a unified Python package implementing all evaluated methods, enabling practitioners to apply them to their own data.

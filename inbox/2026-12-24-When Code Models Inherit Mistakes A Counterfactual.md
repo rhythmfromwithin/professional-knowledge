@@ -1,11 +1,13 @@
 ---
-title: "When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer in LLM-Based Program Repair"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.37761
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37761
 next_step: skim
+priority: low
+slack_ts: '1798176868.693199'
+source: cs.SE - Software Engineering
+status: unread
+title: 'When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer
+  in LLM-Based Program Repair'
 ---
 # When Code Models Inherit Mistakes: A Counterfactual Study of Error Transfer in LLM-Based Program Repair
 > 原文: [https://arxiv.org/abs/2612.37761](https://arxiv.org/abs/2612.37761)

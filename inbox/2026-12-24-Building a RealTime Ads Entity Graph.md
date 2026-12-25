@@ -1,7 +1,9 @@
 ---
-title: "Building a Real-Time Ads Entity Graph"
-source: "Netflix Tech Blog"
-link: https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4
+link: https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss
+slack_ts: '1798176864.169859'
+source: Netflix Tech Blog
+title: Building a Real-Time Ads Entity Graph
+----2615bd06b42e---4
 priority: high
 status: unread
 interest: medium

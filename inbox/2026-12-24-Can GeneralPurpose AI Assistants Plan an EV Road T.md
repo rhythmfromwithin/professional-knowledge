@@ -1,11 +1,13 @@
 ---
-title: "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.37917
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37917
 next_step: skim
+priority: medium
+slack_ts: '1798176864.484829'
+source: cs.CY - Computers and Society
+status: unread
+title: Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored
+  benchmark of ChatGPT, Claude and Gemini against a charging-aware planner
 ---
 # Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner
 > 原文: [https://arxiv.org/abs/2612.37917](https://arxiv.org/abs/2612.37917)

@@ -1,11 +1,13 @@
 ---
-title: "For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.38765
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.38765
 next_step: skim
+priority: medium
+slack_ts: '1798176865.610429'
+source: cs.CY - Computers and Society
+status: unread
+title: 'For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure
+  Making an AI Agent Do What It Should Not Have Done'
 ---
 # For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done
 > 原文: [https://arxiv.org/abs/2612.38765](https://arxiv.org/abs/2612.38765)

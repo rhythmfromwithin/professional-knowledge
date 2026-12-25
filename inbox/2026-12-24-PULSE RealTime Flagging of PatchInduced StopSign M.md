@@ -1,11 +1,13 @@
 ---
-title: "PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.37756
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37756
 next_step: skim
+priority: low
+slack_ts: '1798176867.010859'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous
+  Vehicles'
 ---
 # PULSE: Real-Time Flagging of Patch-Induced Stop-Sign Misses in Autonomous Vehicles
 > 原文: [https://arxiv.org/abs/2612.37756](https://arxiv.org/abs/2612.37756)

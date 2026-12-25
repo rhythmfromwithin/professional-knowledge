@@ -1,11 +1,12 @@
 ---
-title: "Distribution-Free Regularity Bounds for Diffusion Models"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.37978
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37978
 next_step: skim
+priority: medium
+slack_ts: '1798176865.004639'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Distribution-Free Regularity Bounds for Diffusion Models
 ---
 # Distribution-Free Regularity Bounds for Diffusion Models
 > 原文: [https://arxiv.org/abs/2612.37978](https://arxiv.org/abs/2612.37978)

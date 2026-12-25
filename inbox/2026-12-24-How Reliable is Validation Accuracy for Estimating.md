@@ -1,11 +1,13 @@
 ---
-title: "How Reliable is Validation Accuracy for Estimating Surrogate Model Generalization in Surrogate-Assisted Evolutionary Algorithms?"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.38132
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.38132
 next_step: skim
+priority: low
+slack_ts: '1798176866.054759'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: How Reliable is Validation Accuracy for Estimating Surrogate Model Generalization
+  in Surrogate-Assisted Evolutionary Algorithms?
 ---
 # How Reliable is Validation Accuracy for Estimating Surrogate Model Generalization in Surrogate-Assisted Evolutionary Algorithms?
 > 原文: [https://arxiv.org/abs/2612.38132](https://arxiv.org/abs/2612.38132)

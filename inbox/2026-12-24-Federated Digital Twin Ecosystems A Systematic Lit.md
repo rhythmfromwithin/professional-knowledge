@@ -1,11 +1,12 @@
 ---
-title: "Federated Digital Twin Ecosystems: A Systematic Literature Review"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.37762
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37762
 next_step: skim
+priority: low
+slack_ts: '1798176865.457699'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Federated Digital Twin Ecosystems: A Systematic Literature Review'
 ---
 # Federated Digital Twin Ecosystems: A Systematic Literature Review
 > 原文: [https://arxiv.org/abs/2612.37762](https://arxiv.org/abs/2612.37762)

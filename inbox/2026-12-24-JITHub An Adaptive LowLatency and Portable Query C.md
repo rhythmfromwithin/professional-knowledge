@@ -1,11 +1,12 @@
 ---
-title: "JITHub: An Adaptive, Low-Latency, and Portable Query Compilation Framework"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.37907
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37907
 next_step: skim
+priority: low
+slack_ts: '1798176866.668119'
+source: cs.DB - Databases
+status: unread
+title: 'JITHub: An Adaptive, Low-Latency, and Portable Query Compilation Framework'
 ---
 # JITHub: An Adaptive, Low-Latency, and Portable Query Compilation Framework
 > 原文: [https://arxiv.org/abs/2612.37907](https://arxiv.org/abs/2612.37907)

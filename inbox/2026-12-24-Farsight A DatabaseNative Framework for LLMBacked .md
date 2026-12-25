@@ -1,11 +1,12 @@
 ---
-title: "Farsight: A Database-Native Framework for LLM-Backed Query Processing"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.38503
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.38503
 next_step: skim
+priority: low
+slack_ts: '1798176865.306099'
+source: cs.DB - Databases
+status: unread
+title: 'Farsight: A Database-Native Framework for LLM-Backed Query Processing'
 ---
 # Farsight: A Database-Native Framework for LLM-Backed Query Processing
 > 原文: [https://arxiv.org/abs/2612.38503](https://arxiv.org/abs/2612.38503)

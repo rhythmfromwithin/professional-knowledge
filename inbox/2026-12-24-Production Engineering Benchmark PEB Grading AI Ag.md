@@ -1,11 +1,13 @@
 ---
-title: "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.37838
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37838
 next_step: skim
+priority: high
+slack_ts: '1798176867.239669'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: 'Production Engineering Benchmark (PEB): Grading AI Agents on Live Production
+  Systems'
 ---
 # Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems
 > 原文: [https://arxiv.org/abs/2612.37838](https://arxiv.org/abs/2612.37838)

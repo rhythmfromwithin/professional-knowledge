@@ -1,0 +1,14 @@
+---
+title: "Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features"
+source: "stat.ML - Machine Learning (Statistics)"
+link: https://arxiv.org/abs/2612.39945
+priority: medium
+status: unread
+interest: medium
+next_step: skim
+---
+# Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features
+> 原文: [https://arxiv.org/abs/2612.39945](https://arxiv.org/abs/2612.39945)
+
+arXiv:2612.39945v1 Announce Type: new
+Abstract: In this study, we examine whether topological features help distinguish trends, structural breaks, changes in volatility, and anomalies when they occur together in a time series. We formulated the problem as a multi-label classification task and trained a binary detector for each of eight mechanisms. Using 36,000 simulated series in 72 classes, we assessed how detection accuracy varied with the number of co-occurring mechanisms. We compared models trained on TSFresh features alone with models that also use summaries of persistent homology. The comparisons controlled for the number of features and for local variability measured in the same windows. In an independently generated sample, we focused on series with four co-occurring mechanisms. Adding topological features increased mean balanced accuracy across the eight detectors by 2.6 percentage points with logistic regression and 1.1 points with gradient boosting. After adjustment for multiple testing, the overall gain remained significant for logistic regression. For gradient boosting, only the gain for mean shifts remained significant. In external simulations, the combined detectors outperformed single fixed-specification classical tests at the 5% level for every mechanism tested except variance shifts. Identifying the complete set of mechanisms remained difficult, and false alarms were common on stationary reference series. Overall, we found that adding topological features was most beneficial for detecting volatility and mean shifts.

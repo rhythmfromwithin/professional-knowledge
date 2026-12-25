@@ -1,11 +1,12 @@
 ---
-title: "Replications and specification range analyses with selectively blinded AI agents"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.38654
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.38654
 next_step: skim
+priority: low
+slack_ts: '1798176867.570739'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Replications and specification range analyses with selectively blinded AI agents
 ---
 # Replications and specification range analyses with selectively blinded AI agents
 > 原文: [https://arxiv.org/abs/2612.38654](https://arxiv.org/abs/2612.38654)

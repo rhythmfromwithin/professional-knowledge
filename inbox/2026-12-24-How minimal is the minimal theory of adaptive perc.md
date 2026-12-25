@@ -1,11 +1,5 @@
 ---
-title: "How minimal is the minimal theory of adaptive perception? Comment on "On the minimal theory of consciousness implicit in active inference" by Whyte et al"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.37999
-priority: low
-status: unread
-interest: medium
-next_step: skim
+slack_ts: '1798176866.214849'
 ---
 # How minimal is the minimal theory of adaptive perception? Comment on "On the minimal theory of consciousness implicit in active inference" by Whyte et al
 > 原文: [https://arxiv.org/abs/2612.37999](https://arxiv.org/abs/2612.37999)

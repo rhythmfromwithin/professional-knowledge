@@ -1,11 +1,12 @@
 ---
-title: "EverMem: Online Updating and Evolving World States for Long Video Generation"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.37775
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37775
 next_step: skim
+priority: medium
+slack_ts: '1798176865.155659'
+source: cs.CV - Computer Vision
+status: unread
+title: 'EverMem: Online Updating and Evolving World States for Long Video Generation'
 ---
 # EverMem: Online Updating and Evolving World States for Long Video Generation
 > 原文: [https://arxiv.org/abs/2612.37775](https://arxiv.org/abs/2612.37775)

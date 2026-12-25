@@ -1,11 +1,12 @@
 ---
-title: "Correct Numbers, Wrong Records: Record-Level Evaluation of LLM Quantity Extraction"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.37887
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37887
 next_step: skim
+priority: medium
+slack_ts: '1798176864.647209'
+source: cs.CY - Computers and Society
+status: unread
+title: 'Correct Numbers, Wrong Records: Record-Level Evaluation of LLM Quantity Extraction'
 ---
 # Correct Numbers, Wrong Records: Record-Level Evaluation of LLM Quantity Extraction
 > 原文: [https://arxiv.org/abs/2612.37887](https://arxiv.org/abs/2612.37887)

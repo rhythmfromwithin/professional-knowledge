@@ -1,11 +1,13 @@
 ---
-title: "Assessing consciousness during text processing: Neural correlates of the J-space in large language models"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.38943
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.38943
 next_step: skim
+priority: low
+slack_ts: '1798176863.828509'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: 'Assessing consciousness during text processing: Neural correlates of the J-space
+  in large language models'
 ---
 # Assessing consciousness during text processing: Neural correlates of the J-space in large language models
 > 原文: [https://arxiv.org/abs/2612.38943](https://arxiv.org/abs/2612.38943)

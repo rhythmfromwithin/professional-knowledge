@@ -1,11 +1,12 @@
 ---
-title: "Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in vLLM"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.37815
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37815
 next_step: skim
+priority: medium
+slack_ts: '1798176867.938989'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in vLLM'
 ---
 # Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in vLLM
 > 原文: [https://arxiv.org/abs/2612.37815](https://arxiv.org/abs/2612.37815)

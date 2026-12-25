@@ -1,11 +1,12 @@
 ---
-title: "Putting Words in the Model's Mouth: Checking LLM Transcripts"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.37918
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37918
 next_step: skim
+priority: low
+slack_ts: '1798176867.403899'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Putting Words in the Model''s Mouth: Checking LLM Transcripts'
 ---
 # Putting Words in the Model's Mouth: Checking LLM Transcripts
 > 原文: [https://arxiv.org/abs/2612.37918](https://arxiv.org/abs/2612.37918)

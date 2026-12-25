@@ -1,11 +1,12 @@
 ---
-title: "FedSim: Topology-Aware Simulation of Geo-Distributed Federated Learning"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.37848
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37848
 next_step: skim
+priority: medium
+slack_ts: '1798176865.383159'
+source: cs.DC - Distributed Computing
+status: unread
+title: 'FedSim: Topology-Aware Simulation of Geo-Distributed Federated Learning'
 ---
 # FedSim: Topology-Aware Simulation of Geo-Distributed Federated Learning
 > 原文: [https://arxiv.org/abs/2612.37848](https://arxiv.org/abs/2612.37848)

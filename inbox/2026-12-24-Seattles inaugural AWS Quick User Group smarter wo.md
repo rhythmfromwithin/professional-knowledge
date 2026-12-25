@@ -1,11 +1,12 @@
 ---
-title: "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/
 next_step: skim
+priority: high
+slack_ts: '1798176867.793869'
+source: AWS Blog
+status: unread
+title: 'Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI'
 ---
 # Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI
 > 原文: [https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/)

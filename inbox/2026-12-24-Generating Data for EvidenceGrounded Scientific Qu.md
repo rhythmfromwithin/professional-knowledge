@@ -1,11 +1,12 @@
 ---
-title: "Generating Data for Evidence-Grounded Scientific Question Answering"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.37856
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37856
 next_step: skim
+priority: high
+slack_ts: '1798176865.752169'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: Generating Data for Evidence-Grounded Scientific Question Answering
 ---
 # Generating Data for Evidence-Grounded Scientific Question Answering
 > 原文: [https://arxiv.org/abs/2612.37856](https://arxiv.org/abs/2612.37856)

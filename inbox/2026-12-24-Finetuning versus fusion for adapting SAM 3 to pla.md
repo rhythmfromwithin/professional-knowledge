@@ -1,11 +1,13 @@
 ---
-title: "Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few labelled images: a controlled comparison on six datasets"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.37845
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37845
 next_step: skim
+priority: medium
+slack_ts: '1798176865.535419'
+source: cs.CV - Computer Vision
+status: unread
+title: 'Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few
+  labelled images: a controlled comparison on six datasets'
 ---
 # Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few labelled images: a controlled comparison on six datasets
 > 原文: [https://arxiv.org/abs/2612.37845](https://arxiv.org/abs/2612.37845)

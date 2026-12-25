@@ -1,11 +1,13 @@
 ---
-title: "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.37772
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37772
 next_step: skim
+priority: high
+slack_ts: '1798176865.088039'
+source: cs.LG - Machine Learning
+status: unread
+title: Emergence of a minimal world model in model-free agents -- shaped by the body
+  it helps regulate
 ---
 # Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate
 > 原文: [https://arxiv.org/abs/2612.37772](https://arxiv.org/abs/2612.37772)

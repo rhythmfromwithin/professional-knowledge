@@ -1,11 +1,13 @@
 ---
-title: "On Unifying Biophysical Neuronal Dynamics, Predictive Coding, and Thousand Brains Theory for Neuromorphic Systems"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.37822
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37822
 next_step: skim
+priority: low
+slack_ts: '1798176866.942909'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: On Unifying Biophysical Neuronal Dynamics, Predictive Coding, and Thousand
+  Brains Theory for Neuromorphic Systems
 ---
 # On Unifying Biophysical Neuronal Dynamics, Predictive Coding, and Thousand Brains Theory for Neuromorphic Systems
 > 原文: [https://arxiv.org/abs/2612.37822](https://arxiv.org/abs/2612.37822)

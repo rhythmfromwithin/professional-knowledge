@@ -1,11 +1,12 @@
 ---
-title: "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.37792
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37792
 next_step: skim
+priority: medium
+slack_ts: '1798176866.873189'
+source: cs.RO - Robotics
+status: unread
+title: 'NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation'
 ---
 # NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation
 > 原文: [https://arxiv.org/abs/2612.37792](https://arxiv.org/abs/2612.37792)

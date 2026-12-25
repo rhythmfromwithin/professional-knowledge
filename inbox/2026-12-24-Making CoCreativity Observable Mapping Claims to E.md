@@ -1,11 +1,13 @@
 ---
-title: "Making Co-Creativity Observable: Mapping Claims to Evidence in Evaluations of Generative AI Creativity Support Tools at CHI"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.38000
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.38000
 next_step: skim
+priority: low
+slack_ts: '1798176866.736079'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Making Co-Creativity Observable: Mapping Claims to Evidence in Evaluations
+  of Generative AI Creativity Support Tools at CHI'
 ---
 # Making Co-Creativity Observable: Mapping Claims to Evidence in Evaluations of Generative AI Creativity Support Tools at CHI
 > 原文: [https://arxiv.org/abs/2612.38000](https://arxiv.org/abs/2612.38000)

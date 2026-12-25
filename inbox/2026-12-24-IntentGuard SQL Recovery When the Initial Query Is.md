@@ -1,11 +1,12 @@
 ---
-title: "IntentGuard: SQL Recovery When the Initial Query Is Wrong"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.38209
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.38209
 next_step: skim
+priority: low
+slack_ts: '1798176866.293679'
+source: cs.DB - Databases
+status: unread
+title: 'IntentGuard: SQL Recovery When the Initial Query Is Wrong'
 ---
 # IntentGuard: SQL Recovery When the Initial Query Is Wrong
 > 原文: [https://arxiv.org/abs/2612.38209](https://arxiv.org/abs/2612.38209)

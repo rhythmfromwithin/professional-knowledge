@@ -1,11 +1,12 @@
 ---
-title: "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.37891
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37891
 next_step: skim
+priority: medium
+slack_ts: '1798176866.806709'
+source: cs.RO - Robotics
+status: unread
+title: Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making
 ---
 # Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making
 > 原文: [https://arxiv.org/abs/2612.37891](https://arxiv.org/abs/2612.37891)
