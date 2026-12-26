@@ -1,11 +1,13 @@
 ---
-title: "Towards ADA Title II Compliance: Pareto-Efficient PDF Accessibility for Blind and Low-Vision Users"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.38002
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.38002
 next_step: skim
+priority: low
+slack_ts: '1798263031.952009'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Towards ADA Title II Compliance: Pareto-Efficient PDF Accessibility for Blind
+  and Low-Vision Users'
 ---
 # Towards ADA Title II Compliance: Pareto-Efficient PDF Accessibility for Blind and Low-Vision Users
 > 原文: [https://arxiv.org/abs/2612.38002](https://arxiv.org/abs/2612.38002)

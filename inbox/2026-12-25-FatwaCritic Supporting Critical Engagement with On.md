@@ -1,11 +1,12 @@
 ---
-title: "FatwaCritic: Supporting Critical Engagement with Online Fatwas"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.39778
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39778
 next_step: skim
+priority: low
+slack_ts: '1798263036.959029'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'FatwaCritic: Supporting Critical Engagement with Online Fatwas'
 ---
 # FatwaCritic: Supporting Critical Engagement with Online Fatwas
 > 原文: [https://arxiv.org/abs/2612.39778](https://arxiv.org/abs/2612.39778)

@@ -1,11 +1,12 @@
 ---
-title: "Bringing real-time security oversight to AI agents"
-source: "DeepMind Blog"
-link: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
-priority: high
-status: unread
 interest: medium
+link: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
 next_step: skim
+priority: high
+slack_ts: '1798263034.909899'
+source: DeepMind Blog
+status: unread
+title: Bringing real-time security oversight to AI agents
 ---
 # Bringing real-time security oversight to AI agents
 > 原文: [https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)

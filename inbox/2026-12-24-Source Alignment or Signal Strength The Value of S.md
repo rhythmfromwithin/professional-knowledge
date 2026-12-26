@@ -1,11 +1,13 @@
 ---
-title: "Source Alignment or Signal Strength? The Value of Side Information in Direction Estimation"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.37971
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37971
 next_step: skim
+priority: medium
+slack_ts: '1798263030.933099'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Source Alignment or Signal Strength? The Value of Side Information in Direction
+  Estimation
 ---
 # Source Alignment or Signal Strength? The Value of Side Information in Direction Estimation
 > 原文: [https://arxiv.org/abs/2612.37971](https://arxiv.org/abs/2612.37971)

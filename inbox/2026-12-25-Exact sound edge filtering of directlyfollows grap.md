@@ -1,11 +1,13 @@
 ---
-title: "Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget-frequency frontier"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.40797
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.40797
 next_step: skim
+priority: low
+slack_ts: '1798263036.573539'
+source: cs.DB - Databases
+status: unread
+title: 'Exact sound edge filtering of directly-follows graphs for process mining:
+  heuristic gaps and the budget-frequency frontier'
 ---
 # Exact sound edge filtering of directly-follows graphs for process mining: heuristic gaps and the budget-frequency frontier
 > 原文: [https://arxiv.org/abs/2612.40797](https://arxiv.org/abs/2612.40797)

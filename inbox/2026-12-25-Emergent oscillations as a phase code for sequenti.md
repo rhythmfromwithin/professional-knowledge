@@ -1,11 +1,12 @@
 ---
-title: "Emergent oscillations as a phase code for sequential memory in recurrent networks"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.40120
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.40120
 next_step: skim
+priority: low
+slack_ts: '1798263036.450769'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Emergent oscillations as a phase code for sequential memory in recurrent networks
 ---
 # Emergent oscillations as a phase code for sequential memory in recurrent networks
 > 原文: [https://arxiv.org/abs/2612.40120](https://arxiv.org/abs/2612.40120)

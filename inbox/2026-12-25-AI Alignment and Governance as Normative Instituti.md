@@ -1,11 +1,12 @@
 ---
-title: "AI Alignment and Governance as Normative Institutional Design"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.39861
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39861
 next_step: skim
+priority: medium
+slack_ts: '1798263033.340689'
+source: cs.CY - Computers and Society
+status: unread
+title: AI Alignment and Governance as Normative Institutional Design
 ---
 # AI Alignment and Governance as Normative Institutional Design
 > 原文: [https://arxiv.org/abs/2612.39861](https://arxiv.org/abs/2612.39861)

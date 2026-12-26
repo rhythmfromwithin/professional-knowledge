@@ -1,11 +1,12 @@
 ---
-title: "When Decodable Grid States Fail to Compose"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.37803
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37803
 next_step: skim
+priority: high
+slack_ts: '1798263032.201369'
+source: cs.LG - Machine Learning
+status: unread
+title: When Decodable Grid States Fail to Compose
 ---
 # When Decodable Grid States Fail to Compose
 > 原文: [https://arxiv.org/abs/2612.37803](https://arxiv.org/abs/2612.37803)

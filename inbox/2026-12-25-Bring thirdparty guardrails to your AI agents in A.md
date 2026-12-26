@@ -1,11 +1,12 @@
 ---
-title: "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"
-source: "AWS Blog"
-link: https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/
-priority: high
-status: unread
 interest: medium
+link: https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/
 next_step: skim
+priority: high
+slack_ts: '1798263034.774669'
+source: AWS Blog
+status: unread
+title: Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore
 ---
 # Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore
 > 原文: [https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)

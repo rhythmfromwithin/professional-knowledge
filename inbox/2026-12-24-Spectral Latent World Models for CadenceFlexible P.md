@@ -1,11 +1,12 @@
 ---
-title: "Spectral Latent World Models for Cadence-Flexible Planning"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.37900
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37900
 next_step: skim
+priority: medium
+slack_ts: '1798263031.069759'
+source: cs.RO - Robotics
+status: unread
+title: Spectral Latent World Models for Cadence-Flexible Planning
 ---
 # Spectral Latent World Models for Cadence-Flexible Planning
 > 原文: [https://arxiv.org/abs/2612.37900](https://arxiv.org/abs/2612.37900)

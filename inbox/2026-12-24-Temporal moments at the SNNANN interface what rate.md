@@ -1,11 +1,13 @@
 ---
-title: "Temporal moments at the SNN-ANN interface: what rate readout loses in event-based vision"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.37888
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37888
 next_step: skim
+priority: low
+slack_ts: '1798263031.321239'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: 'Temporal moments at the SNN-ANN interface: what rate readout loses in event-based
+  vision'
 ---
 # Temporal moments at the SNN-ANN interface: what rate readout loses in event-based vision
 > 原文: [https://arxiv.org/abs/2612.37888](https://arxiv.org/abs/2612.37888)

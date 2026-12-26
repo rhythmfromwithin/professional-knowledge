@@ -1,11 +1,12 @@
 ---
-title: "The Price of Noise in Online Imitation Learning"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.38141
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.38141
 next_step: skim
+priority: medium
+slack_ts: '1798263031.569769'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: The Price of Noise in Online Imitation Learning
 ---
 # The Price of Noise in Online Imitation Learning
 > 原文: [https://arxiv.org/abs/2612.38141](https://arxiv.org/abs/2612.38141)

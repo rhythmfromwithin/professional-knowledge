@@ -1,11 +1,12 @@
 ---
-title: "A Massive Crossover Approach for Evolutionary Optimization of Generative Models"
-source: "cs.NE - Neural and Evolutionary Computing"
-link: https://arxiv.org/abs/2612.40012
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.40012
 next_step: skim
+priority: low
+slack_ts: '1798263032.965009'
+source: cs.NE - Neural and Evolutionary Computing
+status: unread
+title: A Massive Crossover Approach for Evolutionary Optimization of Generative Models
 ---
 # A Massive Crossover Approach for Evolutionary Optimization of Generative Models
 > 原文: [https://arxiv.org/abs/2612.40012](https://arxiv.org/abs/2612.40012)

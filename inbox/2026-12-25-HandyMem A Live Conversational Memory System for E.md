@@ -1,11 +1,12 @@
 ---
-title: "HandyMem: A Live Conversational Memory System for Edge Devices"
-source: "cs.CL - Computation and Language (NLP)"
-link: https://arxiv.org/abs/2612.39825
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39825
 next_step: skim
+priority: high
+slack_ts: '1798263037.886499'
+source: cs.CL - Computation and Language (NLP)
+status: unread
+title: 'HandyMem: A Live Conversational Memory System for Edge Devices'
 ---
 # HandyMem: A Live Conversational Memory System for Edge Devices
 > 原文: [https://arxiv.org/abs/2612.39825](https://arxiv.org/abs/2612.39825)

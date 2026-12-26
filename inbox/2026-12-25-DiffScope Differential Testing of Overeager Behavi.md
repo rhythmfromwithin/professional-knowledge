@@ -1,11 +1,12 @@
 ---
-title: "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.39844
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39844
 next_step: skim
+priority: low
+slack_ts: '1798263036.192359'
+source: cs.SE - Software Engineering
+status: unread
+title: 'DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses'
 ---
 # DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses
 > 原文: [https://arxiv.org/abs/2612.39844](https://arxiv.org/abs/2612.39844)

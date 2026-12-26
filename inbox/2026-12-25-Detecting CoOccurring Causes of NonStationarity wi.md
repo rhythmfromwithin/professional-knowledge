@@ -1,11 +1,13 @@
 ---
-title: "Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.39945
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39945
 next_step: skim
+priority: medium
+slack_ts: '1798263036.064019'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological
+  Features
 ---
 # Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features
 > 原文: [https://arxiv.org/abs/2612.39945](https://arxiv.org/abs/2612.39945)

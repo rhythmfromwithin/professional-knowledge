@@ -1,11 +1,12 @@
 ---
-title: "Zero-sum or free lunch? Framing the green transition in Brazil"
-source: "econ.GN - General Economics (AI Economics)"
-link: https://arxiv.org/abs/2612.38066
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.38066
 next_step: skim
+priority: low
+slack_ts: '1798263032.449919'
+source: econ.GN - General Economics (AI Economics)
+status: unread
+title: Zero-sum or free lunch? Framing the green transition in Brazil
 ---
 # Zero-sum or free lunch? Framing the green transition in Brazil
 > 原文: [https://arxiv.org/abs/2612.38066](https://arxiv.org/abs/2612.38066)

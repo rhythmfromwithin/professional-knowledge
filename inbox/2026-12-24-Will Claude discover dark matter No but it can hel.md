@@ -1,11 +1,12 @@
 ---
-title: "Will Claude discover dark matter? No, but it can help (a lot)"
-source: "Anthropic"
-link: https://www.anthropic.com/research/will-claude-discover-dark-matter
-priority: high
-status: unread
 interest: medium
+link: https://www.anthropic.com/research/will-claude-discover-dark-matter
 next_step: skim
+priority: high
+slack_ts: '1798263032.327049'
+source: Anthropic
+status: unread
+title: Will Claude discover dark matter? No, but it can help (a lot)
 ---
 # Will Claude discover dark matter? No, but it can help (a lot)
 > 原文: [https://www.anthropic.com/research/will-claude-discover-dark-matter](https://www.anthropic.com/research/will-claude-discover-dark-matter)

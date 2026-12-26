@@ -1,11 +1,12 @@
 ---
-title: "Tracing Sustainability in ARchitectures"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.37896
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37896
 next_step: skim
+priority: low
+slack_ts: '1798263032.073329'
+source: cs.SE - Software Engineering
+status: unread
+title: Tracing Sustainability in ARchitectures
 ---
 # Tracing Sustainability in ARchitectures
 > 原文: [https://arxiv.org/abs/2612.37896](https://arxiv.org/abs/2612.37896)

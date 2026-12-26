@@ -1,11 +1,12 @@
 ---
-title: "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets"
-source: "cs.CV - Computer Vision"
-link: https://arxiv.org/abs/2612.39800
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39800
 next_step: skim
+priority: medium
+slack_ts: '1798263037.220589'
+source: cs.CV - Computer Vision
+status: unread
+title: 'From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets'
 ---
 # From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets
 > 原文: [https://arxiv.org/abs/2612.39800](https://arxiv.org/abs/2612.39800)

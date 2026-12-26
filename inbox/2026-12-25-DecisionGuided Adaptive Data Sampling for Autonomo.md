@@ -1,11 +1,12 @@
 ---
-title: "Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training"
-source: "cs.RO - Robotics"
-link: https://arxiv.org/abs/2612.39849
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39849
 next_step: skim
+priority: medium
+slack_ts: '1798263035.675729'
+source: cs.RO - Robotics
+status: unread
+title: Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training
 ---
 # Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training
 > 原文: [https://arxiv.org/abs/2612.39849](https://arxiv.org/abs/2612.39849)

@@ -1,11 +1,12 @@
 ---
-title: "The Overlooked Potential of Memory Sharing in Serverless Computing"
-source: "cs.DC - Distributed Computing"
-link: https://arxiv.org/abs/2612.37892
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37892
 next_step: skim
+priority: medium
+slack_ts: '1798263031.444999'
+source: cs.DC - Distributed Computing
+status: unread
+title: The Overlooked Potential of Memory Sharing in Serverless Computing
 ---
 # The Overlooked Potential of Memory Sharing in Serverless Computing
 > 原文: [https://arxiv.org/abs/2612.37892](https://arxiv.org/abs/2612.37892)

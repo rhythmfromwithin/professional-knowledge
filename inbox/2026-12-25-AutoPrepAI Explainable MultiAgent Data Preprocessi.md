@@ -1,11 +1,12 @@
 ---
-title: "AutoPrepAI: Explainable Multi-Agent Data Preprocessing"
-source: "cs.DB - Databases"
-link: https://arxiv.org/abs/2612.39776
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39776
 next_step: skim
+priority: low
+slack_ts: '1798263034.390659'
+source: cs.DB - Databases
+status: unread
+title: 'AutoPrepAI: Explainable Multi-Agent Data Preprocessing'
 ---
 # AutoPrepAI: Explainable Multi-Agent Data Preprocessing
 > 原文: [https://arxiv.org/abs/2612.39776](https://arxiv.org/abs/2612.39776)

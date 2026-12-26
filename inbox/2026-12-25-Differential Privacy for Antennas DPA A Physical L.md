@@ -1,11 +1,13 @@
 ---
-title: "Differential Privacy for Antennas (DPA): A Physical Layer Privacy Metric for Secure Communication"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.39922
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39922
 next_step: skim
+priority: low
+slack_ts: '1798263036.319089'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Differential Privacy for Antennas (DPA): A Physical Layer Privacy Metric for
+  Secure Communication'
 ---
 # Differential Privacy for Antennas (DPA): A Physical Layer Privacy Metric for Secure Communication
 > 原文: [https://arxiv.org/abs/2612.39922](https://arxiv.org/abs/2612.39922)

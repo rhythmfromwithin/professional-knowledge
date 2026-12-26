@@ -1,11 +1,12 @@
 ---
-title: "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI"
-source: "cs.CY - Computers and Society"
-link: https://arxiv.org/abs/2612.40457
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.40457
 next_step: skim
+priority: medium
+slack_ts: '1798263041.709909'
+source: cs.CY - Computers and Society
+status: unread
+title: 'The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI'
 ---
 # The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI
 > 原文: [https://arxiv.org/abs/2612.40457](https://arxiv.org/abs/2612.40457)

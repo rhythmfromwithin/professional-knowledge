@@ -1,11 +1,13 @@
 ---
-title: "Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles"
-source: "cs.SE - Software Engineering"
-link: https://arxiv.org/abs/2612.40337
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.40337
 next_step: skim
+priority: low
+slack_ts: '1798263036.694269'
+source: cs.SE - Software Engineering
+status: unread
+title: 'Expecto: Extracting Formal Specifications from Natural Language Description
+  for Trustworthy Oracles'
 ---
 # Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles
 > 原文: [https://arxiv.org/abs/2612.40337](https://arxiv.org/abs/2612.40337)

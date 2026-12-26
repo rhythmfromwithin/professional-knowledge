@@ -1,11 +1,12 @@
 ---
-title: "Grounding Intelligence: Neurosymbolic AI for Pre-Silicon SoC Security Verification"
-source: "cs.CR - Cryptography and Security"
-link: https://arxiv.org/abs/2612.39932
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39932
 next_step: skim
+priority: low
+slack_ts: '1798263037.756199'
+source: cs.CR - Cryptography and Security
+status: unread
+title: 'Grounding Intelligence: Neurosymbolic AI for Pre-Silicon SoC Security Verification'
 ---
 # Grounding Intelligence: Neurosymbolic AI for Pre-Silicon SoC Security Verification
 > 原文: [https://arxiv.org/abs/2612.39932](https://arxiv.org/abs/2612.39932)

@@ -1,11 +1,13 @@
 ---
-title: "Talking with Cars: Situational Companionship in Pedestrian-Autonomous Vehicle Interaction"
-source: "cs.HC - Human-Computer Interaction"
-link: https://arxiv.org/abs/2612.37975
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.37975
 next_step: skim
+priority: low
+slack_ts: '1798263031.192099'
+source: cs.HC - Human-Computer Interaction
+status: unread
+title: 'Talking with Cars: Situational Companionship in Pedestrian-Autonomous Vehicle
+  Interaction'
 ---
 # Talking with Cars: Situational Companionship in Pedestrian-Autonomous Vehicle Interaction
 > 原文: [https://arxiv.org/abs/2612.37975](https://arxiv.org/abs/2612.37975)

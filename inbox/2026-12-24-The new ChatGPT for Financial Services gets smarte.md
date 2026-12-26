@@ -1,11 +1,12 @@
 ---
-title: "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
-source: "OpenAI Blog"
-link: https://openai.com/index/chatgpt-financial-services-updates
-priority: high
-status: unread
 interest: medium
+link: https://openai.com/index/chatgpt-financial-services-updates
 next_step: skim
+priority: high
+slack_ts: '1798263031.688409'
+source: OpenAI Blog
+status: unread
+title: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
 ---
 # The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
 > 原文: [https://openai.com/index/chatgpt-financial-services-updates](https://openai.com/index/chatgpt-financial-services-updates)

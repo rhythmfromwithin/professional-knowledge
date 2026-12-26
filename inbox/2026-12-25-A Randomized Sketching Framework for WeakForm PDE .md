@@ -1,11 +1,13 @@
 ---
-title: "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data"
-source: "cs.LG - Machine Learning"
-link: https://arxiv.org/abs/2612.39832
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39832
 next_step: skim
+priority: high
+slack_ts: '1798263033.090599'
+source: cs.LG - Machine Learning
+status: unread
+title: A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming
+  Data
 ---
 # A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data
 > 原文: [https://arxiv.org/abs/2612.39832](https://arxiv.org/abs/2612.39832)

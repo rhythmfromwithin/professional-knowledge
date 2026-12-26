@@ -1,11 +1,13 @@
 ---
-title: "Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts"
-source: "stat.ML - Machine Learning (Statistics)"
-link: https://arxiv.org/abs/2612.40461
-priority: medium
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.40461
 next_step: skim
+priority: medium
+slack_ts: '1798263034.521889'
+source: stat.ML - Machine Learning (Statistics)
+status: unread
+title: 'Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction
+  Under Covariate Shifts'
 ---
 # Beyond Exchangeability: A Comprehensive Benchmark of Conformal Prediction Under Covariate Shifts
 > 原文: [https://arxiv.org/abs/2612.40461](https://arxiv.org/abs/2612.40461)

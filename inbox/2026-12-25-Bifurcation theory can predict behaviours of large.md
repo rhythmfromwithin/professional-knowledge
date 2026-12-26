@@ -1,11 +1,12 @@
 ---
-title: "Bifurcation theory can predict behaviours of large assemblies of neurons"
-source: "q-bio.NC - Neurons and Cognition"
-link: https://arxiv.org/abs/2612.39891
-priority: low
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39891
 next_step: skim
+priority: low
+slack_ts: '1798263034.649009'
+source: q-bio.NC - Neurons and Cognition
+status: unread
+title: Bifurcation theory can predict behaviours of large assemblies of neurons
 ---
 # Bifurcation theory can predict behaviours of large assemblies of neurons
 > 原文: [https://arxiv.org/abs/2612.39891](https://arxiv.org/abs/2612.39891)

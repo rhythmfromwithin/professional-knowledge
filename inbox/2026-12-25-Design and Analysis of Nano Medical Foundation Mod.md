@@ -1,11 +1,12 @@
 ---
-title: "Design and Analysis of Nano Medical Foundation Models"
-source: "cs.AI - Artificial Intelligence"
-link: https://arxiv.org/abs/2612.39824
-priority: high
-status: unread
 interest: medium
+link: https://arxiv.org/abs/2612.39824
 next_step: skim
+priority: high
+slack_ts: '1798263035.938319'
+source: cs.AI - Artificial Intelligence
+status: unread
+title: Design and Analysis of Nano Medical Foundation Models
 ---
 # Design and Analysis of Nano Medical Foundation Models
 > 原文: [https://arxiv.org/abs/2612.39824](https://arxiv.org/abs/2612.39824)
